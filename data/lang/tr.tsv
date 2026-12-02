@@ -1,0 +1,170 @@
+mmsub	
+mmfoot	Gündüzleri mezara girer. Geceleri ise hortlayıp çıkar.
+btnContinue	► DEVAM ET
+btnGameMode	YENİ OYUN
+btnLore	HİKAYE
+btnControls	KONTROLLER
+btnSettings	AYARLAR
+btnCredits	KREDİLER
+gamemodeTitle	OYUN MODU SEÇ
+btnSinglePlayer	YENİ OYUN
+btnGameModeBack	GERİ
+settingsTitle	AYARLAR
+btnSettingsSound	SES AYARLARI
+btnSettingsGraphics	GRAFIK AYARLARI
+btnSettingsSubtitles	ALTYAZILAR
+btnSettingsLang	DİL / LANGUAGE
+btnSettingsBack	GERİ
+subtitlesTitle	ALTYAZILAR
+subtitlesOn	ALTYAZILAR AÇIK
+subtitlesOff	ALTYAZILAR KAPALI
+langTitle	DİL / LANGUAGE
+btnLangBack	GERİ
+controlsLine	WASD — hareket\nSHIFT — koş\nC — çömel (sessiz hareket)\nMOUSE — bak\nE — araştır / al / saklan / çık\nF — gaz lambası\nR — gaz yağı doldur\nCLICK — fareyi kilitle\nESC — duraklat/devam\nSOL ANALOG — hareket (gamepad)\nSAĞ ANALOG — bak (gamepad)\nA / X — araştır / al / saklan / çık (gamepad)\nRT / R2 — koş (gamepad)\nB / DAİRE — çömel (gamepad)\nY / ÜÇGEN — gaz lambası (gamepad)\nLB / L1 — gaz yağı doldur (gamepad)\nSTART — duraklat/devam (gamepad)
+btnControlsBack	GERİ
+gpStatusLabel	GİRİŞ CİHAZI
+gpKeyboard	KLAVYE / FARE
+gpGamepad	GAMEPAD
+gpBlocked	ENGELLİ (izin politikası)
+loreLabel	GÜNLÜKTEN BİR SAYFA
+pauseTitle	DURAKLATILDI
+pauseHint	
+btnPauseResume	▶ DEVAM ET
+btnPauseSettings	AYARLAR
+btnPauseMenu	KAYDET VE ANA MENÜYE DÖN
+pauseFoot	[ ESC ] ile devam et
+loadHint	YÜKLENİYOR...
+savingText	KAYDEDİLİYOR...
+mmtitle	GULYABANİ
+ctrlHud	WASD hareket / SHIFT koş\nMOUSE bak / E al/araştır\nC → çömel/kalk (toggle, sessiz)\nCLICK → fare kilidi\nESC → duraklat/devam\nF → gaz lambası / R → gaz yağı doldur
+storyPrompt	[ TIKLA / BOŞLUK ] İLERİ
+creditsTitle	KREDİLER
+creditsHint	[ TIKLA / E ] DEVAM
+searchClose	[ E ] KAPAT
+searchDrawer	ÇEKMECE — ARAŞTIR
+searchCabinet	DOLAP — ARAŞTIR
+searchAlreadyDrawer	[ E ] KAPAT — Bu çekmece daha önce arandı.
+searchAlreadyCabinet	[ E ] KAPAT — Bu dolap daha önce arandı.
+searchClickHint	Lambanı gezdir, bir şey görünce üstüne tıkla
+searchOpenDrawerHint	TIKLA — Çekmeceyi aç
+searchOpenCabinetHint	TIKLA — Dolabı aç
+hudNotes	NOTLAR
+hudKey	ANAHTAR
+hudBattery	GAZ YAĞI
+keyNeeded	ARANACAK
+keyFound	BULUNDU
+keyNone	YOK
+pickupNote	[ E ] NOTU AL
+pickupHide	[ E ] SAKLAN
+pickupExit	[ E ] ÇIKIŞ
+pickupSearch	[ E ] ARAŞTIR
+pickupOpen	[ E ] AÇ
+pickupApproachDoor	[ E ] KAPIYA YAKLAŞ
+pickupExitBang	[ E ] ÇIKIŞ!
+btnRetry	TEKRAR DENE
+btnMenu	ANA MENÜYE DÖN
+loadChapterPrefix	BÖLÜM 
+loadSubCh1	MEZAR
+loadSubCh2	BAHCE
+hidingMsg	SAKLANDINIZ — [E] ÇIKIŞ
+leftCabinetMsg	DOLABI BIRAKTIN
+batteryDeadMsg	GAZ YAĞI BİTTİ! Yeni gaz yağı doldur!
+batterySwappedMsg	Yeni gaz yağı dolduruldu! Şarj: 85%
+emptySearchMsg	BOŞ — İçinde hiçbir şey yok.
+doorStuckMsg	Sıkışmış...
+doorOpenedSuffix	 AÇILDI!
+doorLockedMsg	KİLİTLİ — Doğru anahtarı bul!
+needExitKeyMsg	ÇIKIŞ ANAHTARI LAZIM! Araştır!
+needGateKeyMsg	BAHÇE KAPISININ ANAHTARI LAZIM! Araştır!
+soundSavedMsg	SES AYARLARI KAYDEDILDI
+graphicsSavedMsg	GRAFIK AYARLARI KAYDEDILDI
+batteryOutMsg	GAZ YAĞI BİTTİ!
+spottedMsg	! FARKEDILDINIZ !
+goToGateHint	\n\n[Büyük bahçe kapısına git!]
+goToExitHint	\n\n[Çıkış kapısına git! O artık seni biliyor...]
+approachDoorHint	\n\n[Kapıya yaklaş ve [ E ] tuşuna bas!]
+batteryInLanternHint	\n\n[Gaz yağı lambaya dolduruldu! Şarj: 80%]
+batteryInInventoryHint	\n\n[Gaz yağı envanterine eklendi. Sahip olduğun gaz yağı: 
+illusionLore	Göz Yanılması...\n\nGüvenli sandığın şey orada değildi. O, zihninle oynadı — ve şimdi seni kendi karanlığına çekti.
+creditsRolePublisher	YAYINCI
+creditsRoleDev	GELİŞTİRİCİ
+creditsRoleSound	SES TASARIMI
+creditsRoleStory	SENARYO
+controlsFoot	[ ESC ] kapat
+settingsFoot	[ ESC ] kapat
+langFoot	Dili değiştirmek anında etki eder
+graphicsFoot	Değişiklikler uygulandıktan sonra etki eder
+soundFoot	Ses anında değişir
+graphicsTitle	GRAFİK
+graphicsQualityLabel	GRAFİK KALİTESİ
+qualityVeryLow	ÇOKDÜŞÜK
+fovLabel	GÖRÜŞ ALANI (FOV)
+resolutionLabel	ÇÖZÜNÜRLÜK
+sharpnessLabel	NETLEME (SHARPNESS)
+graphicsApplyLabel	UYGULA
+soundTitle	SES
+masterVolumeLabel	ANA SES
+menuMusicLabel	MENÜ MÜZİĞİ
+effectsVolumeLabel	OYUN SESLERİ
+soundApplyLabel	UYGULA
+audioHint	SESİ AÇMAK İÇİN TIKLA
+diffTitle	ZORLUK SEÇ
+diffNormal	NORMAL
+diffNormalDesc	Klasik deneyim. Dengeli yapay zeka. Her önemli noktada kayıt.
+diffHard	ZOR
+diffHardDesc	Gulyabani daha hızlı ve agresif. Sadece kritik anlarda kayıt.
+diffInsane	DELİ
+diffInsaneDesc	Merhamet yok. Sadece başlangıçta bir kayıt. Hayatta kalabilirsen...
+horrorWatch.0	SENİ İZLİYORUM
+horrorWatch.1	KAÇAMAZSIN
+horrorWatch.2	ARKANA BAKMA
+horrorWatch.3	BURADAYIM
+horrorWatch.4	HÂLÂ ORADASIN
+horrorWatch.5	O SIZI DUYUYOR
+horrorWatch.6	UYUMA
+horrorWatch.7	NEREYE GİDİYORSUN
+intro.0	Gece yarısı. İstanbul Boğazına yakın deniz kıyısında fısıltılar gürlüyor.
+lorePrimer.0	Defineci olarak bu konak, senin son durağın.
+lorePrimer.1	Devasa bir yapı, devasa bir labirent...
+lorePrimer.2	Her odanın anahtarı o odanın çekmece veya dolaplarında gizli.
+lorePrimer.3	Dolapları, çekmeceleri araştır ve bu köşkten kaç!
+lorePrimer.4	Fare ile tıkla, içini araştır. Belki anahtar, belki başka bir şey.
+lorePrimer.5	Karanlık köşelerde dolanan o devasa, tüylü yaratık: Gulyabani.
+lorePrimer.6	Tüm kapıları açıp çıkış anahtarını bul ve giriş kapısına koş.
+lorePrimer.7	Giriş kapısı en başta geldiğin yerde — haritanın sol üstünde.
+lorePrimer.8	Sessiz ol. O, seni arıyor...
+noteLore.0	★ HARITA PARÇASI ★\n'Konak dörde bölünmüş. Her oda kilitli...'\nAnahtarlar çekmecelerde gizli.
+noteLore.1	★ DEFİNECİNİN GÜNLÜĞÜ ★\n'Dolapları aradım saatlerce. Anahtar çıktı.'\n'Ama Gulyabani duydu...'
+noteLore.2	★ OSMANLICA YAZIT ★\n'Son kapı, en derin odada. Çıkış anahtarı orada...'\nUnut gitsin diyorum.
+noteLore.3	★ YIRTIK HARITA ★\nKonağın alt katında büyük bir oda işaretlenmiş.\nOda D: Çıkış sırrı burada mı?
+endWin.0	Çıkış kapısına ulaştın. Eski Osmanlı anahtarı soğuk elinizde titredi.
+endWin.1	Kilit döndü. Sabah sisi arasında dışarı çıktın.
+endWin.2	Hazine — konağın derinliklerinde bekliyor. Ama buradan kaçman gerekiyordu.
+endWin.3	Bir gün, hazineyi almak için geri döneceksin.
+endLose.0	Devasa tüylü pençeler omuzlarına yapıştı.
+endLose.1	Gulyabani seni koridorun karanlığına sürükledi.
+endLose.2	Belki de hazine sadece bir tuzaktı...
+ch2NoteLore.0	★ OSMANLICA YAZIT (BAHÇE) ★\n'Dışarısı da güvenli değil... O, bahçeyi de gezer.'\nBüyük kapının anahtarı bir yerlerde saklı.
+ch2NoteLore.1	★ BAHÇIVANIN NOTU ★\n'Kulübede sakladım anahtarı ama hangisinde unuttum.'\n'Açık alanda koşmak yerine gölgede kal.'
+ch2EndWin.0	Ağır demir kapı gıcırdayarak açıldı.
+ch2EndWin.1	Soğuk gece rüzgârı yüzüne çarptı — konak artık arkanda kaldı.
+ch2EndWin.2	Gulyabani'nin uğultusu uzaklarda, duvarların ardında kayboldu.
+ch2EndWin.3	Bir daha asla o bahçeye adım atmayacaksın.
+ch1To2.0	Kapıyı arkanda bıraktın. Taş zemin, çakıllı bir bahçeye açılıyor.
+ch1To2.1	Ay ışığında devasa bir bahçe uzanıyor — ama buradan da bir çıkış lazım.
+ch1To2.2	Yüksek taş duvarlar her yanı sarmış. Tek çıkış: büyük bahçe kapısı.
+sub.0	2|9.5|MUHİDDİN|Dur hele Muhsin, soluklan! Şu yapının azametine bak... Ne tek bir menfez var ne bir pencere! Bu binalık değil, adeta bir makberdir!
+sub.1	10.5|17|AHMED|Muhiddin haklıdır... Bu viranede hazine aranmaz. Şum bir koku var havada, gelin avdet edelim!
+sub.2	18|32|MUHSİN|Korkaklık etmeyin! Destimizdeki bu kâğıt, doğrudan saray-ı hümayunun gizlediği definenin haritasıdır. Yıllardır aradığımız sim ve altun şu ahşabın arkasındadır. Bilesiniz ki o hazineyi almadan bir hatve dahi geri atmam!
+sub.3	35|44|MUHSİN|Medet! Bu ne haldir?! Ahmed! Muhiddin! Dayanınız kapıya, sürgü kendiliğinden kapandı!
+sub.4	45.5|53|AHMED|Muhsin! Dışarıdan zerre kımıldamıyor bu meret! Aman Allah'ım... Kapıya kazınan şu hurufata bak!
+sub.5	54.5|63.5|MUHİDDİN|Bunlar nişan-ı defîne değildir! Tılsımlı ve vefki yapılmış süfli mühürlerdir! Biz hazineye değil, mühürlenmiş bir mahbese geldik!
+sub.6	65|70|AHMED|Şeytanın mülküne adım attık! Kaçın, mühür uyanıyor!
+sub.7	71.5|75.5|MUHİDDİN|Arkana bakma Ahmed, seğirt! Canını seven kaçsın!
+sub.8	77|83|AHMED|Muhsin derunda kaldı... Ya Rabbi, neye duçar olduk biz böyle?!
+sub.9	85|95|MUHSİN|AHMED! MUHİDDİN! BIRAKMAYIN BENİ BURADA! AÇIN KAPIYI! KİMSE YOK MUDUR?!
+oc.0	Bu oyun; Çatladıkapı ve Vaniköy'deki tılsımlı köşklerde yaşanan\nOsmanlı Zaptiye kayıtlarından esinlenilmiştir.\n\nTarih kitapları, o köşklere sızan definecilerin\ngece yarısı çılgına dönüp karakola sığınmalarını\n"sahte hortlaklar" ve "rakip hırsızlar" olarak açıkladı.\n\nTarih kitapları yalan söyledi.\n\nOnlar çarşafa bürünmüş adamlardan değil,\ngerçekten orada olan bir şeyden kaçıyorlardı.\n\nVe o şey, hâlâ içeride seni bekliyor.
+oc.1	Ben adım Muhsin.\nİnsanların bana deli gözüyle bakmasından bıktığım için başıma gelenleri olduğu gibi anlatmaya karar verdim...
+oc.2	O zamanlar V. Murad tahtaydı... Biz iki yakın dostum Muhiddin ve Ahmed ile birlikte nasibimizi dağda bayırda, eski harabelerde arayan definecilerdik.
+oc.3	Köydekilerin 'uğursuz' dediği, ormanın derinliklerindeki o metruk köşke gitmeye karar verdik.
+oc.4	Harabeye vardığımızda havanın uğultusu bile değişmişti.

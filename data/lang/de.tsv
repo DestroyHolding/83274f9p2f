@@ -1,0 +1,198 @@
+mmsub	
+mmfoot	Tagsüber versteckt es sich im Grab. Nachts erhebt es sich und streift umher.
+btnContinue	► FORTSETZEN
+btnGameMode	NEUES SPIEL
+btnLore	GESCHICHTE
+btnControls	STEUERUNG
+btnSettings	EINSTELLUNGEN
+btnCredits	CREDITS
+gamemodeTitle	SPIELMODUS WÄHLEN
+btnSinglePlayer	NEUES SPIEL
+btnGameModeBack	ZURÜCK
+settingsTitle	EINSTELLUNGEN
+btnSettingsSound	TONEINSTELLUNGEN
+btnSettingsGraphics	GRAFIKEINSTELLUNGEN
+btnSettingsSubtitles	UNTERTITEL
+btnSettingsLang	SPRACHE / LANGUAGE
+btnSettingsBack	ZURÜCK
+subtitlesTitle	UNTERTITEL
+subtitlesOn	UNTERTITEL AN
+subtitlesOff	UNTERTITEL AUS
+langTitle	SPRACHE / LANGUAGE
+btnLangBack	ZURÜCK
+controlsLine	WASD — bewegen\nSHIFT — rennen\nC — ducken (leise bewegen)\nMAUS — umsehen\nE — durchsuchen / aufheben / verstecken / verlassen\nF — Laterne\nR — Batterie wechseln\nKLICK — Maus fixieren\nESC — Pause/Fortsetzen\nLINKER STICK — bewegen (Controller)\nRECHTER STICK — umsehen (Controller)\nA / X — durchsuchen / aufheben / verstecken / verlassen (Controller)\nRT / R2 — rennen (Controller)\nB / KREIS — ducken (Controller)\nY / DREIECK — Laterne (Controller)\nLB / L1 — Batterie wechseln (Controller)\nSTART — Pause/Fortsetzen (Controller)
+btnControlsBack	ZURÜCK
+gpStatusLabel	EINGABEGERÄT
+gpKeyboard	TASTATUR / MAUS
+gpGamepad	CONTROLLER
+gpBlocked	BLOCKIERT (Berechtigungsrichtlinie)
+loreLabel	EINE SEITE AUS DEM TAGEBUCH
+pauseTitle	PAUSIERT
+pauseHint	
+btnPauseResume	▶ FORTSETZEN
+btnPauseSettings	EINSTELLUNGEN
+btnPauseMenu	SPEICHERN & ZUM HAUPTMENÜ
+pauseFoot	[ ESC ] zum Fortsetzen
+loadHint	LÄDT...
+savingText	SPEICHERN...
+mmtitle	GULYABANİ
+ctrlHud	WASD bewegen / SHIFT rennen\nMAUS umsehen / E aufheben/durchsuchen\nC → ducken/aufstehen (leise)\nKLICK → Maus fixieren\nESC → Pause/Fortsetzen\nF → Laterne / R → Batterie wechseln
+storyPrompt	[ KLICK / LEERTASTE ] WEITER
+creditsTitle	CREDITS
+creditsHint	[ KLICK / E ] WEITER
+searchClose	[ E ] SCHLIESSEN
+searchDrawer	SCHUBLADE — DURCHSUCHEN
+searchCabinet	SCHRANK — DURCHSUCHEN
+searchAlreadyDrawer	[ E ] SCHLIESSEN — Diese Schublade wurde bereits durchsucht.
+searchAlreadyCabinet	[ E ] SCHLIESSEN — Dieser Schrank wurde bereits durchsucht.
+searchClickHint	Leuchte umher, klicke auf etwas, sobald du es siehst
+searchOpenDrawerHint	KLICK — Schublade öffnen
+searchOpenCabinetHint	KLICK — Schrank öffnen
+hudNotes	NOTIZEN
+hudKey	SCHLÜSSEL
+hudBattery	BATTERIE
+keyNeeded	BENÖTIGT
+keyFound	GEFUNDEN
+keyNone	KEINER
+pickupNote	[ E ] NOTIZ AUFHEBEN
+pickupHide	[ E ] VERSTECKEN
+pickupExit	[ E ] VERLASSEN
+pickupSearch	[ E ] DURCHSUCHEN
+pickupOpen	[ E ] ÖFFNEN
+pickupApproachDoor	[ E ] ZUR TÜR GEHEN
+pickupExitBang	[ E ] AUSGANG!
+btnRetry	NOCHMAL VERSUCHEN
+btnMenu	ZURÜCK ZUM HAUPTMENÜ
+loadChapterPrefix	KAPITEL 
+loadSubCh1	GRAB
+loadSubCh2	GARTEN
+hidingMsg	VERSTECKT — [E] VERLASSEN
+leftCabinetMsg	SCHRANK VERLASSEN
+batteryDeadMsg	BATTERIE LEER! Neue einlegen!
+batterySwappedMsg	Neue Batterie eingelegt! Ladung: 85%
+emptySearchMsg	LEER — Es ist nichts drin.
+doorStuckMsg	Festgefressen...
+doorOpenedSuffix	 GEÖFFNET!
+doorLockedMsg	VERSCHLOSSEN — Finde den richtigen Schlüssel!
+needExitKeyMsg	AUSGANGSSCHLÜSSEL BENÖTIGT! Durchsuche die Umgebung!
+needGateKeyMsg	SCHLÜSSEL FÜR DAS GARTENTOR BENÖTIGT! Durchsuche die Umgebung!
+soundSavedMsg	TONEINSTELLUNGEN GESPEICHERT
+graphicsSavedMsg	GRAFIKEINSTELLUNGEN GESPEICHERT
+batteryOutMsg	BATTERIE LEER!
+spottedMsg	! ENTDECKT !
+goToGateHint	\n\n[Geh zum großen Gartentor!]
+goToExitHint	\n\n[Geh zur Ausgangstür! Es kennt dich jetzt...]
+approachDoorHint	\n\n[Geh zur Tür und drücke [ E ]!]
+batteryInLanternHint	\n\n[Batterie in die Laterne eingelegt! Ladung: 80%]
+batteryInInventoryHint	\n\n[Batterie zum Inventar hinzugefügt. Batterien im Besitz: 
+illusionLore	Ein Trick der Augen...\n\nWas sicher schien, war nie wirklich da. Es spielte mit deinem Verstand — und hat dich nun in seine eigene Dunkelheit gezogen.
+creditsRolePublisher	HERAUSGEBER
+creditsRoleDev	ENTWICKLER
+creditsRoleSound	SOUNDDESIGN
+creditsRoleStory	DREHBUCH
+controlsFoot	[ ESC ] schließen
+settingsFoot	[ ESC ] schließen
+langFoot	Der Sprachwechsel wirkt sofort
+graphicsFoot	Änderungen wirken nach dem Anwenden
+soundFoot	Ton ändert sich sofort
+graphicsTitle	GRAFIK
+graphicsQualityLabel	GRAFIKQUALITÄT
+qualityVeryLow	SEHR NIEDRIG
+fovLabel	SICHTFELD (FOV)
+resolutionLabel	AUFLÖSUNG
+sharpnessLabel	SCHÄRFE
+graphicsApplyLabel	ANWENDEN
+soundTitle	TON
+masterVolumeLabel	HAUPTLAUTSTÄRKE
+menuMusicLabel	MENÜMUSIK
+effectsVolumeLabel	SPIELGERÄUSCHE
+soundApplyLabel	ANWENDEN
+audioHint	KLICKEN, UM TON ZU AKTIVIEREN
+diffTitle	SCHWIERIGKEITSGRAD WÄHLEN
+diffNormal	NORMAL
+diffNormalDesc	Klassisches Erlebnis. Ausgewogene KI. Speichert an jedem wichtigen Punkt.
+diffHard	SCHWER
+diffHardDesc	Der Gulyabani ist schneller und aggressiver. Nur an kritischen Momenten speichern.
+diffInsane	WAHNSINN
+diffInsaneDesc	Keine Gnade. Nur ein Speicherstand ganz am Anfang. Falls du überleben kannst...
+intro.0	Mitternacht. Nahe dem Bosporus, an der Küste Istanbuls, hallen Flüstern wider.
+lorePrimer.0	Als Schatzsucher ist dieses Anwesen deine letzte Station.
+lorePrimer.1	Ein gewaltiges Gebäude, ein gewaltiges Labyrinth...
+lorePrimer.2	Der Schlüssel jedes Raumes ist in dessen Schubladen oder Schränken versteckt.
+lorePrimer.3	Durchsuche Schränke und Schubladen und entkomme diesem Anwesen!
+lorePrimer.4	Klicke mit der Maus, um darin zu suchen. Vielleicht ein Schlüssel, vielleicht etwas anderes.
+lorePrimer.5	Diese riesige, behaarte Kreatur, die in den dunklen Ecken umherstreift: Gulyabani.
+lorePrimer.6	Öffne alle Türen, finde den Ausgangsschlüssel und lauf zur Eingangstür.
+lorePrimer.7	Die Eingangstür ist dort, wo du gestartet bist — oben links auf der Karte.
+lorePrimer.8	Sei leise. Es sucht dich...
+noteLore.0	★ KARTENFRAGMENT ★\n'Das Anwesen ist in vier geteilt. Jeder Raum ist verschlossen...'\nSchlüssel sind in den Schubladen versteckt.
+noteLore.1	★ TAGEBUCH DES SCHATZSUCHERS ★\n'Ich habe die Schränke stundenlang durchsucht. Den Schlüssel gefunden.'\n'Aber Gulyabani hat mich gehört...'
+noteLore.2	★ OSMANISCHE INSCHRIFT ★\n'Die letzte Tür ist im tiefsten Raum. Der Ausgangsschlüssel ist dort...'\nIch sage, vergiss es.
+noteLore.3	★ ZERRISSENE KARTE ★\nIm unteren Stockwerk des Anwesens ist ein großer Raum markiert.\nRaum D: Ist das Geheimnis des Ausgangs hier?
+endWin.0	Du hast die Ausgangstür erreicht. Der alte osmanische Schlüssel zitterte kalt in deiner Hand.
+endWin.1	Das Schloss drehte sich. Du tratest hinaus in den Morgennebel.
+endWin.2	Der Schatz — wartet noch immer tief im Anwesen. Aber du musstest fliehen.
+endWin.3	Eines Tages wirst du für den Schatz zurückkehren.
+endLose.0	Riesige, behaarte Krallen packten deine Schultern.
+endLose.1	Gulyabani zerrte dich in die Dunkelheit des Korridors.
+endLose.2	Der Schatz — vielleicht war er nie dafür bestimmt, genommen zu werden.
+ch2NoteLore.0	★ OSMANISCHE INSCHRIFT (GARTEN) ★\n'Draußen ist es auch nicht sicher... es streift auch durch den Garten.'\nDer Schlüssel zum großen Tor ist irgendwo versteckt.
+ch2NoteLore.1	★ NOTIZ DES GÄRTNERS ★\n'Ich habe den Schlüssel im Schuppen versteckt, aber vergessen, in welchem.'\n'Bleib im Schatten, statt im Freien zu rennen.'
+ch2EndWin.0	Das schwere eiserne Tor knarrte auf.
+ch2EndWin.1	Der kalte Nachtwind traf dein Gesicht — das Anwesen liegt nun hinter dir.
+ch2EndWin.2	Gulyabanis Knurren verklang in der Ferne, hinter den Mauern.
+ch2EndWin.3	Du wirst diesen Garten nie wieder betreten.
+ch1To2.0	Du hast die Tür hinter dir gelassen. Der Steinboden öffnet sich zu einem Kiesgarten.
+ch1To2.1	Im Mondlicht erstreckt sich ein riesiger Garten — aber du brauchst immer noch einen Ausweg.
+ch1To2.2	Hohe Steinmauern umgeben alles. Der einzige Ausweg: das große Gartentor.
+sub.0	2|9.5|MUHIDDIN|Warte mal Muhsin, verschnauf! Sieh dir die Erhabenheit dieses Gebäudes an... Nicht ein einziger Luftschlitz, kein einziges Fenster! Das ist kein gewöhnliches Gebäude — es ist ein Grabmal!
+sub.1	10.5|17|AHMED|Muhiddin hat recht... In dieser Ruine findet man keinen Schatz. Es liegt ein schlechtes Omen in der Luft — lasst uns sofort gehen!
+sub.2	18|32|MUHSIN|Zeigt keine Feigheit! Diese Karte in unserer Tasche führt direkt zum Palastschatz. Das Silber und Gold, das wir jahrelang gesucht haben, liegt hinter jenem Holz. Wisset: Ich werde keinen Schritt zurückweichen, bis wir es haben!
+sub.3	35|44|MUHSIN|Hilfe! Was ist das?! Ahmed! Muhiddin! Stemmt euch gegen die Tür — der Riegel hat sich von selbst geschlossen!
+sub.4	45.5|53|AHMED|Muhsin! Von außen bewegt sie sich nicht einen Millimeter! Um Gottes willen... schau dir die in die Tür eingravierten Buchstaben an!
+sub.5	54.5|63.5|MUHIDDIN|Das sind keine Schatzmarkierungen! Das sind niedrige Siegel — verzaubert, in dunkler Magie gebunden! Wir sind nicht zu einem Schatz gekommen — wir sind in ein versiegeltes Verlies gekommen!
+sub.6	65|70|AHMED|Wir haben das Reich des Teufels betreten! Lauft — das Siegel erwacht!
+sub.7	71.5|75.5|MUHIDDIN|Schau nicht zurück Ahmed, renn! Wer sein Leben schätzt — flieh!
+sub.8	77|83|AHMED|Muhsin blieb drinnen... Mein Gott, welches Schicksal haben wir uns zugezogen?!
+sub.9	85|95|MUHSIN|AHMED! MUHIDDIN! LASST MICH HIER NICHT ZURÜCK! ÖFFNET DIE TÜR! IST JEMAND DA?!
+oc.0	Dieses Spiel ist inspiriert von osmanischen Polizeiberichten\nüber verfluchte Herrenhäuser in Çatladıkapı und Vaniköy.\n\nGeschichtsbücher erklärten die Schatzsucher,\ndie einbrachen und um Mitternacht schreiend flohen,\nals "falsche Geister" und "rivalisierende Diebe".\n\nGeschichtsbücher logen.\n\nSie liefen nicht vor vermummten Männern —\nsie liefen vor etwas, das wirklich dort war.\n\nUnd dieses Etwas wartet noch immer drinnen auf dich.
+oc.1	Mein Name ist Muhsin.\nIch habe beschlossen, zu erzählen, was mir passiert ist, genau wie es war — denn ich bin es leid, dass die Menschen mich anschauen, als wäre ich verrückt...
+oc.2	Zu jener Zeit saß Sultan Murad V. auf dem Thron... Meine zwei engen Gefährten Muhiddin und Ahmed und ich waren Schatzsucher, die unser Glück in Ruinen und entlegenen Hochländern suchten.
+oc.3	Wir beschlossen, jenes verlassene Herrenhaus tief im Wald aufzusuchen — das, das die Dorfbewohner 'verflucht' nannten.
+oc.4	Als wir die Ruinen erreichten, hatte sich sogar das Heulen des Windes verändert.
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	BATTERIE|AA-Batterie. Sieht schwach aus, sollte aber reichen.
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	BATTERIE|AA-Batterie. In Raum B gefunden. Sieht in gutem Zustand aus.
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	BATTERIE|AA-Batterie. Im Gartenschuppen gefunden.
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	BATTERIE|AA-Batterie. In Raum D gefunden. Halb geladen.
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	BATTERIE|AA-Batterie. Alt, sieht aber noch funktionstüchtig aus.
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	BATTERIE|AA-Batterie. Fühlt sich voll geladen an.
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	BATTERIE|AA-Batterie. Sieht voll geladen aus. Ein toller Fund!
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	BATTERIE|AA-Batterie. Halb geladen, aber nutzbar.
+item:Gaz yağı bidonu. Yarısı dolu.	BATTERIE|AA-Batterie. Halb geladen.
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	BATTERIE|AA-Batterie. Neben dem Brunnen gefunden.
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	BATTERIE|AA-Batterie. In sehr gutem Zustand, voll geladen!
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	BATTERIE|AA-Batterie. Sieht in gutem Zustand aus. Kann in die Laterne eingelegt werden.
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	BEMALTER TELLER|Ein Keramikteller aus der osmanischen Zeit. Gesprungen.
+item:Çengel şeklinde. Neye yaramış belli değil.	EISERNER HAKEN|Hakenförmig. Unklar, wofür er diente.
+item:Kırık bir gaz lambası camı.	ALTES LATERNENGLAS|Eine zerbrochene Ölglasscheibe.
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	ZERBROCHENER BLUMENTOPF|Die Erde darin ist trocken — ein vor Jahren abgestorbener Setzling.
+item:Fildişi tarak. Kırık.	ZERBROCHENER KAMM|Ein Elfenbeinkamm. Zerbrochen.
+item:İçinde fotoğraf yok, sadece çürümüş cam.	ZERBROCHENER RAHMEN|Kein Foto darin, nur verrottetes Glas.
+item:Küçük metal kutu. Açılmıyor.	VERSCHLOSSENE BOX|Eine kleine Metallbox. Sie lässt sich nicht öffnen.
+item:Tüykalem, mürekkebi hala taze.	TINTENFEDER|Eine Federkiel-Feder — die Tinte ist noch frisch.
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	ROSTIGER GARTENSCHLÜSSELRING|Der Gartentor-Schlüssel fehlt — nur leere Ringe.
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	ROSTIGE GARTENSCHERE|Lange nicht benutzt, komplett verrostet.
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	ROSTIGER SPIEGEL|Ein Standspiegel. Du möchtest dir nicht vorstellen, was sich darin spiegelt.
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	STEINSTATUEN-FRAGMENT|Der zerbrochene Flügel eines Engels. Kalt und feucht.
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	STEINSIEGEL|Ein Siegel aus der osmanischen Zeit. In Raum D gefunden.
+item:Yıllardır kullanılmamış, içi boş.	RISSIGER WASSERKRUG|Jahrelang nicht benutzt, innen leer.
+item:İçinde bir şey yok, sadece nem kokusu.	VERROTTETER GARTENHANDSCHUH|Nichts drin, nur Feuchtigkeitsgeruch.
+item:Ne olduğu belli olmayan kumaş kalıntısı.	VERROTTETER STOFFFETZEN|Ein Stoffrest — unmöglich zu sagen, was es einmal war.
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	GARTENTOR-SCHLÜSSEL|Ein großer, schwerer, rostiger Eisenschlüssel. Er passt ins Schloss des Tors!
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	EISENTÜR-SCHLÜSSEL|Schlüssel zur schweren Eisentür in Raum A. Rostig, aber nutzbar.
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	KORRIDOR-SCHLÜSSEL|Schlüssel zur schweren Eisentür. Rostig, aber nutzbar.
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	DURCHGANGS-SCHLÜSSEL|Ein kleiner Messingschlüssel zur Tür von Raum C. Aus demselben Schrank!
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	SCHLÜSSEL ZUM VERSTECKTEN RAUM|Schlüssel zur Tür von Raum D. Symbole sind eingraviert.
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	AUSGANGSSCHLÜSSEL|Groß, bronzefarben. Passt perfekt ins Türschloss! Drinnen gefunden!
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	AUSGANGSSCHLÜSSEL|Groß, bronzefarben. Passt perfekt ins Türschloss!
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	ALTE ZEITUNG|Datiert 1887. Schlagzeile: „Ist die Flucht aus dem Anwesen unmöglich?“

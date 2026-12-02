@@ -1,0 +1,198 @@
+mmsub	
+btnContinue	► ﻣﺘﺎﺑﻌﺔ
+mmfoot	ﻧﻬﺎﺭﺍ ﻳﺨﺘﺒﺊ ﻓﻲ ﺍﻟﻘﺒﺮ. ﻭﻟﻴﻼ ﻳﻨﻬﺾ ﻭﻳﺘﺠﻮﻝ.
+btnGameMode	ﻟﻌﺒﺔ ﺟﺪﻳﺪﺓ
+btnLore	ﺍﻟﻘﺼﺔ
+btnControls	ﺃﻭﺍﻣﺮ ﺍﻟﺘﺤﻜﻢ
+btnSettings	ﺍﻹﻋﺪﺍﺩﺍﺕ
+btnCredits	ﺷﻜﺮ ﻭﺗﻘﺪﻳﺮ
+gamemodeTitle	ﺍﺧﺘﺮ ﻭﺿﻊ ﺍﻟﻠﻌﺐ
+btnSinglePlayer	ﻟﻌﺒﺔ ﺟﺪﻳﺪﺓ
+btnGameModeBack	ﺭﺟﻮﻉ
+settingsTitle	ﺍﻹﻋﺪﺍﺩﺍﺕ
+btnSettingsSound	ﺇﻋﺪﺍﺩﺍﺕ ﺍﻟﺼﻮﺕ
+btnSettingsGraphics	ﺇﻋﺪﺍﺩﺍﺕ ﺍﻟﺮﺳﻮﻣﻴﺎﺕ
+btnSettingsSubtitles	ﺍﻟﺘﺮﺟﻤﺔ
+btnSettingsLang	ﺍﻟﻠﻐﺔ / LANGUAGE
+btnSettingsBack	ﺭﺟﻮﻉ
+subtitlesTitle	ﺍﻟﺘﺮﺟﻤﺔ
+subtitlesOn	ﺍﻟﺘﺮﺟﻤﺔ ﻣﻔﻌﻠﺔ
+subtitlesOff	ﺍﻟﺘﺮﺟﻤﺔ ﻣﻌﻄﻠﺔ
+langTitle	ﺍﻟﻠﻐﺔ / LANGUAGE
+btnLangBack	ﺭﺟﻮﻉ
+controlsLine	WASD — ﺍﻟﺤﺮﻛﺔ\nSHIFT — ﺍﻟﺠﺮﻱ\nC — ﺍﻻﻧﺤﻨﺎﺀ (ﺣﺮﻛﺔ ﺻﺎﻣﺘﺔ)\nﺍﻟﻤﺎﻭﺱ — ﺍﻟﻨﻈﺮ\nE — ﺗﻔﺘﻴﺶ / ﺍﻟﺘﻘﺎﻁ / ﺍﻻﺧﺘﺒﺎﺀ / ﺍﻟﺨﺮﻭﺝ\nF — ﺍﻟﻔﺎﻧﻮﺱ\nR — ﺗﺒﺪﻳﻞ ﺍﻟﺒﻄﺎﺭﻳﺔ\nﻧﻘﺮﺓ — ﻗﻔﻞ ﺍﻟﻤﺎﻭﺱ\nESC — ﺇﻳﻘﺎﻑ ﻣﺆﻗﺖ/ﺍﺳﺘﺌﻨﺎﻑ\nﺍﻟﻌﺼﺎ ﺍﻟﻴﺴﺮﻯ — ﺍﻟﺤﺮﻛﺔ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nﺍﻟﻌﺼﺎ ﺍﻟﻴﻤﻨﻰ — ﺍﻟﻨﻈﺮ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nA / X — ﺗﻔﺘﻴﺶ / ﺍﻟﺘﻘﺎﻁ / ﺍﻻﺧﺘﺒﺎﺀ / ﺍﻟﺨﺮﻭﺝ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nRT / R2 — ﺍﻟﺠﺮﻱ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nB / ﺩﺍﺋﺮﺓ — ﺍﻻﻧﺤﻨﺎﺀ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nY / ﻣﺜﻠﺚ — ﺍﻟﻔﺎﻧﻮﺱ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nLB / L1 — ﺗﺒﺪﻳﻞ ﺍﻟﺒﻄﺎﺭﻳﺔ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)\nSTART — ﺇﻳﻘﺎﻑ ﻣﺆﻗﺖ/ﺍﺳﺘﺌﻨﺎﻑ (ﻳﺪ ﺍﻟﺘﺤﻜﻢ)
+btnControlsBack	ﺭﺟﻮﻉ
+gpStatusLabel	ﺟﻬﺎﺯ ﺍﻹﺩﺧﺎﻝ
+gpKeyboard	ﻟﻮﺣﺔ ﺍﻟﻤﻔﺎﺗﻴﺢ / ﺍﻟﻤﺎﻭﺱ
+gpGamepad	ﻳﺪ ﺗﺤﻜﻢ
+gpBlocked	ﻣﺤﻈﻮﺭ (ﺳﻴﺎﺳﺔ ﺍﻷﺫﻭﻧﺎﺕ)
+loreLabel	ﺻﻔﺤﺔ ﻣﻦ ﺍﻟﻤﺬﻛﺮﺍﺕ
+pauseTitle	ﺇﻳﻘﺎﻑ ﻣﺆﻗﺖ
+pauseHint	
+btnPauseResume	▶ ﺍﺳﺘﺌﻨﺎﻑ
+btnPauseSettings	ﺍﻹﻋﺪﺍﺩﺍﺕ
+btnPauseMenu	ﺣﻔﻆ ﻭﺍﻟﻌﻮﺩﺓ ﻟﻠﻘﺎﺋﻤﺔ ﺍﻟﺮﺋﻴﺴﻴﺔ
+pauseFoot	[ ESC ] ﻟﻼﺳﺘﺌﻨﺎﻑ
+loadHint	ﺟﺎﺭ ﺍﻟﺘﺤﻤﻴﻞ...
+savingText	ﺟﺎﺭ ﺍﻟﺤﻔﻆ...
+mmtitle	GULYABANİ
+ctrlHud	WASD ﺍﻟﺤﺮﻛﺔ / SHIFT ﺍﻟﺠﺮﻱ\nﺍﻟﻤﺎﻭﺱ ﺍﻟﻨﻈﺮ / E ﺍﻟﺘﻘﺎﻁ/ﺗﻔﺘﻴﺶ\nC ← ﺍﻻﻧﺤﻨﺎﺀ/ﺍﻟﻮﻗﻮﻑ (ﺻﺎﻣﺖ)\nﻧﻘﺮﺓ ← ﻗﻔﻞ ﺍﻟﻤﺎﻭﺱ\nESC ← ﺇﻳﻘﺎﻑ ﻣﺆﻗﺖ/ﺍﺳﺘﺌﻨﺎﻑ\nF ← ﺍﻟﻔﺎﻧﻮﺱ / R ← ﺗﺒﺪﻳﻞ ﺍﻟﺒﻄﺎﺭﻳﺔ
+storyPrompt	[ ﻧﻘﺮﺓ / ﻣﺴﺎﻓﺔ ] ﺍﻟﺘﺎﻟﻲ
+creditsTitle	ﺷﻜﺮ ﻭﺗﻘﺪﻳﺮ
+creditsHint	[ ﻧﻘﺮﺓ / E ] ﻣﺘﺎﺑﻌﺔ
+searchClose	[ E ] ﺇﻏﻼﻕ
+searchDrawer	ﺍﻟﺪﺭﺝ — ﺗﻔﺘﻴﺶ
+searchCabinet	ﺍﻟﺨﺰﺍﻧﺔ — ﺗﻔﺘﻴﺶ
+searchAlreadyDrawer	[ E ] ﺇﻏﻼﻕ — ﺗﻢ ﺗﻔﺘﻴﺶ ﻫﺬﺍ ﺍﻟﺪﺭﺝ ﺑﺎﻟﻔﻌﻞ.
+searchAlreadyCabinet	[ E ] ﺇﻏﻼﻕ — ﺗﻢ ﺗﻔﺘﻴﺶ ﻫﺬﻩ ﺍﻟﺨﺰﺍﻧﺔ ﺑﺎﻟﻔﻌﻞ.
+searchClickHint	ﺣﺮﻙ ﻓﺎﻧﻮﺳﻚ، ﻭﺍﻧﻘﺮ ﻋﻨﺪ ﺭﺅﻳﺔ ﺷﻲﺀ
+searchOpenDrawerHint	ﺍﻧﻘﺮ — ﺍﻓﺘﺢ ﺍﻟﺪﺭﺝ
+searchOpenCabinetHint	ﺍﻧﻘﺮ — ﺍﻓﺘﺢ ﺍﻟﺨﺰﺍﻧﺔ
+hudNotes	ﻣﻼﺣﻈﺎﺕ
+hudKey	ﻣﻔﺘﺎﺡ
+hudBattery	ﺑﻄﺎﺭﻳﺔ
+keyNeeded	ﻣﻄﻠﻮﺏ
+keyFound	ﺗﻢ ﺍﻟﻌﺜﻮﺭ ﻋﻠﻴﻪ
+keyNone	ﻻ ﻳﻮﺟﺪ
+pickupNote	[ E ] ﺍﻟﺘﻘﻂ ﺍﻟﻤﻼﺣﻈﺔ
+pickupHide	[ E ] ﺍﺧﺘﺒﺊ
+pickupExit	[ E ] ﺍﺧﺮﺝ
+pickupSearch	[ E ] ﻓﺘﺶ
+pickupOpen	[ E ] ﺍﻓﺘﺢ
+pickupApproachDoor	[ E ] ﺍﻗﺘﺮﺏ ﻣﻦ ﺍﻟﺒﺎﺏ
+pickupExitBang	[ E ] ﻣﺨﺮﺝ!
+btnRetry	ﺃﻋﺪ ﺍﻟﻤﺤﺎﻭﻟﺔ
+btnMenu	ﺍﻟﻌﻮﺩﺓ ﻟﻠﻘﺎﺋﻤﺔ ﺍﻟﺮﺋﻴﺴﻴﺔ
+loadChapterPrefix	ﺍﻟﻔﺼﻞ 
+loadSubCh1	ﺍﻟﻘﺒﺮ
+loadSubCh2	ﺍﻟﺤﺪﻳﻘﺔ
+hidingMsg	ﻣﺨﺘﺒﺊ — [E] ﺍﺧﺮﺝ
+leftCabinetMsg	ﻏﺎﺩﺭﺕ ﺍﻟﺨﺰﺍﻧﺔ
+batteryDeadMsg	ﺍﻟﺒﻄﺎﺭﻳﺔ ﻓﺎﺭﻏﺔ! ﺿﻊ ﺑﻄﺎﺭﻳﺔ ﺟﺪﻳﺪﺓ!
+batterySwappedMsg	ﺗﻢ ﻭﺿﻊ ﺑﻄﺎﺭﻳﺔ ﺟﺪﻳﺪﺓ! ﺍﻟﺸﺤﻦ: 85%
+emptySearchMsg	ﻓﺎﺭﻍ — ﻻ ﻳﻮﺟﺪ ﺷﻲﺀ ﺑﺎﻟﺪﺍﺧﻞ.
+doorStuckMsg	ﻋﺎﻟﻖ...
+doorOpenedSuffix	 ﺍﻧﻔﺘﺢ!
+doorLockedMsg	ﻣﻘﻔﻞ — ﺍﺑﺤﺚ ﻋﻦ ﺍﻟﻤﻔﺘﺎﺡ ﺍﻟﺼﺤﻴﺢ!
+needExitKeyMsg	ﺃﺣﺘﺎﺝ ﻣﻔﺘﺎﺡ ﺍﻟﺨﺮﻭﺝ! ﻓﺘﺶ ﺍﻟﻤﻜﺎﻥ!
+needGateKeyMsg	ﺃﺣﺘﺎﺝ ﻣﻔﺘﺎﺡ ﺑﻮﺍﺑﺔ ﺍﻟﺤﺪﻳﻘﺔ! ﻓﺘﺶ ﺍﻟﻤﻜﺎﻥ!
+soundSavedMsg	ﺗﻢ ﺣﻔﻆ ﺇﻋﺪﺍﺩﺍﺕ ﺍﻟﺼﻮﺕ
+graphicsSavedMsg	ﺗﻢ ﺣﻔﻆ ﺇﻋﺪﺍﺩﺍﺕ ﺍﻟﺮﺳﻮﻣﻴﺎﺕ
+batteryOutMsg	ﺍﻟﺒﻄﺎﺭﻳﺔ ﻓﺎﺭﻏﺔ!
+spottedMsg	! ﺗﻢ ﺍﻛﺘﺸﺎﻓﻚ !
+goToGateHint	\n\n[ﺍﺫﻫﺐ ﺇﻟﻰ ﺑﻮﺍﺑﺔ ﺍﻟﺤﺪﻳﻘﺔ ﺍﻟﻜﺒﻴﺮﺓ!]
+goToExitHint	\n\n[ﺍﺫﻫﺐ ﺇﻟﻰ ﺑﺎﺏ ﺍﻟﺨﺮﻭﺝ! ﺇﻧﻪ ﻳﻌﺮﻓﻚ ﺍﻵﻥ...]
+approachDoorHint	\n\n[ﺍﻗﺘﺮﺏ ﻣﻦ ﺍﻟﺒﺎﺏ ﻭﺍﺿﻐﻂ [ E ]!]
+batteryInLanternHint	\n\n[ﺗﻢ ﻭﺿﻊ ﺍﻟﺒﻄﺎﺭﻳﺔ ﻓﻲ ﺍﻟﻔﺎﻧﻮﺱ! ﺍﻟﺸﺤﻦ: 80%]
+batteryInInventoryHint	\n\n[ﺗﻤﺖ ﺇﺿﺎﻓﺔ ﺍﻟﺒﻄﺎﺭﻳﺔ ﺇﻟﻰ ﺍﻟﻤﺨﺰﻭﻥ. ﺍﻟﺒﻄﺎﺭﻳﺎﺕ ﺍﻟﺘﻲ ﺗﻤﻠﻜﻬﺎ: 
+illusionLore	ﺧﺪﻋﺔ ﺑﺼﺮﻳﺔ...\n\nﻣﺎ ﻇﻨﻨﺘﻪ ﺁﻣﻨﺎ ﻟﻢ ﻳﻜﻦ ﻣﻮﺟﻮﺩﺍ ﻫﻨﺎﻙ ﺣﻘﺎ. ﻟﻘﺪ ﻟﻌﺐ ﺑﻌﻘﻠﻚ — ﻭﺍﻵﻥ ﺟﺮﻙ ﺇﻟﻰ ﻇﻼﻣﻪ ﺍﻟﺨﺎﺹ.
+creditsRolePublisher	ﺍﻟﻨﺎﺷﺮ
+creditsRoleDev	ﺍﻟﻤﻄﻮﺭ
+creditsRoleSound	ﺗﺼﻤﻴﻢ ﺍﻟﺼﻮﺕ
+creditsRoleStory	ﺍﻟﺴﻴﻨﺎﺭﻳﻮ
+controlsFoot	[ ESC ] ﺇﻏﻼﻕ
+settingsFoot	[ ESC ] ﺇﻏﻼﻕ
+langFoot	ﺗﻐﻴﻴﺮ ﺍﻟﻠﻐﺔ ﻳﺴﺮﻱ ﻓﻮﺭﺍ
+graphicsFoot	ﺍﻟﺘﻐﻴﻴﺮﺍﺕ ﺗﺴﺮﻱ ﺑﻌﺪ ﺍﻟﺘﻄﺒﻴﻖ
+soundFoot	ﺍﻟﺼﻮﺕ ﻳﺘﻐﻴﺮ ﻓﻮﺭﺍ
+graphicsTitle	ﺍﻟﺮﺳﻮﻣﻴﺎﺕ
+graphicsQualityLabel	ﺟﻮﺩﺓ ﺍﻟﺮﺳﻮﻣﻴﺎﺕ
+qualityVeryLow	ﻣﻨﺨﻔﻀﺔ ﺟﺪﺍ
+fovLabel	ﺯﺍﻭﻳﺔ ﺍﻟﺮﺅﻳﺔ (FOV)
+resolutionLabel	ﺍﻟﺪﻗﺔ
+sharpnessLabel	ﺍﻟﺤﺪﺓ
+graphicsApplyLabel	ﺗﻄﺒﻴﻖ
+soundTitle	ﺍﻟﺼﻮﺕ
+masterVolumeLabel	ﻣﺴﺘﻮﻯ ﺍﻟﺼﻮﺕ ﺍﻟﺮﺋﻴﺴﻲ
+menuMusicLabel	ﻣﻮﺳﻴﻘﻰ ﺍﻟﻘﺎﺋﻤﺔ
+effectsVolumeLabel	ﺃﺻﻮﺍﺕ ﺍﻟﻠﻌﺒﺔ
+soundApplyLabel	ﺗﻄﺒﻴﻖ
+audioHint	ﺍﻧﻘﺮ ﻟﺘﻔﻌﻴﻞ ﺍﻟﺼﻮﺕ
+diffTitle	ﺍﺧﺘﺮ ﺍﻟﺼﻌﻮﺑﺔ
+diffNormal	ﻋﺎﺩﻱ
+diffNormalDesc	ﺗﺠﺮﺑﺔ ﻛﻼﺳﻴﻜﻴﺔ. ﺫﻛﺎﺀ ﺍﺻﻄﻨﺎﻋﻲ ﻣﺘﻮﺍﺯﻥ. ﺣﻔﻆ ﻋﻨﺪ ﻛﻞ ﻧﻘﻄﺔ ﻣﻬﻤﺔ.
+diffHard	ﺻﻌﺐ
+diffHardDesc	ﺍﻟﻐﻮﻟﻴﺎﺑﺎﻧﻲ ﺃﺳﺮﻉ ﻭﺃﻛﺜﺮ ﻋﺪﻭﺍﻧﻴﺔ. ﺍﻟﺤﻔﻆ ﻓﻘﻂ ﻓﻲ ﺍﻟﻠﺤﻈﺎﺕ ﺍﻟﺤﺮﺟﺔ.
+diffInsane	ﺟﻨﻮﻥ
+diffInsaneDesc	ﻻ ﺭﺣﻤﺔ. ﺣﻔﻆ ﻭﺍﺣﺪ ﻓﻘﻂ ﻓﻲ ﺍﻟﺒﺪﺍﻳﺔ. ﺇﻥ ﺍﺳﺘﻄﻌﺖ ﺍﻟﺒﻘﺎﺀ...
+intro.0	ﻣﻨﺘﺼﻒ ﺍﻟﻠﻴﻞ. ﺑﺎﻟﻘﺮﺏ ﻣﻦ ﻣﻀﻴﻖ ﺍﻟﺒﻮﺳﻔﻮﺭ، ﻋﻠﻰ ﺳﺎﺣﻞ ﺇﺳﻄﻨﺒﻮﻝ، ﺗﺘﺮﺩﺩ ﺍﻟﻬﻤﺴﺎﺕ.
+lorePrimer.0	ﻛﺼﺎﺋﺪ ﻛﻨﻮﺯ، ﻫﺬﺍ ﺍﻟﻘﺼﺮ ﻫﻮ ﻣﺤﻄﺘﻚ ﺍﻷﺧﻴﺮﺓ.
+lorePrimer.1	ﻣﺒﻨﻰ ﺿﺨﻢ، ﻣﺘﺎﻫﺔ ﺿﺨﻤﺔ...
+lorePrimer.2	ﻣﻔﺘﺎﺡ ﻛﻞ ﻏﺮﻓﺔ ﻣﺨﺒﺄ ﻓﻲ ﺃﺩﺭﺍﺟﻬﺎ ﺃﻭ ﺧﺰﺍﺋﻨﻬﺎ.
+lorePrimer.3	ﻓﺘﺶ ﺍﻟﺨﺰﺍﺋﻦ ﻭﺍﻷﺩﺭﺍﺝ، ﻭﺍﻫﺮﺏ ﻣﻦ ﻫﺬﺍ ﺍﻟﻘﺼﺮ!
+lorePrimer.4	ﺍﻧﻘﺮ ﺑﺎﻟﻤﺎﻭﺱ ﻟﻠﺒﺤﺚ ﺑﺎﻟﺪﺍﺧﻞ. ﺭﺑﻤﺎ ﻣﻔﺘﺎﺡ، ﻭﺭﺑﻤﺎ ﺷﻲﺀ ﺁﺧﺮ.
+lorePrimer.5	ﺫﻟﻚ ﺍﻟﻜﺎﺋﻦ ﺍﻟﻀﺨﻢ ﺍﻟﻤﺸﻌﺮ ﺍﻟﻤﺘﺠﻮﻝ ﻓﻲ ﺍﻟﺰﻭﺍﻳﺎ ﺍﻟﻤﻈﻠﻤﺔ: ﻏﻮﻟﻴﺎﺑﻨﻲ.
+lorePrimer.6	ﺍﻓﺘﺢ ﻛﻞ ﺍﻷﺑﻮﺍﺏ، ﺍﻋﺜﺮ ﻋﻠﻰ ﻣﻔﺘﺎﺡ ﺍﻟﺨﺮﻭﺝ، ﻭﺍﺭﻛﺾ ﺇﻟﻰ ﺑﺎﺏ ﺍﻟﻤﺪﺧﻞ.
+lorePrimer.7	ﺑﺎﺏ ﺍﻟﻤﺪﺧﻞ ﺣﻴﺚ ﺑﺪﺃﺕ — ﺃﻋﻠﻰ ﻳﺴﺎﺭ ﺍﻟﺨﺮﻳﻄﺔ.
+lorePrimer.8	ﻛﻦ ﻫﺎﺩﺋﺎ. ﺇﻧﻪ ﻳﺒﺤﺚ ﻋﻨﻚ...
+noteLore.0	★ ﺷﻈﻴﺔ ﺧﺮﻳﻄﺔ ★\n'ﺍﻟﻘﺼﺮ ﻣﻘﺴﻢ ﺇﻟﻰ ﺃﺭﺑﻌﺔ. ﻛﻞ ﻏﺮﻓﺔ ﻣﻘﻔﻠﺔ...'\nﺍﻟﻤﻔﺎﺗﻴﺢ ﻣﺨﺒﺄﺓ ﻓﻲ ﺍﻷﺩﺭﺍﺝ.
+noteLore.1	★ ﻣﺬﻛﺮﺍﺕ ﺻﺎﺋﺪ ﺍﻟﻜﻨﻮﺯ ★\n'ﺑﺤﺜﺖ ﻓﻲ ﺍﻟﺨﺰﺍﺋﻦ ﻟﺴﺎﻋﺎﺕ. ﻭﺟﺪﺕ ﺍﻟﻤﻔﺘﺎﺡ.'\n'ﻟﻜﻦ ﻏﻮﻟﻴﺎﺑﻨﻲ ﺳﻤﻌﻨﻲ...'
+noteLore.2	★ ﻧﻘﺶ ﻋﺜﻤﺎﻧﻲ ★\n'ﺍﻟﺒﺎﺏ ﺍﻷﺧﻴﺮ ﻓﻲ ﺃﻋﻤﻖ ﻏﺮﻓﺔ. ﻣﻔﺘﺎﺡ ﺍﻟﺨﺮﻭﺝ ﻫﻨﺎﻙ...'\nﺃﻗﻮﻝ ﺍﻧﺲ ﺍﻷﻣﺮ.
+noteLore.3	★ ﺧﺮﻳﻄﺔ ﻣﻤﺰﻗﺔ ★\nﻏﺮﻓﺔ ﻛﺒﻴﺮﺓ ﻣﻌﻠﻤﺔ ﻓﻲ ﺍﻟﻄﺎﺑﻖ ﺍﻟﺴﻔﻠﻲ ﻣﻦ ﺍﻟﻘﺼﺮ.\nﺍﻟﻐﺮﻓﺔ ﺩ: ﻫﻞ ﺳﺮ ﺍﻟﺨﺮﻭﺝ ﻫﻨﺎ؟
+endWin.0	ﻭﺻﻠﺖ ﺇﻟﻰ ﺑﺎﺏ ﺍﻟﺨﺮﻭﺝ. ﺍﺭﺗﺠﻒ ﺍﻟﻤﻔﺘﺎﺡ ﺍﻟﻌﺜﻤﺎﻧﻲ ﺍﻟﻘﺪﻳﻢ ﺑﺎﺭﺩﺍ ﻓﻲ ﻳﺪﻙ.
+endWin.1	ﺩﺍﺭ ﺍﻟﻘﻔﻞ. ﺧﺮﺟﺖ ﻭﺳﻂ ﺿﺒﺎﺏ ﺍﻟﺼﺒﺎﺡ.
+endWin.2	ﺍﻟﻜﻨﺰ — ﻻ ﻳﺰﺍﻝ ﻳﻨﺘﻈﺮ ﻓﻲ ﺃﻋﻤﺎﻕ ﺍﻟﻘﺼﺮ. ﻟﻜﻦ ﻛﺎﻥ ﻋﻠﻴﻚ ﺍﻟﻬﺮﻭﺏ.
+endWin.3	ﻳﻮﻣﺎ ﻣﺎ ﺳﺘﻌﻮﺩ ﻣﻦ ﺃﺟﻞ ﺍﻟﻜﻨﺰ.
+endLose.0	ﻣﺨﺎﻟﺐ ﺿﺨﻤﺔ ﻣﺸﻌﺮﺓ ﺃﻣﺴﻜﺖ ﺑﻜﺘﻔﻴﻚ.
+endLose.1	ﺟﺮﻙ ﻏﻮﻟﻴﺎﺑﻨﻲ ﺇﻟﻰ ﻇﻼﻡ ﺍﻟﻤﻤﺮ.
+endLose.2	ﺍﻟﻜﻨﺰ — ﺭﺑﻤﺎ ﻟﻢ ﻳﻜﻦ ﻣﻘﺪﺭﺍ ﻷﺣﺪ ﺃﻥ ﻳﺄﺧﺬﻩ ﺃﺑﺪﺍ.
+ch2NoteLore.0	★ ﻧﻘﺶ ﻋﺜﻤﺎﻧﻲ (ﺍﻟﺤﺪﻳﻘﺔ) ★\n'ﺍﻟﺨﺎﺭﺝ ﺃﻳﻀﺎ ﻟﻴﺲ ﺁﻣﻨﺎ... ﺇﻧﻪ ﻳﺘﺠﻮﻝ ﻓﻲ ﺍﻟﺤﺪﻳﻘﺔ ﺃﻳﻀﺎ.'\nﻣﻔﺘﺎﺡ ﺍﻟﺒﻮﺍﺑﺔ ﺍﻟﻜﺒﻴﺮﺓ ﻣﺨﺒﺄ ﻓﻲ ﻣﻜﺎﻥ ﻣﺎ.
+ch2NoteLore.1	★ ﻣﻼﺣﻈﺔ ﺍﻟﺒﺴﺘﺎﻧﻲ ★\n'ﺧﺒﺄﺕ ﺍﻟﻤﻔﺘﺎﺡ ﻓﻲ ﺍﻟﻜﻮﺥ، ﻟﻜﻨﻨﻲ ﻧﺴﻴﺖ ﻓﻲ ﺃﻳﻬﻤﺎ.'\n'ﺍﺑﻖ ﻓﻲ ﺍﻟﻈﻞ ﺑﺪﻻ ﻣﻦ ﺍﻟﺮﻛﺾ ﻓﻲ ﺍﻟﻌﺮﺍﺀ.'
+ch2EndWin.0	ﺻﺮﺕ ﺍﻟﺒﻮﺍﺑﺔ ﺍﻟﺤﺪﻳﺪﻳﺔ ﺍﻟﺜﻘﻴﻠﺔ ﻭﺍﻧﻔﺘﺤﺖ.
+ch2EndWin.1	ﺿﺮﺑﺖ ﺭﻳﺢ ﺍﻟﻠﻴﻞ ﺍﻟﺒﺎﺭﺩﺓ ﻭﺟﻬﻚ — ﺍﻟﻘﺼﺮ ﺃﺻﺒﺢ ﺧﻠﻔﻚ ﺍﻵﻥ.
+ch2EndWin.2	ﺗﻼﺷﻰ ﺯﺋﻴﺮ ﻏﻮﻟﻴﺎﺑﻨﻲ ﻓﻲ ﺍﻟﺒﻌﻴﺪ، ﺧﻠﻒ ﺍﻟﺠﺪﺭﺍﻥ.
+ch2EndWin.3	ﻟﻦ ﺗﻄﺄ ﻗﺪﻣﻚ ﺗﻠﻚ ﺍﻟﺤﺪﻳﻘﺔ ﻣﺮﺓ ﺃﺧﺮﻯ ﺃﺑﺪﺍ.
+ch1To2.0	ﺗﺮﻛﺖ ﺍﻟﺒﺎﺏ ﺧﻠﻔﻚ. ﺍﻷﺭﺿﻴﺔ ﺍﻟﺤﺠﺮﻳﺔ ﺗﻔﺘﺢ ﻋﻠﻰ ﺣﺪﻳﻘﺔ ﺣﺼﻮﻳﺔ.
+ch1To2.1	ﺗﺤﺖ ﺿﻮﺀ ﺍﻟﻘﻤﺮ ﺗﻤﺘﺪ ﺣﺪﻳﻘﺔ ﺷﺎﺳﻌﺔ — ﻟﻜﻨﻚ ﻣﺎ ﺯﻟﺖ ﺑﺤﺎﺟﺔ ﺇﻟﻰ ﻣﺨﺮﺝ.
+ch1To2.2	ﺟﺪﺭﺍﻥ ﺣﺠﺮﻳﺔ ﻋﺎﻟﻴﺔ ﺗﺤﻴﻂ ﺑﻜﻞ ﺷﻲﺀ. ﺍﻟﻤﺨﺮﺝ ﺍﻟﻮﺣﻴﺪ: ﺑﻮﺍﺑﺔ ﺍﻟﺤﺪﻳﻘﺔ ﺍﻟﻜﺒﻴﺮﺓ.
+sub.0	2|9.5|ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ|ﺍﻧﺘﻈﺮ ﻣﺤﺴﻦ، ﺧﺬ ﻧﻔﺴﻚ! ﺍﻧﻈﺮ ﺇﻟﻰ ﻋﻈﻤﺔ ﻫﺬﺍ ﺍﻟﻤﺒﻨﻰ... ﻻ ﻓﺘﺤﺔ ﻭﺍﺣﺪﺓ ﻭﻻ ﻧﺎﻓﺬﺓ ﻭﺍﺣﺪﺓ! ﻫﺬﺍ ﻟﻴﺲ ﻣﺒﻨﻰ ﻋﺎﺩﻳﺎ — ﺇﻧﻪ ﻗﺒﺮ!
+sub.1	10.5|17|ﺃﺣﻤﺪ|ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ ﻣﺤﻖ... ﻻ ﻛﻨﺰ ﻳﺒﺤﺚ ﻋﻨﻪ ﻓﻲ ﻫﺬﻩ ﺍﻟﺨﺮﺍﺏ. ﺛﻤﺔ ﻓﺄﻝ ﺳﻲﺀ ﻓﻲ ﺍﻟﻬﻮﺍﺀ — ﺩﻋﻮﻧﺎ ﻧﻐﺎﺩﺭ ﻓﻮﺭﺍ!
+sub.2	18|32|ﻣﺤﺴﻦ|ﻻ ﺗﺠﺒﻨﻮﺍ! ﻫﺬﻩ ﺍﻟﺨﺮﻳﻄﺔ ﻓﻲ ﺣﻘﻴﺒﺘﻨﺎ ﺗﻘﻮﺩ ﻣﺒﺎﺷﺮﺓ ﺇﻟﻰ ﻛﻨﺰ ﺍﻟﻘﺼﺮ ﺍﻹﻣﺒﺮﺍﻃﻮﺭﻱ. ﺍﻟﻔﻀﺔ ﻭﺍﻟﺬﻫﺐ ﺍﻟﺬﻱ ﺑﺤﺜﻨﺎ ﻋﻨﻪ ﻟﺴﻨﻮﺍﺕ ﻣﻮﺟﻮﺩ ﺧﻠﻒ ﺗﻠﻚ ﺍﻟﺨﺸﺒﺔ. ﺍﻋﻠﻤﻮﺍ: ﻟﻦ ﺃﺗﺮﺍﺟﻊ ﺧﻄﻮﺓ ﻭﺍﺣﺪﺓ ﺣﺘﻰ ﻧﺤﺼﻞ ﻋﻠﻴﻪ!
+sub.3	35|44|ﻣﺤﺴﻦ|ﺍﻟﻨﺠﺪﺓ! ﻣﺎ ﻫﺬﺍ؟! ﺃﺣﻤﺪ! ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ! ﺗﻤﺴﻜﻮﺍ ﺑﺎﻟﺒﺎﺏ — ﺍﻟﻤﺰﻻﺝ ﺃﻏﻠﻖ ﻭﺣﺪﻩ!
+sub.4	45.5|53|ﺃﺣﻤﺪ|ﻣﺤﺴﻦ! ﻻ ﻳﺘﺤﺮﻙ ﻣﻦ ﺍﻟﺨﺎﺭﺝ ﺃﺑﺪﺍ! ﻳﺎ ﺇﻟﻬﻲ... ﺍﻧﻈﺮ ﺇﻟﻰ ﺗﻠﻚ ﺍﻟﺤﺮﻭﻑ ﺍﻟﻤﻨﻘﻮﺷﺔ ﻋﻠﻰ ﺍﻟﺒﺎﺏ!
+sub.5	54.5|63.5|ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ|ﻫﺬﻩ ﻟﻴﺴﺖ ﻋﻼﻣﺎﺕ ﻛﻨﺰ! ﻫﺬﻩ ﺃﺧﺘﺎﻡ ﺧﺒﻴﺜﺔ — ﻣﺴﺤﻮﺭﺓ، ﻣﻘﻴﺪﺓ ﺑﺴﺤﺮ ﻣﻈﻠﻢ! ﻟﻢ ﻧﺄﺕ ﺇﻟﻰ ﻛﻨﺰ — ﻟﻘﺪ ﺩﺧﻠﻨﺎ ﺯﻧﺰﺍﻧﺔ ﻣﺨﺘﻮﻣﺔ!
+sub.6	65|70|ﺃﺣﻤﺪ|ﻟﻘﺪ ﺩﺧﻠﻨﺎ ﻣﻠﻚ ﺍﻟﺸﻴﻄﺎﻥ! ﺍﺭﻛﻀﻮﺍ — ﺍﻟﺨﺘﻢ ﻳﺼﺤﻮ!
+sub.7	71.5|75.5|ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ|ﻻ ﺗﻨﻈﺮ ﺧﻠﻔﻚ ﺃﺣﻤﺪ، ﺍﺭﻛﺾ! ﻣﻦ ﻳﻘﺪﺭ ﺣﻴﺎﺗﻪ — ﻓﺮ!
+sub.8	77|83|ﺃﺣﻤﺪ|ﻣﺤﺴﻦ ﺑﻘﻲ ﻓﻲ ﺍﻟﺪﺍﺧﻞ... ﻳﺎ ﺭﺏ، ﺃﻱ ﻣﺼﻴﺮ ﺟﻠﺒﻨﺎﻩ ﻷﻧﻔﺴﻨﺎ؟!
+sub.9	85|95|ﻣﺤﺴﻦ|ﺃﺣﻤﺪ! ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ! ﻻ ﺗﺘﺮﻛﻮﻧﻲ ﻫﻨﺎ! ﺍﻓﺘﺤﻮﺍ ﺍﻟﺒﺎﺏ! ﺃﻻ ﻳﻮﺟﺪ ﺃﺣﺪ؟!
+oc.0	ﻣﺴﺘﻮﺣﻰ ﻫﺬﻩ ﺍﻟﻠﻌﺒﺔ ﻣﻦ ﺳﺠﻼﺕ ﺍﻟﺸﺮﻃﺔ ﺍﻟﻌﺜﻤﺎﻧﻴﺔ\nﻋﻦ ﺍﻟﻘﺼﻮﺭ ﺍﻟﻤﻠﻌﻮﻧﺔ ﻓﻲ ﺗﺸﺎﺗﻼﺩﺍﻛﺎﺑﻲ ﻭﻓﺎﻧﻴﻜﻮﻱ.\n\nﻓﺴﺮﺕ ﻛﺘﺐ ﺍﻟﺘﺎﺭﻳﺦ ﺻﺎﺋﺪﻱ ﺍﻟﻜﻨﻮﺯ\nﺍﻟﺬﻳﻦ ﺍﻗﺘﺤﻤﻮﺍ ﻭﻓﺮﻭﺍ ﺻﺎﺭﺧﻴﻦ ﻓﻲ ﻣﻨﺘﺼﻒ ﺍﻟﻠﻴﻞ\nﻋﻠﻰ ﺃﻧﻬﻢ "ﺃﺷﺒﺎﺡ ﻣﺰﻳﻔﺔ" ﻭ"ﻟﺼﻮﺹ ﻣﻨﺎﻓﺴﻮﻥ".\n\nﻛﺘﺐ ﺍﻟﺘﺎﺭﻳﺦ ﻛﺬﺑﺖ.\n\nﻟﻢ ﻳﻜﻮﻧﻮﺍ ﻳﻬﺮﺑﻮﻥ ﻣﻦ ﺭﺟﺎﻝ ﺑﺄﻏﻄﻴﺔ —\nﻛﺎﻧﻮﺍ ﻳﻬﺮﺑﻮﻥ ﻣﻦ ﺷﻲﺀ ﻛﺎﻥ ﻣﻮﺟﻮﺩﺍ ﻓﻌﻼ.\n\nﻭﺫﻟﻚ ﺍﻟﺸﻲﺀ ﻻ ﻳﺰﺍﻝ ﻓﻲ ﺍﻟﺪﺍﺧﻞ ﻳﻨﺘﻈﺮﻙ.
+oc.1	ﺍﺳﻤﻲ ﻣﺤﺴﻦ.\nﻗﺮﺭﺕ ﺃﻥ ﺃﺣﻜﻲ ﻣﺎ ﺣﺪﺙ ﻟﻲ ﺗﻤﺎﻣﺎ ﻛﻤﺎ ﻛﺎﻥ، ﻷﻧﻨﻲ ﺗﻌﺒﺖ ﻣﻦ ﻧﻈﺮﺓ ﺍﻟﻨﺎﺱ ﺇﻟﻲ ﻛﺄﻧﻨﻲ ﻣﺠﻨﻮﻥ...
+oc.2	ﻓﻲ ﺗﻠﻚ ﺍﻷﻳﺎﻡ، ﻛﺎﻥ ﺍﻟﺴﻠﻄﺎﻥ ﻣﺮﺍﺩ ﺍﻟﺨﺎﻣﺲ ﻋﻠﻰ ﺍﻟﻌﺮﺵ... ﺃﻧﺎ ﻭﺻﺪﻳﻘﺎﻱ ﺍﻟﻤﻘﺮﺑﺎﻥ ﻣﺤﻴﻲ ﺍﻟﺪﻳﻦ ﻭﺃﺣﻤﺪ ﻛﻨﺎ ﺻﺎﺋﺪﻱ ﻛﻨﻮﺯ ﻧﺒﺤﺚ ﻋﻦ ﺣﻈﻨﺎ ﻓﻲ ﺍﻷﻃﻼﻝ ﻭﺍﻟﻤﺮﺗﻔﻌﺎﺕ ﺍﻟﻨﺎﺋﻴﺔ.
+oc.3	ﻗﺮﺭﻧﺎ ﺯﻳﺎﺭﺓ ﺗﻠﻚ ﺍﻟﻘﺼﺮ ﺍﻟﻤﻬﺠﻮﺭ ﻓﻲ ﺃﻋﻤﺎﻕ ﺍﻟﻐﺎﺑﺔ — ﺍﻟﺬﻱ ﻛﺎﻥ ﺃﻫﻞ ﺍﻟﻘﺮﻳﺔ ﻳﺴﻤﻮﻧﻪ 'ﺍﻟﻤﻠﻌﻮﻥ'.
+oc.4	ﺣﻴﻦ ﻭﺻﻠﻨﺎ ﺇﻟﻰ ﺍﻷﻃﻼﻝ، ﺣﺘﻰ ﻋﻮﺍﺀ ﺍﻟﺮﻳﺢ ﻛﺎﻥ ﻗﺪ ﺗﻐﻴﺮ.
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﺗﺒﺪﻭ ﺷﺒﻪ ﻓﺎﺭﻏﺔ ﻟﻜﻨﻬﺎ ﻛﺎﻓﻴﺔ.
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻭﺟﺪﺕ ﻓﻲ ﺍﻟﻐﺮﻓﺔ ﺏ. ﺗﺒﺪﻭ ﺑﺤﺎﻟﺔ ﺟﻴﺪﺓ.
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻭﺟﺪﺕ ﻓﻲ ﻛﻮﺥ ﺍﻟﺒﺴﺘﺎﻧﻲ.
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻭﺟﺪﺕ ﻓﻲ ﺍﻟﻐﺮﻓﺔ ﺩ. ﻧﺼﻒ ﻣﺸﺤﻮﻧﺔ.
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻗﺪﻳﻤﺔ ﻟﻜﻦ ﻳﺒﺪﻭ ﺃﻧﻬﺎ ﺳﺘﻌﻤﻞ.
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻳﺒﺪﻭ ﺃﻧﻬﺎ ﻣﺸﺤﻮﻧﺔ ﺑﺎﻟﻜﺎﻣﻞ.
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﺗﺒﺪﻭ ﻣﺸﺤﻮﻧﺔ ﺑﺎﻟﻜﺎﻣﻞ. ﺍﻛﺘﺸﺎﻑ ﺭﺍﺋﻊ!
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻧﺼﻒ ﻣﺸﺤﻮﻧﺔ ﻟﻜﻨﻬﺎ ﺻﺎﻟﺤﺔ ﻟﻼﺳﺘﺨﺪﺍﻡ.
+item:Gaz yağı bidonu. Yarısı dolu.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻧﺼﻒ ﻣﺸﺤﻮﻧﺔ.
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﻭﺟﺪﺕ ﺑﺠﺎﻧﺐ ﺍﻟﻨﺎﻓﻮﺭﺓ.
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﺑﺤﺎﻟﺔ ﻣﻤﺘﺎﺯﺓ، ﻣﺸﺤﻮﻧﺔ ﺑﺎﻟﻜﺎﻣﻞ!
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	ﺑﻄﺎﺭﻳﺔ|ﺑﻄﺎﺭﻳﺔ AA. ﺗﺒﺪﻭ ﺑﺤﺎﻟﺔ ﺟﻴﺪﺓ. ﻳﻤﻜﻦ ﺗﺮﻛﻴﺒﻬﺎ ﻓﻲ ﺍﻟﻔﺎﻧﻮﺱ.
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	ﺻﺤﻦ ﻣﺰﺧﺮﻑ|ﺻﺤﻦ ﺧﺰﻓﻲ ﻣﻦ ﺍﻟﻌﻬﺪ ﺍﻟﻌﺜﻤﺎﻧﻲ. ﻣﺘﺼﺪﻉ.
+item:Çengel şeklinde. Neye yaramış belli değil.	ﺧﻄﺎﻑ ﺣﺪﻳﺪﻱ|ﻋﻠﻰ ﺷﻜﻞ ﺧﻄﺎﻑ. ﻏﻴﺮ ﻭﺍﺿﺢ ﻟﻤﺎﺫﺍ ﺍﺳﺘﺨﺪﻡ.
+item:Kırık bir gaz lambası camı.	ﺯﺟﺎﺝ ﻓﺎﻧﻮﺱ ﻗﺪﻳﻢ|ﻟﻮﺡ ﺯﺟﺎﺟﻲ ﻣﻜﺴﻮﺭ ﻣﻦ ﻣﺼﺒﺎﺡ ﺯﻳﺘﻲ.
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	ﺃﺻﻴﺺ ﺯﻫﻮﺭ ﻣﻜﺴﻮﺭ|ﺍﻟﺘﺮﺑﺔ ﺑﺪﺍﺧﻠﻪ ﺟﺎﻓﺔ — ﺷﺘﻠﺔ ﻣﺎﺗﺖ ﻣﻨﺬ ﺳﻨﻮﺍﺕ.
+item:Fildişi tarak. Kırık.	ﻣﺸﻂ ﻣﻜﺴﻮﺭ|ﻣﺸﻂ ﻣﻦ ﺍﻟﻌﺎﺝ. ﻣﻜﺴﻮﺭ.
+item:İçinde fotoğraf yok, sadece çürümüş cam.	ﺇﻃﺎﺭ ﻣﻜﺴﻮﺭ|ﻻ ﺗﻮﺟﺪ ﺻﻮﺭﺓ ﺑﺪﺍﺧﻠﻪ، ﻓﻘﻂ ﺯﺟﺎﺝ ﻣﺘﻌﻔﻦ.
+item:Küçük metal kutu. Açılmıyor.	ﺻﻨﺪﻭﻕ ﻣﻘﻔﻞ|ﺻﻨﺪﻭﻕ ﻣﻌﺪﻧﻲ ﺻﻐﻴﺮ. ﻻ ﻳﻔﺘﺢ.
+item:Tüykalem, mürekkebi hala taze.	ﻗﻠﻢ ﺭﻳﺸﺔ|ﻗﻠﻢ ﺭﻳﺸﺔ — ﺣﺒﺮﻩ ﻣﺎ ﺯﺍﻝ ﻃﺎﺯﺟﺎ.
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	ﺣﻠﻘﺔ ﻣﻔﺎﺗﻴﺢ ﺣﺪﻳﻘﺔ ﺻﺪﺋﺔ|ﻣﻔﺘﺎﺡ ﺑﻮﺍﺑﺔ ﺍﻟﺤﺪﻳﻘﺔ ﻏﻴﺮ ﻣﻮﺟﻮﺩ ﻋﻠﻴﻬﺎ — ﺣﻠﻘﺎﺕ ﻓﺎﺭﻏﺔ ﻓﻘﻂ.
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	ﻣﻘﺺ ﺣﺪﻳﻘﺔ ﺻﺪﺉ|ﻟﻢ ﻳﺴﺘﺨﺪﻡ ﻣﻨﺬ ﻣﺪﺓ ﻃﻮﻳﻠﺔ، ﺻﺪﺉ ﺗﻤﺎﻣﺎ.
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	ﻣﺮﺁﺓ ﺻﺪﺋﺔ|ﻣﺮﺁﺓ ﺑﺤﺠﻢ ﻛﺎﻣﻞ. ﻻ ﺗﺮﻳﺪ ﺃﻥ ﺗﺘﺨﻴﻞ ﻣﺎ ﻳﻨﻌﻜﺲ ﻓﻴﻬﺎ.
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	ﺷﻈﻴﺔ ﺗﻤﺜﺎﻝ ﺣﺠﺮﻱ|ﺟﻨﺎﺡ ﻣﻼﻙ ﻣﻜﺴﻮﺭ. ﺑﺎﺭﺩ ﻭﺭﻃﺐ.
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	ﺧﺘﻢ ﺣﺠﺮﻱ|ﺧﺘﻢ ﻣﻦ ﺍﻟﻌﻬﺪ ﺍﻟﻌﺜﻤﺎﻧﻲ. ﻭﺟﺪ ﻓﻲ ﺍﻟﻐﺮﻓﺔ ﺩ.
+item:Yıllardır kullanılmamış, içi boş.	ﺇﺑﺮﻳﻖ ﻣﺎﺀ ﻣﺘﺼﺪﻉ|ﻟﻢ ﻳﺴﺘﺨﺪﻡ ﻣﻨﺬ ﺳﻨﻮﺍﺕ، ﻓﺎﺭﻍ ﻣﻦ ﺍﻟﺪﺍﺧﻞ.
+item:İçinde bir şey yok, sadece nem kokusu.	ﻗﻔﺎﺯ ﺣﺪﻳﻘﺔ ﻣﺘﻌﻔﻦ|ﻻ ﺷﻲﺀ ﺑﺎﻟﺪﺍﺧﻞ، ﻓﻘﻂ ﺭﺍﺋﺤﺔ ﺍﻟﺮﻃﻮﺑﺔ.
+item:Ne olduğu belli olmayan kumaş kalıntısı.	ﻗﻤﺎﺵ ﻣﺘﻌﻔﻦ|ﺑﻘﺎﻳﺎ ﻗﻤﺎﺵ، ﻳﺴﺘﺤﻴﻞ ﻣﻌﺮﻓﺔ ﻣﺎ ﻛﺎﻧﺖ ﻋﻠﻴﻪ.
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	ﻣﻔﺘﺎﺡ ﺑﻮﺍﺑﺔ ﺍﻟﺤﺪﻳﻘﺔ|ﻣﻔﺘﺎﺡ ﺣﺪﻳﺪﻱ ﻛﺒﻴﺮ ﻭﺛﻘﻴﻞ ﻭﺻﺪﺉ. ﻳﻨﺎﺳﺐ ﻗﻔﻞ ﺍﻟﺒﻮﺍﺑﺔ!
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	ﻣﻔﺘﺎﺡ ﺍﻟﺒﺎﺏ ﺍﻟﺤﺪﻳﺪﻱ|ﻣﻔﺘﺎﺡ ﺍﻟﺒﺎﺏ ﺍﻟﺤﺪﻳﺪﻱ ﺍﻟﺜﻘﻴﻞ ﻓﻲ ﺍﻟﻐﺮﻓﺔ ﺃ. ﺻﺪﺉ ﻟﻜﻨﻪ ﺻﺎﻟﺢ ﻟﻼﺳﺘﺨﺪﺍﻡ.
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	ﻣﻔﺘﺎﺡ ﺍﻟﻤﻤﺮ|ﻣﻔﺘﺎﺡ ﺍﻟﺒﺎﺏ ﺍﻟﺤﺪﻳﺪﻱ ﺍﻟﺜﻘﻴﻞ. ﺻﺪﺉ ﻟﻜﻨﻪ ﺻﺎﻟﺢ ﻟﻼﺳﺘﺨﺪﺍﻡ.
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	ﻣﻔﺘﺎﺡ ﺍﻟﻤﻤﺮ ﺍﻟﺠﺎﻧﺒﻲ|ﻣﻔﺘﺎﺡ ﻧﺤﺎﺳﻲ ﺻﻐﻴﺮ ﻟﺒﺎﺏ ﺍﻟﻐﺮﻓﺔ ﺝ. ﻣﻦ ﻧﻔﺲ ﺍﻟﺨﺰﺍﻧﺔ!
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	ﻣﻔﺘﺎﺡ ﺍﻟﻐﺮﻓﺔ ﺍﻟﺴﺮﻳﺔ|ﻣﻔﺘﺎﺡ ﺑﺎﺏ ﺍﻟﻐﺮﻓﺔ ﺩ. ﻋﻠﻴﻪ ﺭﻣﻮﺯ ﻣﻨﺤﻮﺗﺔ.
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	ﻣﻔﺘﺎﺡ ﺍﻟﺨﺮﻭﺝ|ﻛﺒﻴﺮ، ﺑﺮﻭﻧﺰﻱ ﺍﻟﻠﻮﻥ. ﻳﻨﺎﺳﺐ ﻗﻔﻞ ﺍﻟﺒﺎﺏ ﺗﻤﺎﻣﺎ! ﻭﺟﺪ ﺑﺎﻟﺪﺍﺧﻞ!
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	ﻣﻔﺘﺎﺡ ﺍﻟﺨﺮﻭﺝ|ﻛﺒﻴﺮ، ﺑﺮﻭﻧﺰﻱ ﺍﻟﻠﻮﻥ. ﻳﻨﺎﺳﺐ ﻗﻔﻞ ﺍﻟﺒﺎﺏ ﺗﻤﺎﻣﺎ!
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	ﺟﺮﻳﺪﺓ ﻗﺪﻳﻤﺔ|ﺑﺘﺎﺭﻳﺦ 1887. ﺍﻟﻌﻨﻮﺍﻥ: "ﻫﻞ ﺍﻟﻬﺮﻭﺏ ﻣﻦ ﺍﻟﻘﺼﺮ ﻣﺴﺘﺤﻴﻞ؟"

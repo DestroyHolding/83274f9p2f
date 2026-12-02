@@ -1,0 +1,206 @@
+mmsub	
+mmfoot	By day it hides in its grave. By night it rises and roams.
+btnContinue	► CONTINUE
+btnGameMode	NEW GAME
+btnLore	STORY
+btnControls	CONTROLS
+btnSettings	SETTINGS
+btnCredits	CREDITS
+gamemodeTitle	SELECT GAME MODE
+btnSinglePlayer	NEW GAME
+btnGameModeBack	BACK
+settingsTitle	SETTINGS
+btnSettingsSound	SOUND SETTINGS
+btnSettingsGraphics	GRAPHICS SETTINGS
+btnSettingsSubtitles	SUBTITLES
+btnSettingsLang	LANGUAGE
+btnSettingsBack	BACK
+subtitlesTitle	SUBTITLES
+subtitlesOn	SUBTITLES ON
+subtitlesOff	SUBTITLES OFF
+langTitle	LANGUAGE
+btnLangBack	BACK
+controlsLine	WASD — move\nSHIFT — run\nC — crouch (move quietly)\nMOUSE — look\nE — search / pick up / hide / exit\nF — lantern\nR — swap battery\nCLICK — lock mouse\nESC — pause/resume\nLEFT STICK — move (gamepad)\nRIGHT STICK — look (gamepad)\nA / X — search / pick up / hide / exit (gamepad)\nRT / R2 — run (gamepad)\nB / CIRCLE — crouch (gamepad)\nY / TRIANGLE — lantern (gamepad)\nLB / L1 — swap battery (gamepad)\nSTART — pause/resume (gamepad)
+btnControlsBack	BACK
+gpStatusLabel	INPUT DEVICE
+gpKeyboard	KEYBOARD / MOUSE
+gpGamepad	GAMEPAD
+gpBlocked	BLOCKED (permissions policy)
+loreLabel	A PAGE FROM THE JOURNAL
+pauseTitle	PAUSED
+pauseHint	
+btnPauseResume	▶ RESUME
+btnPauseSettings	SETTINGS
+btnPauseMenu	SAVE & RETURN TO MAIN MENU
+pauseFoot	[ ESC ] to resume
+loadHint	LOADING...
+savingText	SAVING...
+mmtitle	GULYABANİ
+ctrlHud	WASD move / SHIFT run\nMOUSE look / E pick up/search\nC → crouch/stand (toggle, quiet)\nCLICK → lock mouse\nESC → duraklat/devam\nF → lantern / R → swap battery
+storyPrompt	[ CLICK / SPACE ] NEXT
+creditsTitle	CREDITS
+creditsHint	[ CLICK / E ] CONTINUE
+searchClose	[ E ] CLOSE
+searchDrawer	DRAWER — SEARCH
+searchCabinet	CABINET — SEARCH
+searchAlreadyDrawer	[ E ] CLOSE — This drawer was already searched.
+searchAlreadyCabinet	[ E ] CLOSE — This cabinet was already searched.
+searchClickHint	Click or press [ E ] to search
+searchOpenDrawerHint	CLICK — Open the drawer
+searchOpenCabinetHint	CLICK — Open the cabinet
+hudNotes	NOTES
+hudKey	KEY
+hudBattery	BATTERY
+keyNeeded	NEEDED
+keyFound	FOUND
+keyNone	NONE
+pickupNote	[ E ] PICK UP NOTE
+pickupHide	[ E ] HIDE
+pickupExit	[ E ] EXIT
+pickupSearch	[ E ] SEARCH
+pickupOpen	[ E ] OPEN
+pickupApproachDoor	[ E ] APPROACH DOOR
+pickupExitBang	[ E ] EXIT!
+btnRetry	TRY AGAIN
+btnMenu	RETURN TO MAIN MENU
+loadChapterPrefix	CHAPTER 
+loadSubCh1	GRAVE
+loadSubCh2	GARDEN
+hidingMsg	HIDDEN — [E] EXIT
+leftCabinetMsg	LEFT THE CABINET
+batteryDeadMsg	BATTERY DEAD! Insert a new one!
+batterySwappedMsg	New battery inserted! Charge: 85%
+emptySearchMsg	EMPTY — There is nothing inside.
+doorStuckMsg	Jammed...
+doorOpenedSuffix	 OPENED!
+doorLockedMsg	LOCKED — Find the right key!
+needExitKeyMsg	NEED THE EXIT KEY! Search around!
+needGateKeyMsg	NEED THE GARDEN GATE KEY! Search around!
+soundSavedMsg	SOUND SETTINGS SAVED
+graphicsSavedMsg	GRAPHICS SETTINGS SAVED
+batteryOutMsg	BATTERY DEAD!
+spottedMsg	! SPOTTED !
+goToGateHint	\n\n[Go to the large garden gate!]
+goToExitHint	\n\n[Go to the exit door! It knows you now...]
+approachDoorHint	\n\n[Approach the door and press [ E ]!]
+batteryInLanternHint	\n\n[Battery inserted into the lantern! Charge: 80%]
+batteryInInventoryHint	\n\n[Battery added to inventory. Batteries you have: 
+illusionLore	A Trick of the Eye...\n\nWhat seemed safe was never really there. It played with your mind — and now it has pulled you into its own darkness.
+creditsRolePublisher	PUBLISHER
+creditsRoleDev	DEVELOPER
+creditsRoleSound	SOUND DESIGN
+creditsRoleStory	SCREENPLAY
+controlsFoot	[ ESC ] close
+settingsFoot	[ ESC ] close
+langFoot	Changing the language takes effect instantly
+graphicsFoot	Changes take effect after applying
+soundFoot	Sound changes instantly
+graphicsTitle	GRAPHICS
+graphicsQualityLabel	GRAPHICS QUALITY
+qualityVeryLow	VERY LOW
+fovLabel	FIELD OF VIEW (FOV)
+resolutionLabel	RESOLUTION
+sharpnessLabel	SHARPNESS
+graphicsApplyLabel	APPLY
+soundTitle	SOUND
+masterVolumeLabel	MASTER VOLUME
+menuMusicLabel	MENU MUSIC
+effectsVolumeLabel	GAME SOUNDS
+soundApplyLabel	APPLY
+audioHint	CLICK TO ENABLE SOUND
+diffTitle	SELECT DIFFICULTY
+diffNormal	NORMAL
+diffNormalDesc	Classic experience. Balanced AI. Saves at every key moment.
+diffHard	HARD
+diffHardDesc	The ghoul is faster and more aggressive. Saves only at critical moments.
+diffInsane	INSANE
+diffInsaneDesc	No mercy. Only one save at the very start. If you can survive...
+horrorWatch.0	I AM WATCHING YOU
+horrorWatch.1	YOU CANNOT ESCAPE
+horrorWatch.2	DON'T LOOK BACK
+horrorWatch.3	I AM HERE
+horrorWatch.4	STILL THERE
+horrorWatch.5	IT CAN HEAR YOU
+horrorWatch.6	DON'T SLEEP
+horrorWatch.7	WHERE ARE YOU GOING
+intro.0	Midnight. Near the Bosphorus, on the shoreline of Istanbul, whispers echo.
+lorePrimer.0	As a treasure hunter, this mansion is your final stop.
+lorePrimer.1	A massive structure, a massive labyrinth...
+lorePrimer.2	Each room's key is hidden in that room's drawers or cabinets.
+lorePrimer.3	Search the drawers and cabinets, and escape this mansion!
+lorePrimer.4	Click with the mouse to search inside. Maybe a key, maybe something else.
+lorePrimer.5	That massive, furred creature roaming the dark corners: Gulyabani.
+lorePrimer.6	Open every door, find the exit key, and run to the entrance door.
+lorePrimer.7	The entrance door is where you started — top-left of the map.
+lorePrimer.8	Stay quiet. It's looking for you...
+noteLore.0	★ MAP FRAGMENT ★\n'The mansion is split into four. Every room is locked...'\nKeys are hidden in the drawers.
+noteLore.1	★ TREASURE HUNTER'S JOURNAL ★\n'I searched the cabinets for hours. Found the key.'\n'But Gulyabani heard me...'
+noteLore.2	★ OTTOMAN INSCRIPTION ★\n'The last door is in the deepest room. The exit key is there...'\nI say forget it.
+noteLore.3	★ TORN MAP ★\nA large room is marked on the mansion's lower floor.\nRoom D: Is the exit secret here?
+endWin.0	You reached the exit door. The old Ottoman key trembled cold in your hand.
+endWin.1	The lock turned. You stepped out into the morning mist.
+endWin.2	The treasure — still waiting deep in the mansion. But you had to escape.
+endWin.3	One day, you'll come back for the treasure.
+endLose.0	Massive, furred claws gripped your shoulders.
+endLose.1	Gulyabani dragged you into the darkness of the corridor.
+endLose.2	The treasure — perhaps never meant for anyone to take.
+ch2NoteLore.0	★ OTTOMAN INSCRIPTION (GARDEN) ★\n'Outside isn't safe either... it roams the garden too.'\nThe key to the great gate is hidden somewhere.
+ch2NoteLore.1	★ GARDENER'S NOTE ★\n'I hid the key in the shed, but I forgot which one.'\n'Stay in the shadows instead of running in the open.'
+ch2EndWin.0	The heavy iron gate creaked open.
+ch2EndWin.1	The cold night wind hit your face — the mansion is behind you now.
+ch2EndWin.2	Gulyabani's growl faded into the distance, behind the walls.
+ch2EndWin.3	You will never set foot in that garden again.
+ch1To2.0	You left the door behind. The stone floor opens onto a gravel garden.
+ch1To2.1	A vast garden stretches under the moonlight — but you still need a way out.
+ch1To2.2	Tall stone walls surround everything. The only way out: the great garden gate.
+sub.0	2|9.5|MUHIDDIN|Hold on Muhsin, catch your breath! Look at the grandeur of this structure... Not a single vent, not a single window! This is no mere building — it is a tomb!
+sub.1	10.5|17|AHMED|Muhiddin is right... No treasure is to be found in this ruin. There is an ill omen in the air — let us leave at once!
+sub.2	18|32|MUHSIN|Show no cowardice! This map in our satchel leads directly to the treasure hidden by the imperial palace. The silver and gold we have sought for years lies behind that timber. Know this: I shall not retreat a single step until we have that treasure!
+sub.3	35|44|MUHSIN|Help us! What is this?! Ahmed! Muhiddin! Brace against the door — the bolt has shut itself!
+sub.4	45.5|53|AHMED|Muhsin! It will not budge from the outside at all! My God... look at those letters carved into the door!
+sub.5	54.5|63.5|MUHIDDIN|These are no treasure markings! These are vile seals — enchanted, bound in dark sorcery! We have not come to a treasure — we have come to a sealed dungeon!
+sub.6	65|70|AHMED|We have stepped into the Devil's domain! Run — the seal is awakening!
+sub.7	71.5|75.5|MUHIDDIN|Don't look back Ahmed, run! Anyone who values their life — flee!
+sub.8	77|83|AHMED|Muhsin remained inside... Dear God, what fate have we brought upon ourselves?!
+sub.9	85|95|MUHSIN|AHMED! MUHIDDIN! DO NOT LEAVE ME HERE! OPEN THE DOOR! IS THERE NOBODY?!
+oc.0	This game is inspired by Ottoman Police records\nof cursed mansions in Çatladıkapı and Vaniköy.\n\nHistory books explained the treasure hunters\nwho broke in and fled screaming at midnight\nas "fake ghosts" and "rival thieves".\n\nHistory books lied.\n\nThey were not running from men in sheets —\nthey were running from something that was truly there.\n\nAnd that something is still inside, waiting for you.
+oc.1	My name is Muhsin.\nI decided to tell what happened to me exactly as it was, because I am tired of people looking at me like I am mad...
+oc.2	In those days, Sultan Murad V was on the throne... My two close companions Muhiddin and Ahmed and I were treasure hunters, seeking our fortune in ruins and remote highlands.
+oc.3	We decided to visit that desolate mansion deep in the forest — the one the villagers called 'cursed'.
+oc.4	When we reached the ruins, even the howl of the wind had changed.
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	BATTERY|AA battery. Looks low but should work.
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	BATTERY|AA battery. Found in Room B. Looks in good shape.
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	BATTERY|AA battery. Found in the gardener's shed.
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	BATTERY|AA battery. Found in Room D. Half charged.
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	BATTERY|AA battery. Old, but looks like it will still work.
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	BATTERY|AA battery. Feels fully charged.
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	BATTERY|AA battery. Looks fully charged. A great find!
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	BATTERY|AA battery. Half charged but usable.
+item:Gaz yağı bidonu. Yarısı dolu.	BATTERY|AA battery. Half charged.
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	BATTERY|AA battery. Found beside the fountain.
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	BATTERY|AA battery. In great condition, fully charged!
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	BATTERY|AA battery. Looks in good shape. Can be loaded into the lantern.
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	PAINTED PLATE|A ceramic plate from the Ottoman era. Cracked.
+item:Çengel şeklinde. Neye yaramış belli değil.	IRON HOOK|Shaped like a hook. Not clear what it was used for.
+item:Kırık bir gaz lambası camı.	OLD LANTERN GLASS|A broken oil-lamp glass pane.
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	BROKEN FLOWERPOT|The soil inside is dry — a sapling that died years ago.
+item:Fildişi tarak. Kırık.	BROKEN COMB|An ivory comb. Broken.
+item:İçinde fotoğraf yok, sadece çürümüş cam.	BROKEN FRAME|No photo inside, just rotted glass.
+item:Küçük metal kutu. Açılmıyor.	LOCKED BOX|A small metal box. It will not open.
+item:Tüykalem, mürekkebi hala taze.	INK QUILL PEN|A quill pen — the ink is still fresh.
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	RUSTY GARDEN KEYRING|The garden gate key is not on it — just empty rings.
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	RUSTY GARDEN SHEARS|Unused for a long time, completely rusted.
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	RUSTY MIRROR|A full-length mirror. You do not want to imagine what is reflected in it.
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	STONE STATUE FRAGMENT|A broken angel's wing. Cold and damp.
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	STONE SEAL|A seal from the Ottoman era. Found in Room D.
+item:Yıllardır kullanılmamış, içi boş.	CRACKED WATER JUG|Unused for years, empty inside.
+item:İçinde bir şey yok, sadece nem kokusu.	ROTTEN GARDEN GLOVE|Nothing inside, just the smell of damp.
+item:Ne olduğu belli olmayan kumaş kalıntısı.	ROTTED FABRIC|A scrap of cloth, impossible to tell what it once was.
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	GARDEN GATE KEY|A large, heavy, rusted iron key. It fits the gate's lock!
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	IRON DOOR KEY|Key to the heavy iron door in Room A. Rusted but usable.
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	CORRIDOR KEY|Key to the heavy iron door. Rusted but usable.
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	PASSAGE KEY|A small brass key to Room C's door. From the same cabinet!
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	HIDDEN ROOM KEY|Key to Room D's door. Symbols are carved into it.
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	EXIT KEY|Large, bronze-colored. Fits the door's lock perfectly! Found inside!
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	EXIT KEY|Large, bronze-colored. Fits the door's lock perfectly!
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	OLD NEWSPAPER|Dated 1887. Headline: "Is escape from the mansion impossible?"

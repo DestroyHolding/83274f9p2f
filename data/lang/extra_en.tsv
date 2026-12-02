@@ -1,0 +1,295 @@
+quit	QUIT
+set_audio	AUDIO
+set_gfx	VIDEO
+set_ctrl	CONTROLS
+master	Master volume
+music	Music
+sfx	Effects
+fullscreen	Fullscreen
+winsize	Window size
+vsync	VSync
+fps	FPS limit
+rscale	Render scale
+fov	Field of view
+brightness	Brightness
+grain	Film grain
+subtitles	Subtitles
+sens	Look sensitivity
+inverty	Invert Y axis
+reset	Reset keys
+on	ON
+off	OFF
+unlimited	UNLIMITED
+presskey	Press a key… (ESC: cancel)
+act_0	Forward
+act_1	Back
+act_2	Left
+act_3	Right
+act_4	Run / hold breath
+act_5	Crouch
+act_6	Interact
+act_7	Lamp
+act_8	Refill lamp
+padhelp	Gamepad: left stick move · right stick look · A interact · B crouch · Y lamp · LB refill · RT run / hold breath · START pause
+holdbreath	[ {k} ] HOLD YOUR BREATH
+breath	BREATH
+continue_hint	Continue: ENTER / A
+skip_hint	Skip: ENTER / A
+secretMenu	• COLD FILE
+secretHint	The red dragon shows itself only in the dark, to those who kneel.
+cf_sub	Case: "Red Dragon"
+cf_l1	FIRST REPORT
+cf_t1	CRIME SCENE: KORHAN MANSION
+cf_b1	Victim: Vedat Korhan (55), found dead in his study.\n\nA broken wine glass and a jade statue in the room: the Red Dragon.\n\nHis black leather gloves lie in the bin.
+cf_l2	POLICE 1887
+cf_t2	A TREASURE HUNTER'S STATEMENT
+cf_b2	"On the darkest wall of the house I saw a jade dragon. Even the Gulyabani kept away from it.\n\nMy friend touched it bare-handed. He did not see the morning."\n\nClerk's note: The statue was sold to a merchant named Korhan.
+cf_l3	ARCHIVE
+cf_t3	TRAGEDY IN THE KORHAN FAMILY (1999)
+cf_b3	Hikmet Korhan died in a suspicious fire.\n\nThe only person at the scene was the family lawyer, then still a trainee.\n\nOnly one object survived the fire: a jade statue.
+cf_l4	SECRET
+cf_t4	NOTE TO THE DETECTIVE
+cf_b4	If you found this file, you know how to look in the dark.\n\nThe case is not closed. The truth is never on the surface.\n\nCOLD FILES — Destroy Games
+cf_site	OPEN THE COLD FILES SITE
+cf_back	BACK TO THE MANSION
+flashes	Flashing effects
+disc_title	WARNING
+disc_1	This game contains jump scares, loud sounds, blood and disturbing imagery.
+disc_2	Flashing lights may trigger seizures in photosensitive people. Stop playing at once if you feel dizzy or unwell.
+disc_3	Not recommended for people with heart conditions or during pregnancy.
+disc_4	The story and characters are fiction. The Gulyabani is inspired by folk tales.
+disc_tag	Put on your headphones and turn off the lights. If you hear something behind you, turning around is your choice.
+disc_ok	I UNDERSTAND, CONTINUE
+gulaModel	Gulyabani model
+gulaClassic	Classic 2D
+graveSub	A grave torn open from the earth... So this is where the Gulyabani rises every night.
+p_drawer	Open drawer
+p_chest	Open chest
+p_cabinet	Open cabinet
+p_take	Take
+p_hide	Hide
+p_door	Try the door
+p_note	Read note
+p_ring	Look at the ring
+p_lantern	Light the lantern
+p_brazier	Light the brazier
+p_man	Talk to the wounded man
+p_pod	Touch the fallen sphere
+p_coffin	Approach the coffin
+p_gold	Open the chest
+needLanterns	The gate is locked. The road will not open until all three lanterns burn.
+needHalves	The crypt door is locked. You need both halves of the key.
+needBraziers	The seal is unbroken. Light all three braziers.
+lanternLit	Lantern lit
+brazierLit	Brazier lit
+lanternsAllT	THE ROAD OPENS
+lanternsAll	All three lanterns burn. The village gate can be opened now. But the light has drawn the Gulyabani's attention!
+braziersAllT	THE SEAL BREAKS
+braziersAll	Three braziers burn. The coffin chamber and the exit stairs are unlocked. The lair trembles!
+manSavedT	THE WOUNDED MAN
+manSaved	You poured oil over his wound. 'Thank you... I will wait at the end of the road,' he said.
+manLeftT	CONSCIENCE
+manLeft	You turned your back. His breathing faded into the dark.
+goldTaken	The gold is in your pocket. Something is watching you!
+ringTaken	You took the ring. The earth shook, and the Gulyabani howled with rage!
+halvesDone	The halves fit together: the crypt key!
+it_battery	LAMP OIL
+it_battery_d	A full can of lamp oil. For your lantern, or for something else.
+it_half_a	KEY HALF (A)
+it_half_a_d	The handle of a broken iron key. Useless without the other half.
+it_half_b	KEY HALF (B)
+it_half_b_d	The toothed end of a key. Joined to the other half it opens the crypt.
+it_amulet_a	AMULET PIECE (I)
+it_amulet_a_d	A piece of an old amulet with a green stone. It hums, cold and quiet.
+it_amulet_b	AMULET PIECE (II)
+it_amulet_b_d	The second piece of the amulet. It warms when brought near the first.
+it_amulet_c	AMULET PIECE (III)
+it_amulet_c_d	The third piece. Together, the three could seal something away.
+hudAmulet	Amulet
+creditsThanks	SPECIAL THANKS
+obj_lanterns	Road lanterns
+obj_gate	Go to the village gate
+obj_halves	Crypt key halves
+obj_crypt	Go to the crypt door
+obj_braziers	Braziers
+obj_final	Go to the coffin, or leave
+loadSubCh3	The Forest
+loadSubCh4	The Abandoned Village
+loadSubCh5	The Gulyabani's Lair
+loadHint3	Light the road lanterns. Stay in the shadow of the trees.
+loadHint4	Find both halves of the crypt key. The houses are no safer than the forest.
+loadHint5	Light the three braziers. Then decide: flee, burn, seal... or take his place.
+m_chapters	CHAPTERS
+m_endings	ENDINGS
+m_ach	ACHIEVEMENTS
+chapters_hint	Replay a chapter with the choices you had when you first entered it. Different decisions lead to different endings.
+endLabel	ENDING
+sum_man	The wounded man
+sum_man_saved	saved
+sum_man_left	abandoned
+sum_man_none	never met
+sum_ring	The grave ring
+sum_gold	The headman's gold
+sum_taken	taken
+sum_nottaken	left alone
+sum_amulet	Amulet pieces
+sum_notes	Notes read
+sum_found	Endings found
+sum_replay	Every decision changes the ending. Replay an earlier chapter from the Chapters menu and choose differently.
+ach_unlocked	ACHIEVEMENT UNLOCKED
+c_man	A wounded man leans against a tree, his leg caught in a trap. 'Please... if you have lamp oil, pour it on the wound. I can walk again.'
+c_gold	The headman's chest is full of gleaming gold. But the records say the gold is cursed.
+c_ring	A ring with a red stone glints at the edge of the earth. It plainly belongs to the grave.
+c_coffin	Three hollows mark the stone coffin, and a rasp comes from beneath the lid... Decide.
+c_exit	You reach the exit. The chip in your head throbs, and a cyan light flickers in the sky.
+o_man_help	Help him (uses 1 lamp oil)
+o_man_leave	Leave him
+o_back	Never mind
+o_need_oil	no lamp oil
+o_gold_take	Take the gold
+o_gold_leave	Leave it
+o_ring_take	Take the ring
+o_ring_leave	Leave it
+o_cof_seal	Set the amulet and seal it
+o_cof_burn	Burn the bones (2 lamp oil)
+o_cof_ring	Put the ring on
+o_need0	needs three amulet pieces
+o_need1	needs 2 lamp oil
+o_need2	you have no ring
+o_exit_road	Take the village road
+o_exit_chip	Follow the chip's signal
+rb_from	MESSAGE FROM THE CHIP  ·  sender unknown
+rb_msg	Buddy, the aliens abducted you and put a chip in you. Go on, kill the boss. Then find me and let me know.
+rb_keys	WASD: move  ·  Mouse: aim  ·  Left click / SPACE: fire  ·  SHIFT: run  ·  ESC: flee
+rb_win	BOSS DEAD
+rb_win2	The game is over. It was that simple a game.\n\nNow go find him and tell him.
+rb_hp	HP
+rb_wave	WAVE
+rb_dead	YOU DIED
+rb_exit	Flee and go back
+rb_backT	THE CHIP FALLS SILENT
+rb_back	The boss is dead and the chip is quiet. But a tiny signal still blinks inside... you may listen to it once more when you reach the exit.
+rb_fled	The chip goes quiet. The fallen sphere is still there.
+ch2To3.0	The iron gate swung wide. But outside was no salvation.
+ch2To3.1	Behind the mansion lay an endless forest: moonlight, wet leaves, rotting branches.
+ch2To3.2	The Gulyabani's drone came not from the garden now but from between the trees. It knew this forest better than you.
+ch2To3.3	The road to the village was lost in darkness. Without the road lanterns there is no way out.
+ch3To4.0	The third lantern caught. The trees drew back and the stones of the old village road appeared.
+ch3To4.1	In the distance, houses with fallen roofs... No one had left this village. It had emptied in a single night.
+ch3To4.2	In the wind, you heard your own name.
+ch3ToMan.0	The wounded man's whisper stayed in your ear: 'I will wait at the end of the road.'
+ch4To5.0	The crypt's iron door groaned. Cold, earth and old tallow rose from below.
+ch4To5.1	Stone steps descended into darkness. Hundreds of handprints on the walls, all dragged downward.
+ch4To5.2	This was the Gulyabani's lair. And it was not waiting for you... it was at home.
+ch3NoteLore.0	★ THE HUNTER'S LOG ★\n'There were three road lanterns; the villagers lit them every dusk. The day they stopped, the Gulyabani began to walk the road.'
+ch3NoteLore.1	★ THE FALLEN SPHERE ★\nIn the north-east corner a ball fell from the sky. The villagers called it 'Robalien'. Strange things happen to whoever touches it...
+ch3NoteLore.2	★ FROM THE WOUNDED MAN'S POCKET ★\n'Caught in a trap, nobody comes. If someone does, let them help; whoever is left alone in the dark is always its first meal.'
+ch4NoteLore.0	★ THE HEADMAN'S SEAL ★\n'The treasure hunters who took the ring from the Gulyabani's grave lost the village for it. Whoever touches a grave comes back.'
+ch4NoteLore.1	★ THE IMAM'S NOTE ★\n'The amulet has three pieces: one in the forest, two in the village. Together they can seal it. But not without respect.'
+ch4NoteLore.2	★ VILLAGE RECORD ★\n'The gold in the headman's chest is cursed. Whoever takes it, the Gulyabani tracks that night.'
+ch5NoteLore.0	★ WRITING ON THE WALL ★\n'Four roads: Flee. Burn. Seal. Or take his place. Whoever wears the ring thinks himself a guardian.'
+ch5NoteLore.1	★ THE LAST PAGE ★\n'For him to rest: the whole amulet, proof of mercy, and nothing stolen. And whoever does not know the past will fail.'
+endname_escape	ESCAPE
+endhint_escape	Leave the lair without changing anything.
+end_escape.0	You ran up the stairs. Cold air struck your face.
+end_escape.1	The lair door slammed behind you. The Gulyabani howled but did not follow.
+end_escape.2	You survived. But what about what you left behind?
+end_escape.3	The night is over. But it is still down there.
+endname_alone	ALONE
+endhint_alone	Abandon the wounded man in the forest and escape.
+end_alone.0	You climbed the stairs. You remembered the breathing of the man you left in the forest.
+end_alone.1	You walked until dawn. Back in civilisation you told no one what happened.
+end_alone.2	Every night you hear your name in the wind. This time it is not him. It is your conscience.
+end_alone.3	You lived. But you are alone.
+endname_two	TWO SURVIVORS
+endhint_two	Save the wounded man and escape together.
+end_two.0	You found him at the top of the stairs: the wounded man, his leg bound, a lantern burning on the oil you gave him.
+end_two.1	'You did not leave me,' he said. 'I will not leave you.'
+end_two.2	Shoulder to shoulder, you walked toward the first light of morning.
+end_two.3	Two went in, two came out. In this house that is a rare thing.
+endname_greed	GREED
+endhint_greed	Take the headman's gold and run.
+end_greed.0	The gold in your pockets was heavy and clinked with every step. Still, you escaped.
+end_greed.1	The night you began counting the gold at home, you heard heavy breathing outside the door.
+end_greed.2	The Gulyabani tracks everything that is stolen.
+end_greed.3	The gold still shines. You do not.
+endname_betrayal	BETRAYAL
+endhint_betrayal	Save the wounded man, then take the gold.
+end_betrayal.0	The wounded man came out with you. And he heard the gold in your pockets.
+end_betrayal.1	'Half is mine,' he said at first. Then: 'All of it is mine.'
+end_betrayal.2	You woke alone at the forest's edge before dawn. Your pockets were empty. Beside you, a note: 'Thanks for the oil.'
+end_betrayal.3	In the dark, both kindness and greed demand their price.
+endname_ash	ASH
+endhint_ash	Burn the bones in the coffin with two cans of oil.
+end_ash.0	You pushed back the coffin lid. The thing inside lay like a dry skeleton... but its eye sockets followed you.
+end_ash.1	You poured out two cans of oil and threw your lantern.
+end_ash.2	Flames climbed to the ceiling. The Gulyabani's scream rang through the lair, then stopped.
+end_ash.3	What remained was the smell of ash and a silence no one could explain.
+endname_guardian	THE NEW GUARDIAN
+endhint_guardian	Take the ring from the grave and wear it at the coffin.
+end_guardian.0	The moment you slid on the ring, something cold filled your veins.
+end_guardian.1	The bones crumbled to dust. You had taken the Gulyabani's place, and understood far too late.
+end_guardian.2	Your fingers lengthened. Your voice turned into a drone in your throat.
+end_guardian.3	Now you are the one who rises. The next victim is whoever opens this door next.
+endname_seal	THE SEAL
+endhint_seal	Seal the coffin with all three amulet pieces.
+end_seal.0	You set the three amulet pieces into the hollows of the coffin. Green light ran from stone to stone.
+end_seal.1	The lid crashed shut. Scratching came from within, then stopped.
+end_seal.2	The Gulyabani sleeps. But seals weaken once a century.
+end_seal.3	The village will sleep soundly tonight.
+endname_peace	PEACE
+endhint_peace	Seal him having stolen nothing, learned the past, saved the wounded man and completed the amulet.
+end_peace.0	You set the amulet upon the coffin. This time the green light burned calm, not angry.
+end_peace.1	The Gulyabani's shade appeared at the coffin. His hand reached for your shoulder, not harshly, but like a farewell.
+end_peace.2	'My grave was undisturbed,' he whispered. 'My name was remembered. I can go.'
+end_peace.3	A drone rose, and the lair sank into silence. For the first time in years, the village's dawn prayer was read in peace.
+endname_stars	BEYOND THE STARS
+endhint_stars	Kill the Robalien boss and follow the chip's signal.
+end_stars.0	At the exit you felt the chip throb. The sky split with cyan light.
+end_stars.1	A ship hovered above the forest. At its door stood the man who had been taken before you.
+end_stars.2	'You killed the boss,' he said. 'I had already found you. Come, you have a lot to report.'
+end_stars.3	The Gulyabani is far behind. Ahead lies a far bigger story.
+ach_0	Curious
+ach_0_d	Open your first drawer, cabinet or chest.
+ach_1	Hold Your Breath
+ach_1_d	Hide in a wardrobe or a bush.
+ach_2	Out of the Mansion
+ach_2_d	Finish chapter 1.
+ach_3	The Garden Gate
+ach_3_d	Finish chapter 2.
+ach_4	The Grave Awakens
+ach_4_d	Witness the Gulyabani rise from his grave.
+ach_5	Through the Woods
+ach_5_d	Finish chapter 3.
+ach_6	Lightbearer
+ach_6_d	Light all three road lanterns.
+ach_7	Secret of the Village
+ach_7_d	Finish chapter 4.
+ach_8	Mercy
+ach_8_d	Save the wounded man.
+ach_9	Cold Heart
+ach_9_d	Leave the wounded man to his fate.
+ach_10	Greedy
+ach_10_d	Take the headman's gold.
+ach_11	Forbidden Ring
+ach_11_d	Take the ring from the grave.
+ach_12	Amulet Complete
+ach_12_d	Find all three amulet pieces.
+ach_13	Historian
+ach_13_d	Read 12 notes in one playthrough.
+ach_14	Master of Braziers
+ach_14_d	Light the three braziers in the lair.
+ach_15	First Ending
+ach_15_d	Reach any ending.
+ach_16	Five Roads
+ach_16_d	See 5 different endings.
+ach_17	Every Ending
+ach_17_d	See every ending.
+ach_18	Shadowless
+ach_18_d	Finish a chapter without ever hiding.
+ach_19	Fearless
+ach_19_d	Finish the game on Insane.
+ach_20	File Opened
+ach_20_d	Find the Cold Files secret.
+ach_21	Boss Dead
+ach_21_d	Defeat the Robalien boss.

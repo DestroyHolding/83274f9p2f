@@ -1,0 +1,295 @@
+quit	ÇIKIŞ
+set_audio	SES
+set_gfx	GÖRÜNTÜ
+set_ctrl	KONTROLLER
+master	Ana ses
+music	Müzik
+sfx	Efektler
+fullscreen	Tam ekran
+winsize	Pencere boyutu
+vsync	Dikey senkron (VSync)
+fps	FPS sınırı
+rscale	Çözünürlük ölçeği
+fov	Görüş açısı
+brightness	Parlaklık
+grain	Film greni
+subtitles	Altyazılar
+sens	Bakış hassasiyeti
+inverty	Dikey ekseni ters çevir
+reset	Varsayılan tuşlar
+on	AÇIK
+off	KAPALI
+unlimited	SINIRSIZ
+presskey	Bir tuşa bas… (ESC: vazgeç)
+act_0	İleri
+act_1	Geri
+act_2	Sol
+act_3	Sağ
+act_4	Koş / nefesini tut
+act_5	Çömel
+act_6	Etkileşim
+act_7	Gaz lambası
+act_8	Gaz yağı doldur
+padhelp	Gamepad: sol çubuk yürü · sağ çubuk bak · A etkileşim · B çömel · Y lamba · LB doldur · RT koş / nefes tut · START duraklat
+holdbreath	[ {k} ] NEFESİNİ TUT
+breath	NEFES
+continue_hint	Devam: ENTER / A
+skip_hint	Geç: ENTER / A
+secretMenu	• SOĞUK DOSYA
+secretHint	Kızıl ejder yalnızca karanlıkta, diz çökene görünür.
+cf_sub	Vaka: "Kızıl Ejder"
+cf_l1	İLK RAPOR
+cf_t1	OLAY YERİ: KORHAN YALISI
+cf_b1	Maktul: Vedat Korhan (55). Çalışma odasında ölü bulundu.\n\nOdada kırık bir şarap kadehi ve yeşim taşından bir heykel var: Kızıl Ejder.\n\nÇöp kutusunda maktulün siyah deri eldivenleri.
+cf_l2	ZAPTİYE 1887
+cf_t2	BİR DEFİNECİNİN İFADESİ
+cf_b2	"Köşkün en karanlık duvarında yeşim bir ejder gördüm. Gulyabani bile ona yaklaşmıyordu.\n\nArkadaşım ona çıplak elle dokundu. Sabaha çıkamadı."\n\nKayda düşülen not: Heykel, Korhan adlı bir tüccara satılmıştır.
+cf_l3	ARŞİV
+cf_t3	KORHAN AİLESİNDE TRAJEDİ (1999)
+cf_b3	Hikmet Korhan şüpheli bir yangında hayatını kaybetti.\n\nOlay yerindeki tek kişi, o sırada henüz stajyer olan aile avukatıydı.\n\nYangından sağlam çıkan tek eşya: yeşim bir heykel.
+cf_l4	GİZLİ
+cf_t4	DEDEKTİFE NOT
+cf_b4	Bu dosyayı bulduysan karanlıkta bakmayı biliyorsun demektir.\n\nDava henüz kapanmadı. Gerçekler asla yüzeyde değildir.\n\nCOLD FILES — Destroy Games
+cf_site	COLD FILES SİTESİNİ AÇ
+cf_back	KONAĞA DÖN
+flashes	Ani ışık parlamaları
+disc_title	UYARI
+disc_1	Bu oyun ani korku sahneleri, yüksek sesler, kan ve rahatsız edici görüntüler içerir.
+disc_2	Yanıp sönen ışıklar, ışığa duyarlı kişilerde nöbete yol açabilir. Baş dönmesi veya rahatsızlık hissedersen oynamayı hemen bırak.
+disc_3	Kalp rahatsızlığı olanlara ve hamilelere tavsiye edilmez.
+disc_4	Hikâye ve karakterler kurgudur. Gulyabani, halk anlatılarından esinlenilmiştir.
+disc_tag	Kulaklığını tak, ışığı söndür. Arkandan bir ses gelirse dönüp dönmemek sana kalmış.
+disc_ok	ANLADIM, DEVAM ET
+gulaModel	Gulyabani görünümü
+gulaClassic	Klasik 2D
+graveSub	Toprağı oyulmuş bir mezar... Demek Gulyabani her gece buradan hortluyor.
+p_drawer	Çekmeceyi aç
+p_chest	Sandığı aç
+p_cabinet	Dolabı aç
+p_take	Al
+p_hide	Saklan
+p_door	Kapıyı dene
+p_note	Notu oku
+p_ring	Yüzüğe bak
+p_lantern	Feneri yak
+p_brazier	Mangalı yak
+p_man	Yaralıyla konuş
+p_pod	Düşen küreye dokun
+p_coffin	Tabuta yaklaş
+p_gold	Sandığı aç
+needLanterns	Kapı kilitli. Üç yol fenerini yakmadan yol açılmaz.
+needHalves	Mahzen kapısı kilitli. Anahtarın iki yarısını bulmalısın.
+needBraziers	Mühür kırılmadı. Üç mangalı yakmalısın.
+lanternLit	Fener yandı
+brazierLit	Mangal yandı
+lanternsAllT	YOL AÇILDI
+lanternsAll	Üç fener de yandı. Köy yolunun kapısı artık açılabilir. Ama ışık, Gulyabani'nin de dikkatini çekti!
+braziersAllT	MÜHÜR KIRILDI
+braziersAll	Üç mangal yandı. Tabut odasının ve çıkış merdiveninin kilidi çözüldü. İn sarsıldı!
+manSavedT	YARALI ADAM
+manSaved	Gaz yağını yarasına döktün. 'Sağ ol... Yolun sonunda bekleyeceğim,' dedi.
+manLeftT	VİCDAN
+manLeft	Arkanı döndün. Onun nefesi karanlıkta kayboldu.
+goldTaken	Altınlar cebinde. Biri seni izliyor!
+ringTaken	Yüzüğü aldın. Toprak titredi: Gulyabani öfkeyle uğuldadı!
+halvesDone	İki yarım birleşti: mahzen anahtarı!
+it_battery	GAZ YAĞI
+it_battery_d	Dolu bir gaz yağı bidonu. Fenerin için ya da başka bir şey için.
+it_half_a	ANAHTAR YARISI (A)
+it_half_a_d	Kırık bir demir anahtarın tutacak kısmı. Diğer yarısı olmadan işe yaramaz.
+it_half_b	ANAHTAR YARISI (B)
+it_half_b_d	Anahtarın dişli kısmı. Diğer yarıyla birleşirse mahzenin kapısını açar.
+it_amulet_a	TILSIM PARÇASI (I)
+it_amulet_a_d	Yeşil taşlı eski bir tılsımın parçası. Soğuk ve sessiz titriyor.
+it_amulet_b	TILSIM PARÇASI (II)
+it_amulet_b_d	Tılsımın ikinci parçası. Birinciyle yan yana gelince ısınıyor.
+it_amulet_c	TILSIM PARÇASI (III)
+it_amulet_c_d	Tılsımın üçüncü parçası. Üçü bir araya gelirse bir şeyi mühürleyebilir.
+hudAmulet	Tılsım
+creditsThanks	ÖZEL TEŞEKKÜR
+obj_lanterns	Yol fenerleri
+obj_gate	Köy yolu kapısına git
+obj_halves	Mahzen anahtarı yarımları
+obj_crypt	Mahzen kapısına git
+obj_braziers	Mangallar
+obj_final	Tabuta git ya da çık
+loadSubCh3	Orman
+loadSubCh4	Terk Edilmiş Köy
+loadSubCh5	Gulyabani'nin İni
+loadHint3	Yol fenerlerini yak. Ağaçların gölgesinde kal; açık yolda koşma.
+loadHint4	Mahzen anahtarının iki yarısını bul. Evlerin içi ormandan daha güvenli sayılmaz.
+loadHint5	Üç mangalı yak. Sonra kararını ver: kaç, yak, mühürle... ya da onun yerine geç.
+m_chapters	BÖLÜMLER
+m_endings	SONLAR
+m_ach	BAŞARIMLAR
+chapters_hint	Bir bölümü, o bölüme ilk girdiğin andaki tercihlerinle yeniden oynayabilirsin. Farklı kararlar farklı sonlara götürür.
+endLabel	SON
+sum_man	Yaralı adam
+sum_man_saved	kurtarıldı
+sum_man_left	bırakıldı
+sum_man_none	hiç karşılaşılmadı
+sum_ring	Mezardaki yüzük
+sum_gold	Muhtarın altını
+sum_taken	alındı
+sum_nottaken	dokunulmadı
+sum_amulet	Tılsım parçaları
+sum_notes	Okunan notlar
+sum_found	Bulunan sonlar
+sum_replay	Her karar sonu değiştirir. Bölümler menüsünden önceki bir bölümü yeniden oynayıp farklı tercihler dene.
+ach_unlocked	BAŞARIM AÇILDI
+c_man	Ağaca yaslanmış yaralı bir adam; bacağı bir kapanda sıkışmış. 'Lütfen... gaz yağın varsa yarama dök, yürüyebilirim.'
+c_gold	Muhtarın sandığı, gün ışığı gibi parlayan altınla dolu. Ama defterler bu altının lanetli olduğunu yazıyor.
+c_ring	Toprağın kenarında kırmızı taşlı bir yüzük parlıyor. Mezara ait olduğu belli.
+c_coffin	Taş tabutun üstünde üç oyuk var, kapağın altından hırıltı geliyor... Kararını ver.
+c_exit	Çıkışa vardın. Beynindeki çip zonkluyor; gökyüzünde cyan bir ışık titriyor.
+o_man_help	Yardım et (1 gaz yağı harcanır)
+o_man_leave	Onu bırak
+o_back	Vazgeç
+o_need_oil	gaz yağın yok
+o_gold_take	Altınları al
+o_gold_leave	Dokunma
+o_ring_take	Yüzüğü al
+o_ring_leave	Dokunma
+o_cof_seal	Tılsımı yerleştir ve mühürle
+o_cof_burn	Kemikleri yak (2 gaz yağı)
+o_cof_ring	Yüzüğü parmağına tak
+o_need0	üç tılsım parçası gerekir
+o_need1	2 gaz yağı gerekir
+o_need2	yüzüğün yok
+o_exit_road	Köy yoluna çık
+o_exit_chip	Çipin sinyalini izle
+rb_from	ÇİPTEN MESAJ  ·  gönderen: bilinmiyor
+rb_msg	Dostum, uzaylılar tarafından kaçırıldın ve sana çip taktılar. İşte git, boss'u öldür. Daha sonra beni bul, bana haber ver.
+rb_keys	WASD: hareket  ·  Fare: nişan  ·  Sol tık / SPACE: ateş  ·  SHIFT: koş  ·  ESC: kaç
+rb_win	BOSS ÖLDÜ
+rb_win2	Oyun bitti. Öyle basit bir oyundu.\n\nŞimdi git, onu bul ve haber ver.
+rb_hp	CAN
+rb_wave	DALGA
+rb_dead	ÖLDÜN
+rb_exit	Kaç ve geri dön
+rb_backT	ÇİP SUSTU
+rb_back	Boss öldü, çip sustu. Ama içinde küçük bir sinyal hâlâ yanıp sönüyor... Çıkışa vardığında onu bir kez daha dinleyebilirsin.
+rb_fled	Çipin sesi kesildi. Düşen küre hâlâ orada.
+ch2To3.0	Demir kapı ardına kadar açıldı. Ama dışarısı kurtuluş değildi.
+ch2To3.1	Konağın arkasında sonsuz bir orman uzanıyordu: ay ışığı, ıslak yapraklar, çürümüş dallar.
+ch2To3.2	Gulyabani'nin uğultusu artık bahçeden değil, ağaçların arasından geliyordu. O, ormanı senden iyi biliyordu.
+ch2To3.3	Köye giden yol karanlıkta kaybolmuştu. Yol fenerlerini yakmadan çıkış yok.
+ch3To4.0	Üçüncü fener yandı. Ağaçlar çekildi ve eski köy yolunun taşları göründü.
+ch3To4.1	Uzakta çatıları çökmüş evler... Bu köyü kimse bırakıp gitmemişti; köy bir gecede boşalmıştı.
+ch3To4.2	Rüzgârın içinde kendi adını duydun.
+ch3ToMan.0	Yaralı adamın fısıltısı kulağında kaldı: 'Yolun sonunda bekleyeceğim.'
+ch4To5.0	Mahzenin demir kapısı gıcırdadı. Aşağıdan soğuk, toprak ve eski mum kokusu yükseldi.
+ch4To5.1	Taş basamaklar karanlığa iniyordu. Duvarlarda yüzlerce el izi vardı; hepsi aşağıya doğru sürünmüştü.
+ch4To5.2	Burası Gulyabani'nin yuvasıydı. Ve o seni beklemiyordu... evindeydi.
+ch3NoteLore.0	★ AVCININ DEFTERİ ★\n'Ormanda üç yol feneri vardı; köylüler akşamları yakardı. Yakmayı bıraktıkları gün Gulyabani yoldan geçmeye başladı.'
+ch3NoteLore.1	★ DÜŞEN KÜRE ★\nKuzeydoğu köşede gökten bir top düşmüş. Köylüler 'Robalien' dedi. Dokunanın başına tuhaf şeyler geliyormuş...
+ch3NoteLore.2	★ YARALININ CEBİNDEN ★\n'Kapana düştüm, kimse gelmiyor. Biri gelirse yardım etsin; karanlıkta yalnız kalan hep o şeyin ilk lokması olur.'
+ch4NoteLore.0	★ MUHTARIN MÜHRÜ ★\n'Gulyabani'nin yüzüğünü mezardan çıkaran hazine avcıları köyü bu yüzden kaybetti. Mezara dokunan geri döner.'
+ch4NoteLore.1	★ İMAMIN NOTU ★\n'Tılsımın üç parçası var: biri ormanda, ikisi köyde. Üçü bir araya gelirse mühürleyebilirsin. Ama ona saygı göstermeden olmaz.'
+ch4NoteLore.2	★ KÖY DEFTERİ ★\n'Muhtarın sandığındaki altın lanetli. Kim alırsa, o gece Gulyabani onun izini sürer.'
+ch5NoteLore.0	★ DUVARDAKİ YAZI ★\n'Dört yol: Kaç. Yak. Mühürle. Ya da onun yerine geç. Yüzüğü takan kendini bekçi sanır.'
+ch5NoteLore.1	★ SON SAYFA ★\n'Huzura kavuşması için: tılsımın tamamı, merhametin kanıtı ve hiçbir şeyin çalınmamış olması. Geçmişi bilmeyen de başaramaz.'
+endname_escape	KAÇIŞ
+endhint_escape	Hiçbir şeyi değiştirmeden inden çık.
+end_escape.0	Merdivenleri koşarak çıktın. Soğuk hava yüzüne çarptı.
+end_escape.1	Arkanda inin kapısı kapandı. Gulyabani uğuldadı ama peşinden gelmedi.
+end_escape.2	Hayatta kaldın. Peki ya geride bıraktıkların?
+end_escape.3	Bu gece bitti. Ama o hâlâ orada.
+endname_alone	YALNIZ KURTULUŞ
+endhint_alone	Yaralı adamı ormanda bırakıp çık.
+end_alone.0	Merdivenleri çıktın. Ormanda bıraktığın adamın nefesini hatırladın.
+end_alone.1	Sabaha kadar yürüdün. Köye ulaştığında kimseye ne olduğunu anlatmadın.
+end_alone.2	Her gece rüzgârda adını duyuyorsun. Bu kez o değil, vicdanın.
+end_alone.3	Sağ kaldın ama yalnızsın.
+endname_two	İKİ CAN
+endhint_two	Yaralı adamı kurtar ve birlikte çık.
+end_two.0	Merdivenin başında onu buldun: yaralı adam, bacağı sarılı, elinde senin verdiğin gaz yağıyla yanan bir fener.
+end_two.1	'Bırakmadın beni,' dedi. 'Ben de seni bırakmam.'
+end_two.2	Omuz omuza, sabahın ilk ışığına doğru yürüdünüz.
+end_two.3	İki kişi girdi, iki kişi çıktı. Bu konakta bu çok nadir görülür.
+endname_greed	AÇGÖZLÜLÜK
+endhint_greed	Muhtarın altınlarını al ve kaç.
+end_greed.0	Cebindeki altınlar ağırdı; her adımda şıngırdadı. Yine de kaçtın.
+end_greed.1	Evde altınları saymaya başladığın gece kapının dışında ağır bir nefes duydun.
+end_greed.2	Gulyabani, çalınan her şeyin izini sürer.
+end_greed.3	Altınlar hâlâ parlıyor. Sen artık değilsin.
+endname_betrayal	İHANET
+endhint_betrayal	Yaralıyı kurtar, sonra altınları al.
+end_betrayal.0	Yaralı adam seninle birlikte çıktı. Ve cebindeki altınların şıngırtısını duydu.
+end_betrayal.1	'Yarısı benim,' dedi önce. Sonra: 'Hepsi benim.'
+end_betrayal.2	Sabaha karşı ormanın kıyısında yalnız uyandın. Cebin boştu. Yanında bir not: 'Gaz yağı için sağ ol.'
+end_betrayal.3	Karanlıkta iyilik de açgözlülük de bedel ister.
+endname_ash	KÜL
+endhint_ash	Tabuttaki kemikleri iki gaz yağıyla yak.
+end_ash.0	Tabutun kapağını ittin. İçindeki şey kuru bir iskelet gibi yatıyordu... ama göz çukurları seni izledi.
+end_ash.1	İki bidon gaz yağını üzerine döktün ve fenerini fırlattın.
+end_ash.2	Alevler tavana kadar yükseldi. Gulyabani'nin çığlığı tüm in boyunca yankılandı, sonra sustu.
+end_ash.3	Geriye kül kokusu ve kimsenin açıklayamadığı bir sessizlik kaldı.
+endname_guardian	YENİ BEKÇİ
+endhint_guardian	Mezardan yüzüğü al ve tabutun başında tak.
+end_guardian.0	Yüzüğü parmağına geçirdiğin an soğuk bir şey damarlarına doldu.
+end_guardian.1	Kemikler toza dönüştü. Gulyabani'nin yerine geçtin ve bunu çok geç anladın.
+end_guardian.2	Parmakların uzadı. Sesin boğazında bir uğultuya dönüştü.
+end_guardian.3	Artık hortlayan sensin. Sıradaki kurban, bu kapıyı aralayan bir sonraki oyuncu.
+endname_seal	MÜHÜR
+endhint_seal	Üç tılsım parçasıyla tabutu mühürle.
+end_seal.0	Üç tılsım parçasını tabutun üstündeki oyuklara yerleştirdin. Yeşil ışık taştan taşa yayıldı.
+end_seal.1	Kapak gürültüyle kapandı. İçeriden kazıma sesleri geldi, sonra kesildi.
+end_seal.2	Gulyabani uyudu. Ama mühürler yüzyılda bir zayıflar.
+end_seal.3	Köy bu gece rahat uyuyacak.
+endname_peace	HUZUR
+endhint_peace	Hiçbir şey çalmadan, geçmişi öğrenerek, yaralıyı kurtarıp tılsımı tamamlayarak mühürle.
+end_peace.0	Tılsımı tabutun üstüne yerleştirdin. Bu kez yeşil ışık öfkeli değil, sakin yandı.
+end_peace.1	Gulyabani'nin gölgesi tabutun başında belirdi. Eli omzuna uzandı; sert değil, vedaya benzer biçimde.
+end_peace.2	'Mezarım bozulmadı,' diye fısıldadı. 'Adım unutulmadı. Gidebilirim.'
+end_peace.3	Bir uğultu duyuldu ve in sessizliğe gömüldü. Köyün sabah ezanı yıllar sonra ilk kez huzurla okundu.
+endname_stars	YILDIZLARIN ARDINDA
+endhint_stars	Robalien'in boss'unu öldür ve çipin sinyalini izle.
+end_stars.0	Çıkışa vardığında çipin zonkladığını hissettin. Gökyüzü cyan bir ışıkla yarıldı.
+end_stars.1	Ormanın üstünde bir gemi bekliyordu. Kapıda, senden önce kaçırılan adam duruyordu.
+end_stars.2	'Boss'u öldürdün,' dedi. 'Seni zaten bulmuştum. Gel, haber verecek çok şeyin var.'
+end_stars.3	Gulyabani çok geride kaldı. Önünde çok daha büyük bir hikâye var.
+ach_0	Meraklı
+ach_0_d	İlk çekmeceyi, dolabı ya da sandığı aç.
+ach_1	Nefesini Tut
+ach_1_d	Bir dolapta ya da çalıda saklan.
+ach_2	Konaktan Çıkış
+ach_2_d	1. bölümü bitir.
+ach_3	Bahçe Kapısı
+ach_3_d	2. bölümü bitir.
+ach_4	Mezar Uyandı
+ach_4_d	Gulyabani'nin mezardan çıkışını gör.
+ach_5	Ormanın İçinden
+ach_5_d	3. bölümü bitir.
+ach_6	Yol Gösterici
+ach_6_d	Üç yol fenerini de yak.
+ach_7	Köyün Sırrı
+ach_7_d	4. bölümü bitir.
+ach_8	Vicdan
+ach_8_d	Yaralı adamı kurtar.
+ach_9	Soğuk Kalp
+ach_9_d	Yaralı adamı yazgısına bırak.
+ach_10	Açgözlü
+ach_10_d	Muhtarın altınlarını al.
+ach_11	Yasak Yüzük
+ach_11_d	Mezardaki yüzüğü al.
+ach_12	Tılsım Tamam
+ach_12_d	Tılsımın üç parçasını da bul.
+ach_13	Tarihçi
+ach_13_d	Tek oyunda 12 not oku.
+ach_14	Mangalların Efendisi
+ach_14_d	İn'deki üç mangalı yak.
+ach_15	İlk Son
+ach_15_d	Herhangi bir sona ulaş.
+ach_16	Beş Yol
+ach_16_d	5 farklı son gör.
+ach_17	Her Son
+ach_17_d	Tüm sonları gör.
+ach_18	Gölgesiz
+ach_18_d	Hiç saklanmadan bir bölümü bitir.
+ach_19	Gözü Kara
+ach_19_d	Çıldırtıcı zorlukta oyunu bitir.
+ach_20	Dosya Açıldı
+ach_20_d	Cold Files sırrını bul.
+ach_21	Boss Öldü
+ach_21_d	Robalien'in boss'unu yen.

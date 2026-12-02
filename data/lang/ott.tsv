@@ -1,0 +1,198 @@
+mmsub	
+btnContinue	► DEVAM ET
+mmfoot	Gündüzleri kabre dâhil olur. Geceleri ise hortlayıp zuhur eyler.
+btnGameMode	YENİ OYUN
+btnLore	HİKAYE
+btnControls	İDARE USULLERI
+btnSettings	TENZILAT
+btnCredits	TEŞEKKÜRİYYAT
+gamemodeTitle	OYUN TARZI İNTİHAB EYLEYİN
+btnSinglePlayer	YENİ OYUN
+btnGameModeBack	RÜCİ
+settingsTitle	TENZİLAT
+btnSettingsSound	SES TENZİLATI
+btnSettingsGraphics	RESİM TENZİLATI
+btnSettingsSubtitles	ALTYAZILAR
+btnSettingsLang	DİL / LANGUAGE
+btnSettingsBack	RÜCİ
+subtitlesTitle	ALTYAZILAR
+subtitlesOn	ALTYAZILAR MEFTUH
+subtitlesOff	ALTYAZILAR MESDUD
+langTitle	DİL / LANGUAGE
+btnLangBack	RÜCİ
+controlsLine	WASD — hareket\nSHIFT — koş\nC — çömel (hareketi hafif kıl)\nMOUSE — nazar et\nE — araştır / al / ihticab et / huruc et\nF — gaz lambası\nR — gaz yağı tedarik et\nCLICK — fareyi mahfuz kıl\nESC — tevakkuf/devam\nSOL ANALOG — hareket (gamepad)\nSAĞ ANALOG — nazar et (gamepad)\nA / X — araştır / al / ihticab et / huruc et (gamepad)\nRT / R2 — koş (gamepad)\nB / DAİRE — çömel (gamepad)\nY / ÜÇGEN — gaz lambası (gamepad)\nLB / L1 — gaz yağı tedarik et (gamepad)\nSTART — tevakkuf/devam (gamepad)
+btnControlsBack	RÜCİ
+gpStatusLabel	GİRİŞ VASITESİ
+gpKeyboard	KLAVYE / FARE
+gpGamepad	GAMEPAD
+gpBlocked	MAHDUDİYET (izin nizamı)
+loreLabel	RUZNAMEDEN BİR SAYFA
+pauseTitle	TEVAKKUF
+pauseHint	
+btnPauseResume	▶ DEVAM ET
+btnPauseSettings	TENZİLAT
+btnPauseMenu	KAYDET VE ANA MENÜYE RÜCİ ET
+pauseFoot	[ ESC ] ile devam et
+loadHint	YÜKLENİYOR...
+savingText	KAYDEDİLİYOR...
+mmtitle	GULYABANİ
+ctrlHud	WASD hareket / SHIFT koş\nMOUSE nazar et / E al/araştır\nC → çömel/kalk (hafif hareket)\nCLICK → fare mahfuz\nESC → tevakkuf/devam\nF → gaz lambası / R → gaz yağı tedarik
+storyPrompt	[ TIKLA / BOŞLUK ] İLERİ
+creditsTitle	TEŞEKKÜRİYYAT
+creditsHint	[ TIKLA / E ] MÜRUR
+searchClose	[ E ] KAPAT
+searchDrawer	ÇEKMECE — ARAŞTIR
+searchCabinet	DOLAP — ARAŞTIR
+searchAlreadyDrawer	[ E ] KAPAT — Bu çekmece daha evvel arandı.
+searchAlreadyCabinet	[ E ] KAPAT — Bu dolap daha evvel arandı.
+searchClickHint	Lambanı gezdirip bir nesne görünce üstüne tıkla
+searchOpenDrawerHint	TIKLA — Çekmeceyi küşad et
+searchOpenCabinetHint	TIKLA — Dolabı küşad et
+hudNotes	TEZKIRE
+hudKey	ANAHTAR
+hudBattery	GAZ YAĞI
+keyNeeded	ARANACAK
+keyFound	BULUNDU
+keyNone	MEVCUT DEĞİL
+pickupNote	[ E ] TEZKİREYİ AL
+pickupHide	[ E ] İHTİCAB ET
+pickupExit	[ E ] HURUC
+pickupSearch	[ E ] ARAŞTIR
+pickupOpen	[ E ] KÜŞAD ET
+pickupApproachDoor	[ E ] KAPIYA TAKRİB EYLEYİN
+pickupExitBang	[ E ] HURUC!
+btnRetry	TEKRAR CEHD ET
+btnMenu	ANA MENÜYE RÜCİ
+loadChapterPrefix	BÖLÜM 
+loadSubCh1	KABİR
+loadSubCh2	BAHÇE
+hidingMsg	İHTİCAB ETTİNİZ — [E] HURUC
+leftCabinetMsg	DOLABI TERK ETTİN
+batteryDeadMsg	GAZ YAĞI BİTTİ! Yeni gaz yağı tedarik eyle!
+batterySwappedMsg	Yeni gaz yağı tedarik edildi! Şarj: 85%
+emptySearchMsg	HALİ — İçinde hiçbir nesne mevcut değil.
+doorStuckMsg	Sıkışmış...
+doorOpenedSuffix	 KÜŞAD OLDU!
+doorLockedMsg	MESDUDİYET — Doğru anahtarı bul!
+needExitKeyMsg	HURUC ANAHTARI LAZIM! Araştır!
+needGateKeyMsg	BAHÇE KAPISI ANAHTARI LAZIM! Araştır!
+soundSavedMsg	SES TENZİLATI KAYDEDİLDİ
+graphicsSavedMsg	RESİM TENZİLATI KAYDEDİLDİ
+batteryOutMsg	GAZ YAĞI BİTTİ!
+spottedMsg	! İDRAK EDİLDİNİZ !
+goToGateHint	\n\n[Kebir bahçe kapısına git!]
+goToExitHint	\n\n[Huruc kapısına git! O artık seni biliyor...]
+approachDoorHint	\n\n[Kapıya takrib eyle ve [ E ] tuşuna bas!]
+batteryInLanternHint	\n\n[Gaz yağı lambaya dolduruldu! Şarj: 80%]
+batteryInInventoryHint	\n\n[Gaz yağı stoğuna ilâve edildi. Mevcut gaz yağın adedi: 
+illusionLore	Göz Yanılması...\n\nEmniyet içinde sandığın şey orada değildi. O, zihninle iştigal etti — ve şimdi seni kendi zulmetine cezb etti.
+creditsRolePublisher	NAŞİR
+creditsRoleDev	MÜNŞİ
+creditsRoleSound	SES TASMİMİ
+creditsRoleStory	SENARYO
+controlsFoot	[ ESC ] kapat
+settingsFoot	[ ESC ] kapat
+langFoot	Dil tebdili anında tesir eyler
+graphicsFoot	Tebdilat tatbikten sonra tesir eyler
+soundFoot	Ses anında tebeddül eder
+graphicsTitle	RESİM
+graphicsQualityLabel	RESİM KALİTESİ
+qualityVeryLow	ÇOK DÜŞÜK
+fovLabel	GÖRÜŞ SAHASI (FOV)
+resolutionLabel	ÇÖZÜNÜRLÜK
+sharpnessLabel	NETLEME
+graphicsApplyLabel	TATBİK ET
+soundTitle	SES
+masterVolumeLabel	ANA SES
+menuMusicLabel	MENÜ MUSİKİSİ
+effectsVolumeLabel	OYUN SESLERİ
+soundApplyLabel	TATBİK ET
+audioHint	SESİ AÇMAK İÇİN TIKLA
+diffTitle	ZORLUK İNTİHAB EYLEYİN
+diffNormal	MUTEDİL
+diffNormalDesc	Klasik tecrübe. Mütevazin yapay zeka. Her mühim noktada kayıt.
+diffHard	MÜŞKİL
+diffHardDesc	Gulyabani daha süratli ve saldırgandır. Yalnız buhrani anlarda kayıt.
+diffInsane	CİNNET
+diffInsaneDesc	Merhamet mevcut değil. Yalnız bidayette bir kayıt. Hayatta kalabilirsen...
+intro.0	Gece yarısıdır. Boğaziçi'ne yakın deniz sahilinde fısıltılar aksetmektedir.
+lorePrimer.0	Defineci sıfatıyla bu konak, senin son menzilindir.
+lorePrimer.1	Azametli bir bina, azametli bir labirent...
+lorePrimer.2	Her odanın anahtarı o odanın çekmeceleri yahut dolaplarında pinhândır.
+lorePrimer.3	Dolapları, çekmeceleri taharri et ve bu köşkten firar eyle!
+lorePrimer.4	Fare ile tıkla, içini araştır. Belki anahtar, belki sair bir nesne.
+lorePrimer.5	Zulmetli köşelerde cevelan eden o azametli, tüylü mahluk: Gulyabani.
+lorePrimer.6	Cümle kapıları aç, çıkış anahtarını bul ve giriş kapısına koş.
+lorePrimer.7	Giriş kapısı evvelce geldiğin mahaldedir — haritanın sol üstünde.
+lorePrimer.8	Sakin ol. O, seni arayıp duruyor...
+noteLore.0	★ HARİTA PARÇASI ★\n'Konak dörde münkasimdir. Her oda mesdud...'\nAnahtarlar çekmecelerde pinhândır.
+noteLore.1	★ DEFİNECİNİN RUZNAMESİ ★\n'Dolapları saatlerce aradım. Anahtar zuhur etti.'\n'Lakin Gulyabani işitti...'
+noteLore.2	★ OSMANLI YAZITI ★\n'Son kapı, en derin odadadır. Çıkış anahtarı oradadır...'\nKayd-ı hayalden berî kılmak müreccahtır.
+noteLore.3	★ YIRTIK HARİTA ★\nKonağın alt katında kebir bir oda işaretlenmiş.\nOda D: Çıkışın esrarı burada mı?
+endWin.0	Çıkış kapısına vasıl oldun. Eski Osmanlı anahtarı buz gibi elinde titredi.
+endWin.1	Kilit döndü. Sabah sisi içinde hârice çıktın.
+endWin.2	Define — konağın a'mâkında intizar eder. Lakin buradan firâr etmen icap ediyordu.
+endWin.3	Bir gün, defineyi almak için avdet edeceksin.
+endLose.0	Azametli tüylü pençeler omuzlarına yapıştı.
+endLose.1	Gulyabani seni koridorun zulmetine sürükledi.
+endLose.2	Define — belki hiçbir kimsenin alması için tanzim edilmemişti.
+ch2NoteLore.0	★ OSMANLI YAZITI (BAHÇE) ★\n'Hariç dahi emniyet içinde değil... O, bahçede de cevelan eder.'\nKebir kapının anahtarı bir mahalde pinhândır.
+ch2NoteLore.1	★ BAHÇİVANIN TEZKİRESİ ★\n'Kulübede anahtarı sakladım lakin hangisinde unuttum.'\n'Fezâda koşmak yerine sâyede kal.'
+ch2EndWin.0	Ağır demir kapı gıcırdayarak infitah etti.
+ch2EndWin.1	Soğuk gece rüzgârı yüzüne çarptı — konak artık geride kaldı.
+ch2EndWin.2	Gulyabani'nin uğultusu uzaklarda, duvarların ardında münkesim oldu.
+ch2EndWin.3	Bir daha asla o bahçeye kadem basmayacaksın.
+ch1To2.0	Kapıyı ardında bıraktın. Taş zemin çakıllı bir bahçeye müntehi oluyor.
+ch1To2.1	Ay ziyasında azametli bir bahçe uzanıyor — lakin buradan da bir çıkış lazım.
+ch1To2.2	Yüksek taş duvarlar her ciheti sarıyor. Yegâne çıkış: kebir bahçe kapısı.
+sub.0	2|9.5|MUHİDDİN|Dur hele Muhsin, nefes al! Şu binanın heybetine bak... Ne bir delik var ne bir pencere! Bu binalık değil, adeta bir makberdir!
+sub.1	10.5|17|AHMED|Muhiddin haklıdır... Bu viranede define aranmaz. Havada uğursuz bir koku var, gelin avdet edelim!
+sub.2	18|32|MUHSİN|Cenâbet etmeyin! Heybenin içindeki bu harita, doğrudan saray-ı hümayunun definesine rehberlik eyler. Yıllardır aradığımız sim ve zer şu ahşabın gerisindedir. Biliniz ki o hazineyi almadan bir adım bile avdet etmem!
+sub.3	35|44|MUHSİN|İmdad! Bu ne hâldir?! Ahmed! Muhiddin! Kapıya dayanınız, sürgü kendi kendine kapandı!
+sub.4	45.5|53|AHMED|Muhsin! Haricden zerre kımıldamıyor şu bab! Aman Allah'ım... Kapıya nakşolunmuş şu hurufata bak!
+sub.5	54.5|63.5|MUHİDDİN|Bunlar nişân-ı defîne değildir! Tılsımlı ve vefkî yapılmış süflî mühürlerdir! Biz hazineye değil, mühürlenmiş bir mahbese geldik!
+sub.6	65|70|AHMED|Şeytanın mülküne kadem bastık! Kaçınız, mühür uyanıyor!
+sub.7	71.5|75.5|MUHİDDİN|Arkana bakma Ahmed, seğirt! Canını seven firâr eylesin!
+sub.8	77|83|AHMED|Muhsin derunda kaldı... Yâ Rabb, ne belâya duçar olduk böyle?!
+sub.9	85|95|MUHSİN|AHMED! MUHİDDİN! BIRAKMAYIN BENİ BURADA! AÇIN BABIN! KİMSE YOK MUDUR?!
+oc.0	Bu oyun; Çatladıkapı ve Vaniköy'deki menhûs köşklerde\nvukû bulan Osmanlı Zaptiye mazbatalarından mülhemdir.\n\nTarih kitabları, ol köşklere sızan definecilerin\ngece nısfında mecnun gibi karakola sığınmalarını\n"sahte hortlaklar" ve "hasım hırsızlar" diye tefsir eyledi.\n\nTarih kitabları yalan söyledi.\n\nOnlar kefenlenmiş eşhâsdan değil,\nhakikaten anda mevcût olan bir şeyden firar ediyordu.\n\nVe ol şey hâlâ dâhilde sizi intizar eyliyor.
+oc.1	Ben Muhsin'im.\nHalkın bana dîvâne nazarıyla bakmasından usandığım için başıma gelenleri olduğu gibi nakletmeye azmeyledim...
+oc.2	O zamânlar tahtda V. Murâd Hân bulunuyordu... İki yakın refîkim Muhiddin ve Ahmed ile dağlarda, bayırlarda, harabelerde define arayan bir taifeden idik.
+oc.3	Köy halkının 'uğursuz' dediği, ormanın derûnundaki ol harâbe köşke gitmeye karar verdik.
+oc.4	Harâbeye vasıl olduğumuzda havanın uğultusu bile tebeddül etmişti.
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	GAZ YAĞI|AA pil. Az kalmış gibi görünür lakin kâfi gelir.
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	GAZ YAĞI|AA pil. B odasında derdest edildi. Hâli iyi görünüyor.
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	GAZ YAĞI|Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	GAZ YAĞI|Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	GAZ YAĞI|AA pil. Kadimdir lakin işe yarar gibi görünüyor.
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	GAZ YAĞI|AA pil. Tamamen meşhun gibi hissettiriyor.
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	GAZ YAĞI|AA pil. Tamamen dolu görünüyor. Mükemmel bir keşif!
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	GAZ YAĞI|AA pil. Yarı şarjlı lakin işe yarar.
+item:Gaz yağı bidonu. Yarısı dolu.	GAZ YAĞI|Gaz yağı bidonu. Yarısı dolu.
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	GAZ YAĞI|Gaz yağı bidonu. Çeşmenin kenarında bulundu.
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	GAZ YAĞI|AA pil. Mükemmel hâlde, tamamen dolu!
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	GAZ YAĞI|AA pil. Hâli iyi görünüyor. Gaz lambasına takılabilir.
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	ÇİNİ TABAK|Osmanlı devrinden kalma çini tabak. Çatlak.
+item:Çengel şeklinde. Neye yaramış belli değil.	DEMİR ÇENGEL|Çengel şeklinde. Ne işe yaradığı meçhul.
+item:Kırık bir gaz lambası camı.	ESKİ LAMBA CAMI|Kırık bir gaz lambası camı.
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	KIRIK SAKSIYA|Toprağı kurumuş, yıllar evvel helâk olmuş bir fidan.
+item:Fildişi tarak. Kırık.	KIRIK TARAK|Fildişi tarak. Kırık.
+item:İçinde fotoğraf yok, sadece çürümüş cam.	KIRIK ÇERÇEVE|İçinde resim yok, yalnız çürümüş cam.
+item:Küçük metal kutu. Açılmıyor.	KİLİTLİ KUTU|Küçük demir kutu. Küşad olmuyor.
+item:Tüykalem, mürekkebi hala taze.	MÜREKKEP KALEMİ|Tüykalem, mürekkebi hâlâ taze.
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	PASLANAN BAHÇE ANAHTARLIĞI|Bahçe kapısının anahtarı yok üstünde — yalnız boş halkalar.
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	PASLANAN BAHÇE MAKASI|Uzun müddettir kullanılmamış, büsbütün paslanmış.
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	PASLANAN AYNA|Boy aynası. İçinde ne göründüğünü hayale getirmek istemiyorsun.
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	TAŞ HEYKEL PARÇASI|Kırık melek kanadı. Soğuk ve rutubetli.
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	TAŞ MÜHÜR|Osmanlı devrinden kalma mühür. D odasında bulundu.
+item:Yıllardır kullanılmamış, içi boş.	ÇATLAMAK TESTI|Yıllardır kullanılmamış, içi hâli.
+item:İçinde bir şey yok, sadece nem kokusu.	ÇÜRÜK BAHÇE ELDİVENİ|İçinde bir nesne yok, yalnız rutubet kokusu.
+item:Ne olduğu belli olmayan kumaş kalıntısı.	ÇÜRÜK KUMAŞ|Ne olduğu belli olmayan kumaş kalıntısı.
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	BAHÇE KAPISI ANAHTARI|Büyük, ağır, paslı demir anahtar. Kapı kilidine mutabık!
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	DEMİR KAPI ANAHTARI|A odasındaki ağır demir kapının anahtarı. Paslı lakin işe yarar.
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	KORIDOR ANAHTARI|Ağır demir kapının anahtarı. Paslanmış lakin işe yarar.
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	GEÇİT ANAHTARI|C odasının kapısına mahsus küçük sarı anahtar. Aynı dolaptan!
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	MAHFI ODA ANAHTARI|D odasının kapısına ait anahtar. Üstünde hakkâk semboller mevcut.
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	HURUC ANAHTARI|Büyük, tunç renkli. Kapı kilidine tamamen mutabık! İçeride derdest edildi!
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	HURUC ANAHTARI|Büyük, tunç renkli. Kapı kilidine tamamen mutabık!
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	ESKİ GAZETE|1887 tarihli. Başlık: "Konaktan firâr mümkün mü?"

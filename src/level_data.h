@@ -1,0 +1,148 @@
+// tools/extract.js tarafından üretildi
+#pragma once
+struct ItemDef{const char*id,*name,*desc;};
+struct SearchDef{int x,y,type,facing;ItemDef items[3];};
+struct HideDef{int x,y,type,facing;};
+struct PointDef{float x,y;};
+struct DoorDef{int x,y;const char*key,*label,*keyhole;};
+static const int CH1_W=36, CH1_H=32;
+static const char* CH1_ROWS[]={
+"111111111111111111111111111111111111",
+"100000100001000001000001000100000001",
+"101101101101011001011011010101110101",
+"101000000100001000011000010000010101",
+"100011110111011101101101011111010001",
+"101000000000000100000001000001011101",
+"101011101111011101011001110101000101",
+"100000100000000001000000010101110101",
+"101100101101110101011010010000010101",
+"100001100001000100001011011101000101",
+"101010001111011101101000000101111101",
+"101011100000000000001111010000000011",
+"100010111101110111001001011111011101",
+"101000000000100000011011000000100101",
+"101011110111101111001101110111010101",
+"100000000100001000010000010001010001",
+"101110110101101011010111011101000101",
+"100010000100100000010001000001010101",
+"101011111011110111011101111101011101",
+"101000000000000001000000000000000001",
+"101101110111101111010111011101110101",
+"100100010000000100010000000000001001",
+"101111011101111011011101110111101101",
+"100000000000000000000000000000000001",
+"101101110110110101101101011011011101",
+"100000011000000000000001000000000001",
+"101110111011101110111011101110111011",
+"100000000000000000000000000000000001",
+"101101011011010110101011010110101101",
+"100000000000010000000000000000000001",
+"101011101011011011010110110101101001",
+"111111111111111111111111111111111111",
+};
+static const SearchDef CH1_SEARCH[]={
+{5,3,FUR_DRAWER,2,{{"kapi_a","KORIDORUN ANAHTARI","Ağır, demirden dövülmüş. Dişleri derin oyulmuş, başında osmanlıca bir harf kazınmış. Pas kokuyor ama kilide girecek gibi görünüyor."}}},
+{19,4,FUR_CABINET,1,{{"rumuz","ESKİ GAZETE","1887 tarihli. Başlık: \"Konaktan kaçış imkansız mı?\""}}},
+{14,8,FUR_CABINET,1,{{"kapi_a","DEMIR KAPININ ANAHTARI","Kalın demir, ağır bir anahtar. Üstündeki pas lekesi eski ve köklü. Kilide takılıp çevrildiğinde gıcırdayacak gibi duruyor — bu konak, demir kokan kapılarla dolu."}}},
+{15,7,FUR_DRAWER,2,{{"battery","GAZ YAĞI","Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir."}}},
+{13,11,FUR_DRAWER,2,{{"bos","KIRIK TARAK","Fildişi tarak. Kırık."}}},
+{28,6,FUR_CABINET,1,{{"kapi_c","DEHLIZ ANAHTARI","Küçük, pirinç renkli bir anahtar. Dişleri ince ve kıvrımlı, bir tür özel kilit için yapılmış. Üstünde yılların verdiği yeşilimsi bir renk var."},{"battery","GAZ YAĞI","Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor."}}},
+{30,12,FUR_DRAWER,0,{{"battery","GAZ YAĞI","Gaz yağı bidonu. Doluymuş gibi geliyor."}}},
+{26,15,FUR_CABINET,2,{{"bos","KİLİTLİ KUTU","Küçük metal kutu. Açılmıyor."}}},
+{5,17,FUR_DRAWER,0,{{"kapi_d","GİZLİ ODA ANAHTARI","Üstünde gizemli semboller oyulmuş garip bir anahtar. Dişleri olağandışı bir desenle kesilmiş. Hangi kapıya ait olduğunu anlamak zor — ama bu konak'ta bu anahtar bir yere ait olmak zorunda."}}},
+{11,19,FUR_CABINET,2,{{"battery","GAZ YAĞI","Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli."}}},
+{18,19,FUR_DRAWER,1,{{"kapi_e","ESKİ PASLAYAN ANAHTAR","Küçük, tamamen paslamış bir anahtar. Dişleri kaba ve köhne. Ahşap bir kapının kilidine uyacak şekilde kesilmiş — ama bu konakta ahşap kapılar sayılamayacak kadar çok."}}},
+{25,23,FUR_CABINET,2,{{"main_key","BÜYÜK TUNÇ ANAHTAR","Büyük ve ağır, tunç renkli bir anahtar. Sapı özenle işlenmiş, dişleri derin ve karmaşık. Bu anahtar, bu konağın en büyük kilidine uyacak şekilde dövülmüş gibi hissettiriyor."}}},
+{31,21,FUR_DRAWER,3,{{"battery","GAZ YAĞI","Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!"}}},
+{32,23,FUR_DRAWER,2,{{"bos","TAŞ MÜHÜRLEYİCİ","Osmanlı döneminden kalma mühür. D odasında bulundu."},{"battery","GAZ YAĞI","Gaz yağı bidonu. D odasında bulundu. Yarısı dolu."}}},
+{3,13,FUR_DRAWER,2,{{"bos","ÇÜRÜMÜş KUMAŞ","Ne olduğu belli olmayan kumaş kalıntısı."}}},
+{22,14,FUR_CABINET,1,{{"bos","BOYANMIŞ TABAK","Osmanlı döneminden kalma çini tabak. Çatlak."},{"battery","GAZ YAĞI","Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor."}}},
+{8,24,FUR_DRAWER,0,{{"bos","DEMIR KANCA","Çengel şeklinde. Neye yaramış belli değil."}}},
+{15,25,FUR_CABINET,2,{{"bos","PASLİ AYNA","Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun."}}},
+};
+static const HideDef CH1_HIDE[]={
+{4,2,FUR_WARDROBE,1},
+{15,2,FUR_WARDROBE,1},
+{28,2,FUR_WARDROBE,1},
+{5,8,FUR_LOCKER,0},
+{23,8,FUR_LOCKER,2},
+{10,13,FUR_WARDROBE,0},
+{26,14,FUR_WARDROBE,0},
+{8,19,FUR_LOCKER,1},
+{20,19,FUR_LOCKER,2},
+{32,20,FUR_WARDROBE,0},
+{13,23,FUR_WARDROBE,2},
+{29,23,FUR_LOCKER,3},
+};
+static const PointDef CH1_PATROL[]={
+{1.5f,1.5f},{1.5f,3.5f},{3.5f,1.5f},{2.5f,2.5f},{3.5f,1.5f},{5.5f,1.5f},{7.5f,1.5f},{3.5f,3.5f},{5.5f,3.5f},{7.5f,3.5f},{3.5f,5.5f},{5.5f,5.5f},{7.5f,5.5f},{9.5f,1.5f},{11.5f,1.5f},{9.5f,3.5f},{11.5f,3.5f},{9.5f,5.5f},{11.5f,5.5f},{1.5f,7.5f},{1.5f,9.5f},{3.5f,9.5f},{5.5f,9.5f},{7.5f,9.5f},{3.5f,11.5f},{5.5f,11.5f},{9.5f,9.5f},{11.5f,9.5f},{9.5f,11.5f},{11.5f,11.5f},
+};
+static const int CH2_W=36, CH2_H=32;
+static const char* CH2_ROWS[]={
+"111111111111111111111111111111111111",
+"111111111111111111111111111111111111",
+"100000000000000000000000000000000001",
+"100000000000000000000000000000000001",
+"100000100100011110011100000000000001",
+"100100100100010000000100000100000001",
+"100000000001000000000000001000000001",
+"100000001001000000000000000000000001",
+"100000000000010000000100000000000001",
+"100000000000011110011100000000000001",
+"100010000000000000000000000011100001",
+"100000000000000000000000000000000001",
+"100000000001000000000000000000000001",
+"100000000001000000000001000000000001",
+"100000100000000000000000000100010001",
+"100000100000000000000000000000000001",
+"100010000001000000000000000010001001",
+"100000000000000000000100100001000001",
+"100000000000000000000000000100000001",
+"100100000000001000000100100000000001",
+"100000000000000000000010011010000001",
+"100100001000001000000000010000000001",
+"100000000100001000000100100100000001",
+"100000000100000000000100000100000001",
+"100000000000100000000000000000000001",
+"100000000000000000000000101000000001",
+"100000000000000000000000000000000001",
+"100000000000000000000000000000000001",
+"100000000000000000000000000000000001",
+"100000000000000000000000000000000001",
+"100000000000000000000000000000000001",
+"111111111111111111111111111111111111",
+};
+static const SearchDef CH2_SEARCH[]={
+{7,14,FUR_CABINET,1,{}},
+{31,10,FUR_CABINET,2,{}},
+{10,23,FUR_CABINET,0,{}},
+{11,25,FUR_DRAWER,1,{{"battery","GAZ YAĞI","Gaz yağı bidonu. Bahçıvan kulübesinde bulundu."}}},
+{26,23,FUR_DRAWER,3,{{"bos","PASLI BAHÇE MAKASI","Uzun süredir kullanılmamış, tamamen paslanmış."}}},
+{28,25,FUR_CABINET,3,{{"battery","GAZ YAĞI","Gaz yağı bidonu. Yarısı dolu ama işe yarar."}}},
+{3,20,FUR_DRAWER,2,{{"bos","KIRIK SAKSI","İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan."}}},
+{32,20,FUR_CABINET,3,{{"bos","TAŞ HEYKEL PARÇASI","Bir meleğin kırık kanadı. Soğuk ve nemli."}}},
+{10,6,FUR_DRAWER,1,{{"battery","GAZ YAĞI","Gaz yağı bidonu. Çeşmenin kenarında bulundu."}}},
+{25,6,FUR_CABINET,1,{{"bos","ÇÜRÜMÜŞ BAHÇE ELDİVENİ","İçinde bir şey yok, sadece nem kokusu."}}},
+{17,17,FUR_DRAWER,2,{{"bos","ESKİ FENER CAMI","Kırık bir gaz lambası camı."}}},
+};
+static const HideDef CH2_HIDE[]={
+{5,20,FUR_BUSH,2},
+{30,15,FUR_BUSH,3},
+{13,10,FUR_BUSH,1},
+{23,17,FUR_BUSH,0},
+{8,8,FUR_BUSH,2},
+{20,22,FUR_BUSH,1},
+{31,25,FUR_BUSH,3},
+};
+static const PointDef CH2_PATROL[]={
+{25.5f,5.5f},{4.5f,8.5f},{10.5f,8.5f},{28.5f,8.5f},{7.5f,11.5f},{13.5f,11.5f},{19.5f,11.5f},{25.5f,11.5f},{31.5f,11.5f},{4.5f,14.5f},{13.5f,14.5f},{19.5f,14.5f},{25.5f,14.5f},{7.5f,17.5f},{13.5f,17.5f},{19.5f,17.5f},{31.5f,17.5f},{4.5f,20.5f},{10.5f,20.5f},{16.5f,20.5f},{31.5f,20.5f},{4.5f,23.5f},{13.5f,23.5f},{19.5f,23.5f},{25.5f,23.5f},{7.5f,26.5f},{13.5f,26.5f},{19.5f,26.5f},{25.5f,26.5f},{31.5f,26.5f},{10.5f,29.5f},{19.5f,29.5f},{28.5f,29.5f},
+};
+static const DoorDef CH1_DOORS[]={
+{7,5,"kapi_a","AĞIR DEMİR KAPISI","Kapı tamamen demirden. Anahtar deliği derin ve oval — dişleri geniş, ağır bir anahtar bekliyor gibi. Pas, deliğin kenarından içeri doğru yayılmış."},
+{24,9,"kapi_b","ÇÜRÜK TAHTA KAPISI","Tahta çatlamış ama kilit sağlam. Anahtar deliği yuvarlak ve küçük, çevresinde koyu bir leke var. Bu kapı, bir süre önce zorlandı — tahta üstündeki tırnaklar bunu gösteriyor."},
+{8,16,"kapi_c","PAS TUTMUŞ KAPISI","Kilit yüzüğü pirinçten, delik ince ve dar. Küçük dişli bir anahtar istiyor. Deliğin içinde hafif bir yeşil parıltı seçiliyor — eski pirinç pasının yansıması belki."},
+{18,21,"kapi_d","GİZLİ ODA KAPISI","Kapı yüzeyi soğuk taş gibi. Kilit garip şekilli — anahtar deliği yuvarlak değil, köşeli ve içinde semboller oyulmuş. Sıradan bir anahtar bu kilide girmez."},
+{13,19,"kapi_e","ÇÜRÜK MEŞE KAPISI","Meşe kapının yüzeyinden ter damlıyor. Kilit eski ve geniş, deliğin içinde pas parçaları birikmiş. Kaba dişli bir anahtar gerekiyor."},
+{1,0,"main_key","ÇIKIŞ KAPISI","Kapının kilidi tunçtan. Geniş, derin bir anahtar deliği. Dişlerin izi derin ve karmaşık — bu kilit için özel yapılmış büyük bir anahtar lazım."},
+};
+static const DoorDef CH2_DOORS[]={ {17,31,"gate_key","BÜYÜK BAHÇE KAPISI","Büyük demir kapının kilidi devasa. Anahtar deliği çift katlı — dıştan büyük bir dişli çember, içten de ince bir oluk. Bu kapı kolay açılmaz."}, {18,31,"gate_key","BÜYÜK BAHÇE KAPISI",""} };

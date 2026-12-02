@@ -1,0 +1,198 @@
+mmsub	
+btnContinue	► 続ける
+mmfoot	昼は墓に潜み、夜になると起き上がり徘徊する。
+btnGameMode	ニューゲーム
+btnLore	ストーリー
+btnControls	操作方法
+btnSettings	設定
+btnCredits	クレジット
+gamemodeTitle	ゲームモードを選択
+btnSinglePlayer	ニューゲーム
+btnGameModeBack	戻る
+settingsTitle	設定
+btnSettingsSound	サウンド設定
+btnSettingsGraphics	グラフィック設定
+btnSettingsSubtitles	字幕
+btnSettingsLang	言語 / LANGUAGE
+btnSettingsBack	戻る
+subtitlesTitle	字幕
+subtitlesOn	字幕 オン
+subtitlesOff	字幕 オフ
+langTitle	言語 / LANGUAGE
+btnLangBack	戻る
+controlsLine	WASD — 移動\nSHIFT — 走る\nC — しゃがむ（静かに移動）\nマウス — 視点操作\nE — 調べる / 拾う / 隠れる / 出る\nF — ランタン\nR — 電池交換\nクリック — マウスをロック\nESC — 一時停止/再開\n左スティック — 移動（ゲームパッド）\n右スティック — 視点操作（ゲームパッド）\nA / X — 調べる / 拾う / 隠れる / 出る（ゲームパッド）\nRT / R2 — 走る（ゲームパッド）\nB / 丸 — しゃがむ（ゲームパッド）\nY / 三角 — ランタン（ゲームパッド）\nLB / L1 — 電池交換（ゲームパッド）\nSTART — 一時停止/再開（ゲームパッド）
+btnControlsBack	戻る
+gpStatusLabel	入力デバイス
+gpKeyboard	キーボード / マウス
+gpGamepad	ゲームパッド
+gpBlocked	ブロック中（許可ポリシー）
+loreLabel	日記の一ページ
+pauseTitle	一時停止
+pauseHint	
+btnPauseResume	▶ 再開
+btnPauseSettings	設定
+btnPauseMenu	保存してメインメニューへ
+pauseFoot	[ ESC ] で再開
+loadHint	読み込み中...
+savingText	保存中...
+mmtitle	GULYABANİ
+ctrlHud	WASD 移動 / SHIFT 走る\nマウス 視点操作 / E 拾う・調べる\nC → しゃがむ/立つ（切替、静音）\nクリック → マウスロック\nESC → 一時停止/再開\nF → ランタン / R → 電池交換
+storyPrompt	[ クリック / スペース ] 次へ
+creditsTitle	クレジット
+creditsHint	[ クリック / E ] 続ける
+searchClose	[ E ] 閉じる
+searchDrawer	引き出し — 調べる
+searchCabinet	キャビネット — 調べる
+searchAlreadyDrawer	[ E ] 閉じる — この引き出しはすでに調べた。
+searchAlreadyCabinet	[ E ] 閉じる — このキャビネットはすでに調べた。
+searchClickHint	ランタンを動かし、何か見えたらクリック
+searchOpenDrawerHint	クリック — 引き出しを開ける
+searchOpenCabinetHint	クリック — キャビネットを開ける
+hudNotes	メモ
+hudKey	鍵
+hudBattery	電池
+keyNeeded	必要
+keyFound	発見
+keyNone	なし
+pickupNote	[ E ] メモを拾う
+pickupHide	[ E ] 隠れる
+pickupExit	[ E ] 出る
+pickupSearch	[ E ] 調べる
+pickupOpen	[ E ] 開ける
+pickupApproachDoor	[ E ] ドアに近づく
+pickupExitBang	[ E ] 出口！
+btnRetry	再挑戦
+btnMenu	メインメニューに戻る
+loadChapterPrefix	チャプター 
+loadSubCh1	墓
+loadSubCh2	庭
+hidingMsg	隠れた — [E] 出る
+leftCabinetMsg	キャビネットから出た
+batteryDeadMsg	電池切れ！新しい電池を入れて！
+batterySwappedMsg	新しい電池を入れた！充電：85%
+emptySearchMsg	空 — 中には何もない。
+doorStuckMsg	詰まっている...
+doorOpenedSuffix	 開いた！
+doorLockedMsg	施錠されている — 正しい鍵を見つけろ！
+needExitKeyMsg	出口の鍵が必要！周囲を調べろ！
+needGateKeyMsg	庭の門の鍵が必要！周囲を調べろ！
+soundSavedMsg	サウンド設定を保存しました
+graphicsSavedMsg	グラフィック設定を保存しました
+batteryOutMsg	電池切れ！
+spottedMsg	！発見された！
+goToGateHint	\n\n[大きな庭の門へ行け！]
+goToExitHint	\n\n[出口のドアへ行け！もう気づかれている…]
+approachDoorHint	\n\n[ドアに近づいて[ E ]を押せ！]
+batteryInLanternHint	\n\n[電池をランタンに入れた！充電：80%]
+batteryInInventoryHint	\n\n[電池をインベントリに追加した。所持している電池：
+illusionLore	目の錯覚…\n\n安全だと思っていたものは、実はそこになかった。それはあなたの心を弄び — そして今、あなたを自らの闇へと引きずり込んだ。
+creditsRolePublisher	パブリッシャー
+creditsRoleDev	デベロッパー
+creditsRoleSound	サウンドデザイン
+creditsRoleStory	脚本
+controlsFoot	[ ESC ] 閉じる
+settingsFoot	[ ESC ] 閉じる
+langFoot	言語の変更は即座に反映されます
+graphicsFoot	変更は適用後に反映されます
+soundFoot	サウンドは即座に変わります
+graphicsTitle	グラフィック
+graphicsQualityLabel	グラフィック品質
+qualityVeryLow	非常に低い
+fovLabel	視野角（FOV）
+resolutionLabel	解像度
+sharpnessLabel	シャープネス
+graphicsApplyLabel	適用
+soundTitle	サウンド
+masterVolumeLabel	マスター音量
+menuMusicLabel	メニュー音楽
+effectsVolumeLabel	ゲーム音
+soundApplyLabel	適用
+audioHint	クリックしてサウンドを有効にする
+diffTitle	難易度を選ぶ
+diffNormal	ノーマル
+diffNormalDesc	クラシックな体験。バランスの取れたAI。重要な場面でセーブ。
+diffHard	ハード
+diffHardDesc	グーリャバニはより速く攻撃的。重大な瞬間のみセーブ。
+diffInsane	インセイン
+diffInsaneDesc	容赦なし。最初の一度だけセーブ。生き残れるなら...
+intro.0	真夜中。ボスポラス海峡近く、イスタンブールの海岸でささやきが響く。
+lorePrimer.0	トレジャーハンターとして、この屋敷が最後の目的地だ。
+lorePrimer.1	巨大な建物、巨大な迷宮…
+lorePrimer.2	各部屋の鍵はその部屋の引き出しかキャビネットに隠されている。
+lorePrimer.3	キャビネットと引き出しを調べて、この屋敷から逃げろ!
+lorePrimer.4	マウスでクリックして中を調べろ。鍵かもしれないし、他の何かかもしれない。
+lorePrimer.5	暗い隅を徘徊するあの巨大で毛むくじゃらの生物：グリヤバニ。
+lorePrimer.6	すべての扉を開け、出口の鍵を見つけて、入口の扉へ走れ。
+lorePrimer.7	入口の扉は君が最初に来た場所 — マップの左上にある。
+lorePrimer.8	静かにしろ。奴は君を探している…
+noteLore.0	★ 地図の断片 ★\n『屋敷は四つに分かれている。どの部屋も鍵がかかっている…』\n鍵は引き出しの中に隠されている。
+noteLore.1	★ トレジャーハンターの日記 ★\n『何時間もキャビネットを探した。鍵を見つけた。』\n『だがグリヤバニに聞かれた…』
+noteLore.2	★ オスマン語の碑文 ★\n『最後の扉は一番奥の部屋にある。出口の鍵はそこに…』\n忘れろと自分に言い聞かせる。
+noteLore.3	★ 破れた地図 ★\n屋敷の下の階に大きな部屋が印されている。\n部屋D：出口の秘密はここにあるのか？
+endWin.0	出口の扉にたどり着いた。古いオスマンの鍵が手の中で冷たく震えた。
+endWin.1	錠が回った。朝霧の中へと歩み出た。
+endWin.2	財宝 — まだ屋敷の奥深くで待っている。だが逃げなければならなかった。
+endWin.3	いつか財宝を取り戻しに戻ってくるだろう。
+endLose.0	巨大で毛むくじゃらの爪が肩に食い込んだ。
+endLose.1	グリヤバニは君を廊下の闇へと引きずり込んだ。
+endLose.2	財宝 — もしかすると誰にも取られるべきではなかったのかもしれない。
+ch2NoteLore.0	★ オスマン語の碑文（庭）★\n『外も安全ではない…奴は庭も徘徊する。』\n大きな門の鍵はどこかに隠されている。
+ch2NoteLore.1	★ 庭師のメモ ★\n『鍵は小屋に隠したが、どれだったか忘れた。』\n『開けた場所を走るより、影に留まれ。』
+ch2EndWin.0	重い鉄の門がきしみながら開いた。
+ch2EndWin.1	冷たい夜風が顔に当たった — 屋敷はもう背後にある。
+ch2EndWin.2	グリヤバニの唸り声は壁の向こうで遠くに消えていった。
+ch2EndWin.3	もう二度とあの庭に足を踏み入れることはないだろう。
+ch1To2.0	扉を後にした。石の床は砂利の庭へと続いている。
+ch1To2.1	月明かりの下に広大な庭が広がっている — だがまだ出口が必要だ。
+ch1To2.2	高い石壁がすべてを囲んでいる。唯一の出口：大きな庭の門。
+sub.0	2|9.5|ムヒッディン|待てムフシン、息をついて！この建物の壮大さを見ろ…通気口一つ、窓一つない！ただの建物じゃない――まるで墓だ！
+sub.1	10.5|17|アフメド|ムヒッディンの言う通りだ…この廃墟に宝は見つからない。空気に不吉な気配がある――すぐに立ち去ろう！
+sub.2	18|32|ムフシン|臆病者になるな！この鞄の地図は皇帝の宝物庫へ直接繋がっている。何年も探し続けた銀と金はあの木の向こうにある。言っておく――手に入れるまで一歩も退かないぞ！
+sub.3	35|44|ムフシン|助けてくれ！これは何だ！？アフメド！ムヒッディン！扉を支えろ――閂が勝手に閉まった！
+sub.4	45.5|53|アフメド|ムフシン！外からは全く動かない！神よ…扉に刻まれた文字を見ろ！
+sub.5	54.5|63.5|ムヒッディン|これは宝の印じゃない！呪われた封印だ――暗黒の魔法で縛られている！宝物庫じゃない――封印された牢獄に来たんだ！
+sub.6	65|70|アフメド|悪魔の領域に踏み込んだ！逃げろ――封印が目覚める！
+sub.7	71.5|75.5|ムヒッディン|振り返るなアフメド、走れ！命が惜しければ逃げろ！
+sub.8	77|83|アフメド|ムフシンが中に残った…神よ、何という運命を招いたのか！
+sub.9	85|95|ムフシン|アフメド！ムヒッディン！ここに置いていくな！扉を開けろ！誰かいないのか！？
+oc.0	このゲームは、チャトラドゥカプとヴァニキョイの\n呪われた屋敷に関するオスマン帝国警察の記録に着想を得ています。\n\n歴史書は、侵入して真夜中に叫びながら逃げた宝探し師たちを\n「偽りの幽霊」と「ライバルの泥棒」として説明しました。\n\n歴史書は嘘をついていました。\n\n彼らはシーツをかぶった人間から逃げていたのではなく、\n本当にそこにいた何かから逃げていたのです。\n\nそしてその何かは、今もあなたを待って中にいます。
+oc.1	私の名前はムフシンです。\n人々が私を狂人のように見るのに疲れたので、起きたことをありのままに話すことにしました……
+oc.2	当時、スルタン・ムラド5世が玉座にいました……私の二人の親友、ムヒッディンとアフメドと私は宝探し師で、廃墟や遠い高地で運を試していました。
+oc.3	村人たちが「呪われた」と呼ぶ、森の奥のあの荒廃した屋敷を訪れることにしました。
+oc.4	廃墟に着いた時、風の唸り声さえも変わっていました。
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	電池|単三電池。残りわずかに見えるが十分使える。
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	電池|単三電池。B室で発見。状態は良さそうだ。
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	電池|単三電池。庭師の小屋で発見。
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	電池|単三電池。D室で発見。半分充電されている。
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	電池|単三電池。古いがまだ使えそうだ。
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	電池|単三電池。満充電のように感じる。
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	電池|単三電池。満充電に見える。素晴らしい発見だ！
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	電池|単三電池。半分充電だが使える。
+item:Gaz yağı bidonu. Yarısı dolu.	電池|単三電池。半分充電。
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	電池|単三電池。噴水のそばで発見。
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	電池|単三電池。非常に良い状態で満充電！
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	電池|単三電池。状態が良さそうだ。ランタンに入れられる。
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	絵付き皿|オスマン時代の陶器の皿。ひびが入っている。
+item:Çengel şeklinde. Neye yaramış belli değil.	鉄のフック|フックの形をしている。何に使われたのかは不明。
+item:Kırık bir gaz lambası camı.	古いランタンのガラス|割れたオイルランプのガラス板。
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	割れた植木鉢|中の土は乾いている — 何年も前に枯れた苗木。
+item:Fildişi tarak. Kırık.	壊れた櫛|象牙の櫛。壊れている。
+item:İçinde fotoğraf yok, sadece çürümüş cam.	壊れた額縁|中に写真はなく、腐ったガラスだけ。
+item:Küçük metal kutu. Açılmıyor.	施錠された箱|小さな金属の箱。開かない。
+item:Tüykalem, mürekkebi hala taze.	羽根ペン|羽根ペン — インクはまだ新しい。
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	錆びた庭のキーリング|庭の門の鍵は付いていない — 空のリングだけ。
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	錆びた庭ばさみ|長い間使われておらず、完全に錆びている。
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	錆びた鏡|姿見の鏡。何が映っているか想像したくない。
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	石像の破片|天使の折れた翼。冷たく湿っている。
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	石の印章|オスマン時代の印章。D室で発見。
+item:Yıllardır kullanılmamış, içi boş.	ひび割れた水差し|何年も使われておらず、中は空。
+item:İçinde bir şey yok, sadece nem kokusu.	腐った庭の手袋|中には何もなく、湿った臭いだけ。
+item:Ne olduğu belli olmayan kumaş kalıntısı.	腐った布切れ|何だったのか分からない布の切れ端。
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	庭の門の鍵|大きく重い、錆びた鉄の鍵。門の錠に合う！
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	鉄の扉の鍵|A室の重い鉄の扉の鍵。錆びているが使える。
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	廊下の鍵|重い鉄の扉の鍵。錆びているが使える。
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	通路の鍵|C室の扉用の小さな真鍮の鍵。同じキャビネットから！
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	隠し部屋の鍵|D室の扉の鍵。記号が刻まれている。
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	出口の鍵|大きく青銅色。扉の錠にぴったり合う！中で発見！
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	出口の鍵|大きく青銅色。扉の錠にぴったり合う！
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	古い新聞|1887年付。見出し：「屋敷からの脱出は不可能か？」

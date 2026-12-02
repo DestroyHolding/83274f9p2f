@@ -1,0 +1,198 @@
+mmsub	
+mmfoot	Gündüz məzarda gizlənir. Gecə isə qalxıb dolaşır.
+btnContinue	► DAVAM ET
+btnGameMode	YENİ OYUN
+btnLore	HEKAYƏ
+btnControls	İDARƏETMƏ
+btnSettings	TƏNZİMLƏMƏLƏR
+btnCredits	MÜƏLLİFLƏR
+gamemodeTitle	OYUN REJİMİNİ SEÇ
+btnSinglePlayer	YENİ OYUN
+btnGameModeBack	GERİ
+settingsTitle	TƏNZİMLƏMƏLƏR
+btnSettingsSound	SƏS TƏNZİMLƏMƏLƏRİ
+btnSettingsGraphics	QRAFİKA TƏNZİMLƏMƏLƏRİ
+btnSettingsSubtitles	ALTYAZİLAR
+btnSettingsLang	DİL / LANGUAGE
+btnSettingsBack	GERİ
+subtitlesTitle	ALTYAZİLAR
+subtitlesOn	ALTYAZİLAR AÇIQ
+subtitlesOff	ALTYAZİLAR BAĞLI
+langTitle	DİL / LANGUAGE
+btnLangBack	GERİ
+controlsLine	WASD — hərəkət\nSHIFT — qaç\nC — çömbəl (səssiz hərəkət)\nMOUSE — bax\nE — axtar / götür / gizlən / çıx\nF — fənər\nR — batareyanı dəyiş\nCLICK — siçanı kilidlə\nESC — fasilə/davam\nSOL ANALOQ — hərəkət (gamepad)\nSAĞ ANALOQ — bax (gamepad)\nA / X — axtar / götür / gizlən / çıx (gamepad)\nRT / R2 — qaç (gamepad)\nB / DAİRƏ — çömbəl (gamepad)\nY / ÜÇBUCAQ — fənər (gamepad)\nLB / L1 — batareyanı dəyiş (gamepad)\nSTART — fasilə/davam (gamepad)
+btnControlsBack	GERİ
+gpStatusLabel	GİRİŞ CİHAZI
+gpKeyboard	KLAVİATURA / SİÇAN
+gpGamepad	GAMEPAD
+gpBlocked	BLOKLANIB (icazə siyasəti)
+loreLabel	GÜNDƏLİKDƏN BİR SƏHİFƏ
+pauseTitle	FASİLƏ
+pauseHint	
+btnPauseResume	▶ DAVAM ET
+btnPauseSettings	TƏNZİMLƏMƏLƏR
+btnPauseMenu	YADDA SAXLA VƏ ANA MENYUYA QAYIT
+pauseFoot	[ ESC ] ilə davam et
+loadHint	YÜKLƏNİR...
+savingText	YADDA SAXLANILIR...
+mmtitle	GULYABANİ
+ctrlHud	WASD hərəkət / SHIFT qaç\nMOUSE bax / E götür/axtar\nC → çömbəl/qalx (keçid, səssiz)\nCLICK → siçan kilidi\nESC → fasilə/davam\nF → fənər / R → batareyanı dəyiş
+storyPrompt	[ KLİK / BOŞLUQ ] İRƏLİ
+creditsTitle	MÜƏLLİFLƏR
+creditsHint	[ KLİK / E ] DAVAM
+searchClose	[ E ] BAĞLA
+searchDrawer	ÇEKMECƏ — AXTAR
+searchCabinet	ŞKAF — AXTAR
+searchAlreadyDrawer	[ E ] BAĞLA — Bu çekmecə artıq axtarılıb.
+searchAlreadyCabinet	[ E ] BAĞLA — Bu şkaf artıq axtarılıb.
+searchClickHint	Fənərini gəzdir, bir şey görəndə üstünə klikləyin
+searchOpenDrawerHint	KLİK — Çekmecəni aç
+searchOpenCabinetHint	KLİK — Şkafı aç
+hudNotes	QEYDLƏR
+hudKey	AÇAR
+hudBattery	BATAREYA
+keyNeeded	AXTARILIR
+keyFound	TAPILDI
+keyNone	YOXDUR
+pickupNote	[ E ] QEYDİ GÖTÜR
+pickupHide	[ E ] GİZLƏN
+pickupExit	[ E ] ÇIX
+pickupSearch	[ E ] AXTAR
+pickupOpen	[ E ] AÇ
+pickupApproachDoor	[ E ] QAPIYA YAXINLAŞ
+pickupExitBang	[ E ] ÇIXIŞ!
+btnRetry	YENİDƏN CƏHD ET
+btnMenu	ANA MENYUYA QAYIT
+loadChapterPrefix	FƏSİL 
+loadSubCh1	MƏZAR
+loadSubCh2	BAĞ
+hidingMsg	GİZLƏNDİNİZ — [E] ÇIX
+leftCabinetMsg	ŞKAFI TƏRK ETDİN
+batteryDeadMsg	BATAREYA BİTDİ! Yenisini tax!
+batterySwappedMsg	Yeni batareya taxıldı! Enerji: 85%
+emptySearchMsg	BOŞ — İçində heç nə yoxdur.
+doorStuckMsg	Sıxılıb...
+doorOpenedSuffix	 AÇILDI!
+doorLockedMsg	KİLİDLİ — Doğru açarı tap!
+needExitKeyMsg	ÇIXIŞ AÇARI LAZIMDIR! Axtar!
+needGateKeyMsg	BAĞ QAPISININ AÇARI LAZIMDIR! Axtar!
+soundSavedMsg	SƏS TƏNZİMLƏMƏLƏRİ YADDA SAXLANDI
+graphicsSavedMsg	QRAFİKA TƏNZİMLƏMƏLƏRİ YADDA SAXLANDI
+batteryOutMsg	BATAREYA BİTDİ!
+spottedMsg	! AŞKAR EDİLDİNİZ !
+goToGateHint	\n\n[Böyük bağ qapısına get!]
+goToExitHint	\n\n[Çıxış qapısına get! O artıq səni tanıyır...]
+approachDoorHint	\n\n[Qapıya yaxınlaş və [ E ] düyməsinə bas!]
+batteryInLanternHint	\n\n[Batareya fənərə taxıldı! Enerji: 80%]
+batteryInInventoryHint	\n\n[Batareya inventara əlavə edildi. Sahib olduğun batareya: 
+illusionLore	Göz Aldatması...\n\nTəhlükəsiz sandığın şey əslində orada deyildi. O, zehninlə oynadı — və indi səni öz qaranlığına çəkdi.
+creditsRolePublisher	NAŞİR
+creditsRoleDev	İŞLƏYİCİ
+creditsRoleSound	SƏS DİZAYNI
+creditsRoleStory	SSENARİ
+controlsFoot	[ ESC ] bağla
+settingsFoot	[ ESC ] bağla
+langFoot	Dili dəyişmək anında təsir edir
+graphicsFoot	Dəyişikliklər tətbiq edildikdən sonra təsir edir
+soundFoot	Səs anında dəyişir
+graphicsTitle	QRAFİKA
+graphicsQualityLabel	QRAFİKA KEYFİYYƏTİ
+qualityVeryLow	ÇOX AŞAĞI
+fovLabel	GÖRÜŞ BUCAĞI (FOV)
+resolutionLabel	ÇÖZÜNÜRLÜK
+sharpnessLabel	KƏSKİNLİK
+graphicsApplyLabel	TƏTBİQ ET
+soundTitle	SƏS
+masterVolumeLabel	ƏSAS SƏS
+menuMusicLabel	MENYU MUSİQİSİ
+effectsVolumeLabel	OYUN SƏSLƏRİ
+soundApplyLabel	TƏTBİQ ET
+audioHint	SƏSİ AÇMAQ ÜÇÜN KLİKLƏ
+diffTitle	ÇƏTINLIK SEÇ
+diffNormal	NORMAL
+diffNormalDesc	Klassik təcrübə. Balanslaşdırılmış süni intellekt. Hər vacib anda saxlama.
+diffHard	ÇƏTIN
+diffHardDesc	Canavarı daha sürətli və aqressivdir. Yalnız kritik anlarda saxlama.
+diffInsane	DƏLİ
+diffInsaneDesc	Heç bir rəhm yoxdur. Yalnız başlanğıcda bir saxlama. Sağ qala bilirsənsə...
+intro.0	Gecə yarısı. İstanbul Boğazına yaxın dəniz sahilində pıçıltılar əks-səda verir.
+lorePrimer.0	Xəzinə axtaran kimi bu malikanə sənin son dayanacağındır.
+lorePrimer.1	Nəhəng bir bina, nəhəng bir labirint...
+lorePrimer.2	Hər otağın açarı o otağın çekmecə və ya şkaflarında gizlənib.
+lorePrimer.3	Şkafları, çekmecələri axtar və bu malikanədən qaç!
+lorePrimer.4	Siçanla klikləyib içini axtar. Bəlkə açar, bəlkə başqa bir şey.
+lorePrimer.5	Qaranlıq küncləri dolaşan o nəhəng, tüklü yaradıq: Gülyabani.
+lorePrimer.6	Bütün qapıları aç, çıxış açarını tap və giriş qapısına qaç.
+lorePrimer.7	Giriş qapısı əvvəl gəldiyin yerdədir — xəritənin sol yuxarısında.
+lorePrimer.8	Səssiz ol. O, səni axtarır...
+noteLore.0	★ XƏRİTƏ PARÇASI ★\n'Malikanə dörd hissəyə bölünüb. Hər otaq kilidlidir...'\nAçarlar çekmecələrdə gizlənib.
+noteLore.1	★ XƏZİNƏ AXTARANIN GÜNDƏLİYİ ★\n'Şkafları saatlarla axtardım. Açarı tapdım.'\n'Amma Gülyabani eşitdi...'
+noteLore.2	★ OSMANLI YAZISI ★\n'Son qapı, ən dərin otaqdadır. Çıxış açarı ordadır...'\nUnut gedər deyirəm.
+noteLore.3	★ CIRIQ XƏRİTƏ ★\nMalikanənin aşağı mərtəbəsində böyük bir otaq işarələnib.\nOtaq D: Çıxış sirri buradadırmı?
+endWin.0	Çıxış qapısına çatdın. Köhnə Osmanlı açarı əlində soyuq titrədi.
+endWin.1	Kilid döndü. Səhər dumanı arasında bayıra çıxdın.
+endWin.2	Xəzinə — malikanənin dərinliyində gözləyir. Amma buradan qaçmalıydın.
+endWin.3	Bir gün xəzinəni almaq üçün geri dönəcəksən.
+endLose.0	Nəhəng, tüklü pəncələr çiyinlərinə yapışdı.
+endLose.1	Gülyabani səni dəhlizin qaranlığına sürüklədi.
+endLose.2	Xəzinə — bəlkə heç kimin alması üçün nəzərdə tutulmamışdı.
+ch2NoteLore.0	★ OSMANLI YAZISI (BAĞ) ★\n'Bayır da təhlükəsiz deyil... O, bağı da gəzir.'\nBöyük qapının açarı bir yerdə gizlənib.
+ch2NoteLore.1	★ BAĞBANIN QEYDİ ★\n'Açarı komada gizlətdim, amma hansında unutdum.'\n'Açıq sahədə qaçmaqdansa kölgədə qal.'
+ch2EndWin.0	Ağır dəmir qapı cırıltı ilə açıldı.
+ch2EndWin.1	Soyuq gecə küləyi üzünə çırpıldı — malikanə artıq arxanda qaldı.
+ch2EndWin.2	Gülyabaninin uğultusu uzaqlarda, divarların arxasında itdi.
+ch2EndWin.3	Bir daha heç vaxt o bağa ayaq basmayacaqsan.
+ch1To2.0	Qapını arxanda buraxdın. Daş zəmin, çınqıllı bir bağa açılır.
+ch1To2.1	Ay işığında nəhəng bir bağ uzanır — amma buradan da çıxış lazımdır.
+ch1To2.2	Uca daş divarlar hər yanı sarıb. Tək çıxış: böyük bağ qapısı.
+sub.0	2|9.5|MUHİDDİN|Dur bir az Muhsin, nəfəs al! Bu binanın əzəmətinə bax... Nə bir dəlik var nə bir pəncərə! Bu binalıq deyil, adeta bir məqbərdir!
+sub.1	10.5|17|AHMED|Muhiddin haqlıdır... Bu viranədə xəzinə axtarılmaz. Havada uğursuz bir qoxu var, gelin qayıdaq!
+sub.2	18|32|MUHSİN|Qorxaqlıq etməyin! Çantamizdaki bu xəritə, birbaşa saray xəzinəsini göstərir. İllərdir axtardığımız gümüş və qızıl bu ağacın arxasındadır. Bilin ki, o xəzinəni almadan bir addım da geri atmaram!
+sub.3	35|44|MUHSİN|İmdad! Bu nə haldır?! Ahmed! Muhiddin! Qapıya dayanın, sürgü özü bağlandı!
+sub.4	45.5|53|AHMED|Muhsin! Bayırdan zərrəcə tərpənmir bu! Aman Allah... Qapıya oyulmuş bu hərflərə bax!
+sub.5	54.5|63.5|MUHİDDİN|Bunlar xəzinə işarəsi deyil! Tilsimli, qaranlıq sehrlə möhürlənmiş alçaq möhürlərdir! Biz xəzinəyə deyil, möhürlənmiş zindana gəldik!
+sub.6	65|70|AHMED|Şeytanın mülkünə addım atdıq! Qaçın, möhür oyanır!
+sub.7	71.5|75.5|MUHİDDİN|Arxana baxma Ahmed, qaç! Canını sevən qaçsın!
+sub.8	77|83|AHMED|Muhsin içəridə qaldı... Ya Rəbbi, nə bəlaya uğradıq belə?!
+sub.9	85|95|MUHSİN|AHMED! MUHİDDİN! BURAXMAYIN MƏNİ BURADA! AÇIN QAPINI! KİMSƏ YOXDURMU?!
+oc.0	Bu oyun; Çatladıkapı və Vaniköy'dəki tilsimli köşklərdə baş verən\nOsmanlı Zaptiye qeydlərindən ilhamlanmışdır.\n\nTarix kitabları, o köşklərə sızan xəzinə ovçularının\ngecə yarısı dəli kimi qaçıb karakola sığınmalarını\n"saxta hortlaklar" və "rəqib oğrular" kimi izah etdi.\n\nTarix kitabları yalan dedi.\n\nOnlar çarşafa bürünmüş adamlardan deyil,\nhəqiqətən orada olan bir şeydən qaçırdılar.\n\nVə o şey hələ içəridə sizi gözləyir.
+oc.1	Adım Muhsin.\nİnsanların mənə dəli kimi baxmasından bezib başıma gələnləri있olduğu kimi danışmağa qərar verdim...
+oc.2	O vaxtlar V. Murad taxta oturmuşdu... İki yaxın dostum Muhiddin və Ahmed ilə birgə dağ-daşda, köhnə xarabalıqlarda tale axtaran xəzinə ovçuları idik.
+oc.3	Kənd camaatının 'uğursuz' dediyi, meşənin dərinliklərindəki o viranə köşkə getməyə qərar verdik.
+oc.4	Xarabalığa çatanda havanın uğultusu belə dəyişmişdi.
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	BATAREYA|AA batareya. Az qalmış kimi görünür, amma bəs edər.
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	BATAREYA|AA batareya. B otağında tapıldı. Yaxşı vəziyyətdə görünür.
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	BATAREYA|AA batareya. Bağban komasında tapıldı.
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	BATAREYA|AA batareya. D otağında tapıldı. Yarı dolu.
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	BATAREYA|AA batareya. Köhnədir, amma işləyər kimi görünür.
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	BATAREYA|AA batareya. Tam dolu kimi hiss olunur.
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	BATAREYA|AA batareya. Tam dolu görünür. Çox yaxşı tapıntı!
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	BATAREYA|AA batareya. Yarı dolu, amma işə yarayır.
+item:Gaz yağı bidonu. Yarısı dolu.	BATAREYA|AA batareya. Yarı dolu.
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	BATAREYA|AA batareya. Fəvvarənin kənarında tapıldı.
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	BATAREYA|AA batareya. Çox yaxşı vəziyyətdə, tam dolu!
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	BATAREYA|AA batareya. Yaxşı vəziyyətdədir. Fənərə taxıla bilər.
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	RƏSMLİ BOŞQAB|Osmanlı dövründən qalma çini boşqab. Çatlaqdır.
+item:Çengel şeklinde. Neye yaramış belli değil.	DƏMİR ÇƏNGƏL|Çəngəl formasındadır. Nəyə yaradığı bəlli deyil.
+item:Kırık bir gaz lambası camı.	KÖHNƏ FƏNƏR ŞÜŞƏSİ|Sınmış qaz lampası şüşəsi.
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	SINMIŞ GÜLDAN|İçindəki torpaq qurumuş — illər əvvəl ölmüş bir fidan.
+item:Fildişi tarak. Kırık.	SINMIŞ DARAQ|Fil sümüyündən daraq. Sınıqdır.
+item:İçinde fotoğraf yok, sadece çürümüş cam.	SINMIŞ ÇƏRÇİVƏ|İçində foto yoxdur, yalnız çürümüş şüşə.
+item:Küçük metal kutu. Açılmıyor.	KİLİDLİ QUTU|Kiçik metal qutu. Açılmır.
+item:Tüykalem, mürekkebi hala taze.	MÜRƏKKƏB QƏLƏMİ|Lələk qələm — mürəkkəbi hələ təzədir.
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	PASLI BAĞ AÇAR HALQASI|Bağ qapısının açarı üzərində yoxdur — yalnız boş halqalar var.
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	PASLI BAĞ QAYÇISI|Uzun müddətdir istifadə olunmayıb, tamamilə paslanıb.
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	PASLI GÜZGÜ|Böyük ölçülü güzgü. İçində nə göründüyünü təsəvvür etmək istəməzsən.
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	DAŞ HEYKƏL PARÇASI|Bir mələyin sınmış qanadı. Soyuq və rütubətli.
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	DAŞ MÖHÜR|Osmanlı dövründən qalma möhür. D otağında tapıldı.
+item:Yıllardır kullanılmamış, içi boş.	ÇATLAQ SU KÜPÜ|İllərdir istifadə olunmayıb, içi boşdur.
+item:İçinde bir şey yok, sadece nem kokusu.	ÇÜRÜK BAĞ ƏLCƏYİ|İçində heç nə yoxdur, yalnız rütubət qoxusu.
+item:Ne olduğu belli olmayan kumaş kalıntısı.	ÇÜRÜMÜŞ PARÇA|Nə olduğu bəlli olmayan parça qalığı.
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	BAĞ QAPISI AÇARI|Böyük, ağır, paslanmış dəmir açar. Qapının kilidinə uyğun gəlir!
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	DƏMİR QAPI AÇARI|A otağındakı ağır dəmir qapının açarı. Paslanıb, amma işə yarayır.
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	DƏHLİZ AÇARI|Ağır dəmir qapının açarı. Paslanıb, amma işə yarayır.
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	KEÇİD AÇARI|C otağının qapısına aid kiçik sarı açar. Eyni şkafdan!
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	GİZLİ OTAQ AÇARI|D otağının qapısına aid açar. Üzərində oyulmuş simvollar var.
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	ÇIXIŞ AÇARI|Böyük, tunc rəngli. Qapının kilidinə tam uyğun gəlir! İçəridə tapıldı!
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	ÇIXIŞ AÇARI|Böyük, tunc rəngli. Qapının kilidinə tam uyğun gəlir!
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	KÖHNƏ QƏZET|1887-ci il tarixli. Başlıq: "Malikanədən qaçış mümkünsüzdürmü?"

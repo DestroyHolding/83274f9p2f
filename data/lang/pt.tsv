@@ -1,0 +1,198 @@
+mmsub	
+btnContinue	► CONTINUAR
+mmfoot	De dia esconde-se na tumba. De noite ergue-se e vagueia.
+btnGameMode	NOVO JOGO
+btnLore	HISTÓRIA
+btnControls	CONTROLOS
+btnSettings	DEFINIÇÕES
+btnCredits	CRÉDITOS
+gamemodeTitle	ESCOLHER MODO DE JOGO
+btnSinglePlayer	NOVO JOGO
+btnGameModeBack	VOLTAR
+settingsTitle	DEFINIÇÕES
+btnSettingsSound	DEFINIÇÕES DE SOM
+btnSettingsGraphics	DEFINIÇÕES GRÁFICAS
+btnSettingsSubtitles	LEGENDAS
+btnSettingsLang	IDIOMA / LANGUAGE
+btnSettingsBack	VOLTAR
+subtitlesTitle	LEGENDAS
+subtitlesOn	LEGENDAS ATIVADAS
+subtitlesOff	LEGENDAS DESATIVADAS
+langTitle	IDIOMA / LANGUAGE
+btnLangBack	VOLTAR
+controlsLine	WASD — mover\nSHIFT — correr\nC — agachar (movimento silencioso)\nRATO — olhar\nE — pesquisar / apanhar / esconder / sair\nF — candeeiro\nR — trocar a pilha\nCLIQUE — bloquear o rato\nESC — pausa/continuar\nANALÓGICO ESQUERDO — mover (comando)\nANALÓGICO DIREITO — olhar (comando)\nA / X — pesquisar / apanhar / esconder / sair (comando)\nRT / R2 — correr (comando)\nB / CÍRCULO — agachar (comando)\nY / TRIÂNGULO — candeeiro (comando)\nLB / L1 — trocar a pilha (comando)\nSTART — pausa/continuar (comando)
+btnControlsBack	VOLTAR
+gpStatusLabel	DISPOSITIVO DE ENTRADA
+gpKeyboard	TECLADO / RATO
+gpGamepad	COMANDO
+gpBlocked	BLOQUEADO (política de permissões)
+loreLabel	UMA PÁGINA DO DIÁRIO
+pauseTitle	EM PAUSA
+pauseHint	
+btnPauseResume	▶ CONTINUAR
+btnPauseSettings	DEFINIÇÕES
+btnPauseMenu	GUARDAR E VOLTAR AO MENU
+pauseFoot	[ ESC ] para continuar
+loadHint	A CARREGAR...
+savingText	A GUARDAR...
+mmtitle	GULYABANİ
+ctrlHud	WASD mover / SHIFT correr\nRATO olhar / E apanhar/pesquisar\nC → agachar/levantar (silencioso)\nCLIQUE → bloquear rato\nESC → pausa/continuar\nF → candeeiro / R → trocar a pilha
+storyPrompt	[ CLIQUE / ESPAÇO ] AVANÇAR
+creditsTitle	CRÉDITOS
+creditsHint	[ CLIQUE / E ] CONTINUAR
+searchClose	[ E ] FECHAR
+searchDrawer	GAVETA — PESQUISAR
+searchCabinet	ARMÁRIO — PESQUISAR
+searchAlreadyDrawer	[ E ] FECHAR — Esta gaveta já foi revistada.
+searchAlreadyCabinet	[ E ] FECHAR — Este armário já foi revistado.
+searchClickHint	Aponta a lanterna, clica quando vires algo
+searchOpenDrawerHint	CLIQUE — Abrir a gaveta
+searchOpenCabinetHint	CLIQUE — Abrir o armário
+hudNotes	NOTAS
+hudKey	CHAVE
+hudBattery	PILHA
+keyNeeded	NECESSÁRIA
+keyFound	ENCONTRADA
+keyNone	NENHUMA
+pickupNote	[ E ] APANHAR NOTA
+pickupHide	[ E ] ESCONDER
+pickupExit	[ E ] SAIR
+pickupSearch	[ E ] PESQUISAR
+pickupOpen	[ E ] ABRIR
+pickupApproachDoor	[ E ] APROXIMAR DA PORTA
+pickupExitBang	[ E ] SAÍDA!
+btnRetry	TENTAR NOVAMENTE
+btnMenu	VOLTAR AO MENU PRINCIPAL
+loadChapterPrefix	CAPÍTULO 
+loadSubCh1	TÚMULO
+loadSubCh2	JARDIM
+hidingMsg	ESCONDIDO — [E] SAIR
+leftCabinetMsg	SAÍSTE DO ARMÁRIO
+batteryDeadMsg	PILHA GASTA! Coloca uma nova!
+batterySwappedMsg	Nova pilha colocada! Carga: 85%
+emptySearchMsg	VAZIO — Não há nada lá dentro.
+doorStuckMsg	Emperrada...
+doorOpenedSuffix	 ABERTA!
+doorLockedMsg	TRANCADA — Encontra a chave certa!
+needExitKeyMsg	PRECISAS DA CHAVE DE SAÍDA! Procura por aí!
+needGateKeyMsg	PRECISAS DA CHAVE DO PORTÃO DO JARDIM! Procura por aí!
+soundSavedMsg	DEFINIÇÕES DE SOM GUARDADAS
+graphicsSavedMsg	DEFINIÇÕES GRÁFICAS GUARDADAS
+batteryOutMsg	PILHA GASTA!
+spottedMsg	! FOSTE VISTO !
+goToGateHint	\n\n[Vai até ao grande portão do jardim!]
+goToExitHint	\n\n[Vai até à porta de saída! Já te conhece...]
+approachDoorHint	\n\n[Aproxima-te da porta e pressiona [ E ]!]
+batteryInLanternHint	\n\n[Pilha colocada no candeeiro! Carga: 80%]
+batteryInInventoryHint	\n\n[Pilha adicionada ao inventário. Pilhas que tens: 
+illusionLore	Uma Ilusão de Ótica...\n\nAquilo que parecia seguro nunca esteve realmente ali. Brincou com a tua mente — e agora arrastou-te para a sua própria escuridão.
+creditsRolePublisher	EDITORA
+creditsRoleDev	PROGRAMADOR
+creditsRoleSound	DESIGN DE SOM
+creditsRoleStory	ROTEIRO
+controlsFoot	[ ESC ] fechar
+settingsFoot	[ ESC ] fechar
+langFoot	Mudar o idioma tem efeito imediato
+graphicsFoot	As alterações têm efeito depois de aplicadas
+soundFoot	O som muda instantaneamente
+graphicsTitle	GRÁFICOS
+graphicsQualityLabel	QUALIDADE GRÁFICA
+qualityVeryLow	MUITO BAIXA
+fovLabel	CAMPO DE VISÃO (FOV)
+resolutionLabel	RESOLUÇÃO
+sharpnessLabel	NITIDEZ
+graphicsApplyLabel	APLICAR
+soundTitle	SOM
+masterVolumeLabel	VOLUME GERAL
+menuMusicLabel	MÚSICA DO MENU
+effectsVolumeLabel	SONS DO JOGO
+soundApplyLabel	APLICAR
+audioHint	CLICA PARA ATIVAR O SOM
+diffTitle	SELECIONAR DIFICULDADE
+diffNormal	NORMAL
+diffNormalDesc	Experiência clássica. IA equilibrada. Guarda em cada momento chave.
+diffHard	DIFÍCIL
+diffHardDesc	O gulyabani é mais rápido e agressivo. Só guarda em momentos críticos.
+diffInsane	INSANO
+diffInsaneDesc	Sem misericórdia. Apenas um save no início. Se conseguires sobreviver...
+intro.0	Meia-noite. Perto do Bósforo, na costa de Istambul, ecoam sussurros.
+lorePrimer.0	Como caçador de tesouros, esta mansão é a tua última paragem.
+lorePrimer.1	Uma estrutura enorme, um labirinto enorme...
+lorePrimer.2	A chave de cada divisão está escondida nas suas gavetas ou armários.
+lorePrimer.3	Revista os armários e gavetas, e foge desta mansão!
+lorePrimer.4	Clica com o rato para procurar lá dentro. Talvez uma chave, talvez outra coisa.
+lorePrimer.5	Aquela criatura enorme e peluda que ronda os cantos escuros: Gulyabani.
+lorePrimer.6	Abre todas as portas, encontra a chave de saída e corre para a porta de entrada.
+lorePrimer.7	A porta de entrada é onde começaste — canto superior esquerdo do mapa.
+lorePrimer.8	Fica em silêncio. Ele está à tua procura...
+noteLore.0	★ FRAGMENTO DE MAPA ★\n'A mansão está dividida em quatro. Cada divisão está trancada...'\nAs chaves estão escondidas nas gavetas.
+noteLore.1	★ DIÁRIO DO CAÇADOR DE TESOUROS ★\n'Procurei nos armários durante horas. Encontrei a chave.'\n'Mas o Gulyabani ouviu-me...'
+noteLore.2	★ INSCRIÇÃO OTOMANA ★\n'A última porta está na divisão mais profunda. A chave de saída está lá...'\nDigo para esquecer.
+noteLore.3	★ MAPA RASGADO ★\nUma grande divisão está marcada no piso inferior da mansão.\nDivisão D: será que o segredo da saída está aqui?
+endWin.0	Chegaste à porta de saída. A velha chave otomana tremeu fria na tua mão.
+endWin.1	A fechadura girou. Saíste para o meio da névoa matinal.
+endWin.2	O tesouro — continua à espera nas profundezas da mansão. Mas tinhas de fugir.
+endWin.3	Um dia voltarás pelo tesouro.
+endLose.0	Garras enormes e peludas agarraram os teus ombros.
+endLose.1	O Gulyabani arrastou-te para a escuridão do corredor.
+endLose.2	O tesouro — talvez nunca tenha sido feito para ninguém levar.
+ch2NoteLore.0	★ INSCRIÇÃO OTOMANA (JARDIM) ★\n'Lá fora também não é seguro... também ronda o jardim.'\nA chave do grande portão está escondida algures.
+ch2NoteLore.1	★ NOTA DO JARDINEIRO ★\n'Escondi a chave no barracão, mas esqueci-me em qual.'\n'Fica nas sombras em vez de correr a céu aberto.'
+ch2EndWin.0	O pesado portão de ferro rangeu ao abrir.
+ch2EndWin.1	O vento frio da noite bateu-te na cara — a mansão já ficou para trás.
+ch2EndWin.2	O rosnado do Gulyabani desapareceu ao longe, atrás dos muros.
+ch2EndWin.3	Nunca mais voltarás a pôr os pés naquele jardim.
+ch1To2.0	Deixaste a porta para trás. O chão de pedra abre-se para um jardim de gravilha.
+ch1To2.1	Sob a luz da lua estende-se um jardim imenso — mas ainda precisas de uma saída.
+ch1To2.2	Altos muros de pedra rodeiam tudo. A única saída: o grande portão do jardim.
+sub.0	2|9.5|MUHIDDIN|Espera Muhsin, respira! Olha a grandiosidade desta estrutura... Não há uma única ventilação nem uma janela! Isto não é um edifício comum — é uma tumba!
+sub.1	10.5|17|AHMED|Muhiddin tem razão... Não há tesouro a encontrar nestas ruínas. Há um mau presságio no ar — vamos embora imediatamente!
+sub.2	18|32|MUHSIN|Não mostrem covardia! Este mapa na nossa bolsa leva diretamente ao tesouro imperial. A prata e o ouro que procuramos há anos está por detrás daquela madeira. Saibam: não recuarei nem um passo até o termos!
+sub.3	35|44|MUHSIN|Socorro! O que é isto?! Ahmed! Muhiddin! Segurem a porta — o ferrolho fechou-se sozinho!
+sub.4	45.5|53|AHMED|Muhsin! Não se move nem um milímetro lá de fora! Meu Deus... olha para essas letras gravadas na porta!
+sub.5	54.5|63.5|MUHIDDIN|Isto não são marcas de tesouro! São selos vis — encantados, ligados em magia negra! Não viemos até um tesouro — viemos até uma masmorra selada!
+sub.6	65|70|AHMED|Pisamos o domínio do Diabo! Corram — o selo está a despertar!
+sub.7	71.5|75.5|MUHIDDIN|Não olhes para trás Ahmed, corre! Quem valoriza a sua vida — fuja!
+sub.8	77|83|AHMED|Muhsin ficou lá dentro... Meu Deus, que destino nos trouxemos?!
+sub.9	85|95|MUHSIN|AHMED! MUHIDDIN! NÃO ME DEIXEM AQUI! ABRAM A PORTA! HÁ ALGUÉM?!
+oc.0	Este jogo é inspirado em registros policiais otomanos\nde mansões amaldiçoadas em Çatladıkapı e Vaniköy.\n\nOs livros de história explicaram os caçadores de tesouros\nque invadiram e fugiram gritando à meia-noite\ncomo "fantasmas falsos" e "ladrões rivais".\n\nOs livros de história mentiram.\n\nEles não fugiam de homens cobertos com lençóis —\nfugiam de algo que realmente estava lá.\n\nE esse algo ainda está lá dentro, esperando por você.
+oc.1	Meu nome é Muhsin.\nDecidi contar o que me aconteceu exatamente como foi, porque estou cansado de as pessoas me olharem como se eu fosse louco...
+oc.2	Naqueles dias, o Sultão Murad V estava no trono... Eu e meus dois companheiros próximos Muhiddin e Ahmed éramos caçadores de tesouros, buscando nossa fortuna em ruínas e terras altas remotas.
+oc.3	Decidimos visitar aquela mansão desolada no fundo da floresta — a que os aldeões chamavam de 'amaldiçoada'.
+oc.4	Quando chegamos às ruínas, até o uivo do vento havia mudado.
+item:Gaz yağı bidonu. Az kalmış gibi görünüyor ama yeterli.	PILHA|Pilha AA. Parece estar quase gasta, mas serve.
+item:Gaz yağı bidonu. B odasında bulundu. Iyi durumda görünüyor.	PILHA|Pilha AA. Encontrada na Sala B. Parece em bom estado.
+item:Gaz yağı bidonu. Bahçıvan kulübesinde bulundu.	PILHA|Pilha AA. Encontrada no barracão do jardineiro.
+item:Gaz yağı bidonu. D odasında bulundu. Yarısı dolu.	PILHA|Pilha AA. Encontrada na Sala D. Meio carregada.
+item:Gaz yağı bidonu. Eski ama işe yarar gibi görünüyor.	PILHA|Pilha AA. Antiga, mas parece que ainda vai funcionar.
+item:Gaz yağı bidonu. Doluymuş gibi geliyor.	PILHA|Pilha AA. Parece estar totalmente carregada.
+item:Gaz yağı bidonu. Dolu görünüyor. Çok iyi bir buluntu!	PILHA|Pilha AA. Parece totalmente carregada. Um ótimo achado!
+item:Gaz yağı bidonu. Yarısı dolu ama işe yarar.	PILHA|Pilha AA. Meio carregada, mas utilizável.
+item:Gaz yağı bidonu. Yarısı dolu.	PILHA|Pilha AA. Meio carregada.
+item:Gaz yağı bidonu. Çeşmenin kenarında bulundu.	PILHA|Pilha AA. Encontrada junto à fonte.
+item:Gaz yağı bidonu. Çok iyi durumda, dolu!	PILHA|Pilha AA. Em ótimo estado, totalmente carregada!
+item:Gaz yağı bidonu. İyi durumda görünüyor. Gaz lambasına doldurulabilir.	PILHA|Pilha AA. Parece em bom estado. Pode ser colocada no candeeiro.
+item:Osmanlı döneminden kalma çini tabak. Çatlak.	PRATO PINTADO|Um prato de cerâmica da era otomana. Rachado.
+item:Çengel şeklinde. Neye yaramış belli değil.	GANCHO DE FERRO|Em forma de gancho. Não está claro para que servia.
+item:Kırık bir gaz lambası camı.	VIDRO DE CANDEEIRO ANTIGO|Um vidro partido de candeeiro a óleo.
+item:İçindeki toprak kurumuş, yıllar önce ölmüş bir fidan.	VASO DE FLORES PARTIDO|A terra lá dentro está seca — uma muda que morreu há anos.
+item:Fildişi tarak. Kırık.	PENTE PARTIDO|Um pente de marfim. Partido.
+item:İçinde fotoğraf yok, sadece çürümüş cam.	MOLDURA PARTIDA|Não há foto dentro, apenas vidro apodrecido.
+item:Küçük metal kutu. Açılmıyor.	CAIXA TRANCADA|Uma pequena caixa de metal. Não abre.
+item:Tüykalem, mürekkebi hala taze.	PENA DE TINTA|Uma pena de escrever — a tinta ainda está fresca.
+item:Üstünde bahçe kapısının anahtarı yok, boş halkalar var.	PORTA-CHAVES DE JARDIM ENFERRUJADO|A chave do portão do jardim não está aqui — só argolas vazias.
+item:Uzun süredir kullanılmamış, tamamen paslanmış.	TESOURA DE JARDIM ENFERRUJADA|Sem uso há muito tempo, completamente enferrujada.
+item:Büyük boy ayna. İçinde ne görüldüğünü hayal etmek istemiyorsun.	ESPELHO ENFERRUJADO|Um espelho de corpo inteiro. Não vais querer imaginar o que se reflete nele.
+item:Bir meleğin kırık kanadı. Soğuk ve nemli.	FRAGMENTO DE ESTÁTUA DE PEDRA|A asa partida de um anjo. Fria e húmida.
+item:Osmanlı döneminden kalma mühür. D odasında bulundu.	SELO DE PEDRA|Um selo da era otomana. Encontrado na Sala D.
+item:Yıllardır kullanılmamış, içi boş.	JARRO DE ÁGUA RACHADO|Sem uso há anos, vazio por dentro.
+item:İçinde bir şey yok, sadece nem kokusu.	LUVA DE JARDIM PODRE|Nada lá dentro, apenas cheiro a humidade.
+item:Ne olduğu belli olmayan kumaş kalıntısı.	TECIDO PODRE|Um pedaço de tecido, impossível dizer o que já foi.
+item:Büyük, ağır, pas tutmuş bir demir anahtar. Kapının kilidine uyuyor!	CHAVE DO PORTÃO DO JARDIM|Uma chave de ferro grande, pesada e enferrujada. Encaixa na fechadura do portão!
+item:A odasındaki ağır demir kapının anahtarı. Pas tutmuş ama iş görür.	CHAVE DA PORTA DE FERRO|Chave da pesada porta de ferro na Sala A. Enferrujada mas utilizável.
+item:Ağır demir kapının anahtarı. Paslanmış ama iş görür.	CHAVE DO CORREDOR|Chave da pesada porta de ferro. Enferrujada mas utilizável.
+item:C odasının kapısına ait küçük sarı anahtar. Aynı dolaptan!	CHAVE DA PASSAGEM|Uma pequena chave de latão para a porta da Sala C. Do mesmo armário!
+item:D odasının kapısına ait anahtarı. Üstünde oyulmuş semboller var.	CHAVE DA SALA ESCONDIDA|Chave da porta da Sala D. Tem símbolos gravados.
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor! İçerde bulundu!	CHAVE DE SAÍDA|Grande, cor de bronze. Encaixa perfeitamente na fechadura! Encontrada lá dentro!
+item:Büyük, tunç renkli. Kapının kilidine tam uyuyor!	CHAVE DE SAÍDA|Grande, cor de bronze. Encaixa perfeitamente na fechadura!
+item:1887 tarihli. Başlık: "Konaktan kaçış imkansız mı?"	JORNAL ANTIGO|Datado de 1887. Manchete: "Será impossível escapar da mansão?"
