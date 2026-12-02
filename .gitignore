@@ -1,0 +1,7 @@
+build/
+dist/
+msix/
+*.msix
+packaging/icon.ico
+packaging/store/
+
